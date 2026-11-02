@@ -1,0 +1,22 @@
+# WSL/Linux RTX 4060 proposed environment. DSAC* C++ build NOT yet validated.
+name: dsac-color
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pip
+  - pytorch=2.5.1
+  - torchvision=0.20.1
+  - pytorch-cuda=12.4
+  - numpy=1.26.*
+  - scipy=1.13.*
+  - scikit-image=0.24.*
+  - opencv=4.10.*
+  - cmake
+  - ninja
+  - pkg-config
+  - compilers
+  - pytest
+  - pyyaml

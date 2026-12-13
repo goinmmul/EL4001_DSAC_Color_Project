@@ -4,7 +4,7 @@
 
 ## Motivation and research questions
 
-DSAC* relocalizes a camera from a one-channel image. We examined fixed RGB representations and learned RGB-to-gray projections on 7-Scenes Chess. The midterm questions concern single-channel sufficiency (RQ1-1), linear versus log-linear projection (RQ1-2), the effect of two supervision choices on grayscale conversion under matched initialization and budget (RQ2-1), and how to define reprojection loss (RQ2-2). **C versus D remains the central controlled comparison.** RQ2-2 led to a specified and implemented loss; its relative optimality was not tested. See [PROJECT_STATUS.md](PROJECT_STATUS.md) and the [original protocol](protocol/EXPERIMENT_PROTOCOL_KO.md).
+DSAC* relocalizes a camera from a one-channel image. We examined fixed RGB representations and learned RGB-to-gray projections on 7-Scenes Chess. The midterm questions concern single-channel sufficiency (RQ1-1), linear versus log-linear projection (RQ1-2), the effect of two supervision choices on grayscale conversion under matched initialization and budget (RQ2-1), how to define reprojection loss (RQ2-2), and whether the newly learned grayscale transformations adapt to color-tone changes caused by illumination changes (RQ3). **C versus D remains the central controlled comparison.** RQ2-2 led to a specified and implemented loss; its relative optimality was not tested. See [PROJECT_STATUS.md](PROJECT_STATUS.md) and the [original protocol](protocol/EXPERIMENT_PROTOCOL_KO.md).
 
 ## Methods and scope
 
@@ -52,6 +52,11 @@ E's six-perturbation mean 25cm/10° validation accuracy was **41.58%**, versus *
 The code requires an NVIDIA CUDA environment, a separate upstream DSAC* checkout and the licensed 7-Scenes Chess images. The published [environment.yml](environment.yml) is an earlier candidate; recorded experiments used Conda `dsac-abi1`, Python 3.10 and PyTorch 2.7.1+cu126. Follow the [upstream compatibility notes](docs/UPSTREAM_COMPATIBILITY.md) and [setup script](scripts/prepare_upstream.sh). The upstream DSAC* source is BSD-3-Clause licensed; check the original 7-Scenes data terms separately. Dataset bytes, upstream source, model checkpoints and local build artifacts are excluded from this repository. [Checkpoint metadata](outputs/checkpoint_provenance.json) and SHA256 sidecars document local weights without redistributing them.
 
 The [STEP 34 scripts](outputs/step34_fixed_color_ablation/) and [STEP 35.1 scripts](outputs/step35_loglinear_ablation/) document the locked validation procedure. The initial STEP 35 attempt stopped at a CPU/GPU audit comparison before any update; its [HOLD audit](outputs/step35_loglinear_ablation/training_audit.json) is retained separately from the [passing STEP 35.1 audit](outputs/step35_loglinear_ablation/step35_1/training_audit.json). Reproducing numerical poses requires the exact checkpoint files, data, native DSAC* build and recorded environment.
+
+
+## RQ3 conclusion
+
+Under the six fixed synthetic photometric perturbations, learned projections did not establish a consistent robustness improvement. E had lower absolute 25cm/10° accuracy than D in all six conditions, although its clean-relative degradation was smaller in some conditions. E0 was not evaluated under perturbations, and generalization to real illumination or day/night changes was not tested. See [STEP 30](outputs/step30_photometric_robustness/STEP30_REPORT.md), [STEP 31](outputs/step31_final_test/STEP31_REPORT.md), and [STEP 35.1](outputs/step35_loglinear_ablation/STEP35_1_REPORT.md).
 
 ## Limitations
 

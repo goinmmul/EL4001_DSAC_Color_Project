@@ -1,0 +1,63 @@
+{
+  "status": "PASS",
+  "old_hold_audit_sha256": "2da39a2709ccd66bb74db426f0cad0a9eb345be149a1263200c2a83389996541",
+  "evaluation_config_sha256": "7101fe9693f3a3e2962dae0fc3d2a2f59a7a259d0cbb12701972f02aadce8199",
+  "calibration_stats_sha256": "c7c14a930695c4cf6c5bd5df3f50535da77fbb6e38b843092e137c67edf9ebfc",
+  "manifest_sha256": "3b8addb5cbf97b45b3a38b74aa14bf69c799a88248dac54f3886b34474a6e8d2",
+  "initial_checkpoint_sha256": "4c5ea7362ccf554a50a5e81cf8a8bd349a5b2ee67de342c980f9d3063ddaa23c",
+  "training_frames": 3400,
+  "validation_frames_used_for_calibration": 0,
+  "test_frames_used": 0,
+  "epsilon": 0.00392156862745098,
+  "recomputed_training_moments": {
+    "mu_D": 0.459391739138466,
+    "sigma_D": 0.21373058477698206,
+    "mu_E": -0.9044493892990463,
+    "sigma_E": 0.5274482324839153,
+    "initial_E_gray_mean_after_clip": 0.46246435469474134,
+    "initial_E_gray_std_after_clip": 0.20521228731710203,
+    "initial_D_vs_E_gray_mae": 0.04763079523205991,
+    "initial_E_clipping_ratio": 0.028369074563419118
+  },
+  "synthetic_inputs": {
+    "zero": {
+      "normalized_min": -1.600000023841858,
+      "normalized_max": -1.600000023841858,
+      "gray_min": 0.0,
+      "gray_max": 0.0
+    },
+    "black": {
+      "normalized_min": -1.600000023841858,
+      "normalized_max": -1.600000023841858,
+      "gray_min": 0.0,
+      "gray_max": 0.0
+    },
+    "white": {
+      "normalized_min": 1.709901213645935,
+      "normalized_max": 1.709901213645935,
+      "gray_min": 0.8274753093719482,
+      "gray_max": 0.8274753093719482
+    },
+    "constant": {
+      "normalized_min": 0.5927222967147827,
+      "normalized_max": 0.5927222967147827,
+      "gray_min": 0.5481805801391602,
+      "gray_max": 0.5481805801391602
+    }
+  },
+  "projection_gradient_norm": 0.05677788704633713,
+  "cnn_to_projection_gradient_norm": 0.03264293074607849,
+  "cnn_frozen": true,
+  "optimizer_parameters": [
+    "E.logits"
+  ],
+  "cnn_state_dtype_equal": true,
+  "cnn_state_device_after_move_equal": true,
+  "cnn_state_exact_equal": true,
+  "D_code_sha256_unchanged": {
+    "D_runner": "429d536cd032c9f5e42388412a7f0290ddb7174f888241478a6655c0ee19ae82",
+    "D_projection": "0d679d6ff921468c7798284f97f5b66b6534f79bb54efe7f1a00437b632bac5c",
+    "D_pose_eval": "1bcc90dc8485359255602bed08a076bdb1283e904f960c7f9306a2c532dbeb13",
+    "D_photometric": "2ffff9cd4bbb4e98a937b8b52e4d3e75ef82a4476426a0e6a9caedb6422ceb6c"
+  }
+}

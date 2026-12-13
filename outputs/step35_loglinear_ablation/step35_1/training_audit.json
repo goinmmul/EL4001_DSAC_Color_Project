@@ -1,0 +1,30 @@
+{
+  "completed_updates": 100,
+  "initial_rgb_weights": [
+    0.299,
+    0.587,
+    0.114
+  ],
+  "final_rgb_weights": [
+    0.292109876871109,
+    0.590682327747345,
+    0.11720780283212662
+  ],
+  "rgb_weight_l1_change": 0.013780253708362597,
+  "cnn_state_entries_changed": 0,
+  "first_training_loss": 52.535098178821684,
+  "last_training_loss": 11.439702909350034,
+  "training_loss_min": 4.21022529621716,
+  "training_loss_max": 127.3989032798685,
+  "nan_inf_count": 0,
+  "gradient_norm_min": 0.813531756401062,
+  "gradient_norm_max": 71.57686614990234,
+  "gradient_norm_mean": 12.954539508223533,
+  "validation_loss_gt_pose_objective": 87.42944746017456,
+  "image_order_matched_D": true,
+  "preflight_cnn_gradient_norm": 0.03264293074607849,
+  "checkpoint_sha256": "4dce375c312664caa00ce1b7292bfaa7152c43602f36374b2e37208de530a142",
+  "config_sha256": "7101fe9693f3a3e2962dae0fc3d2a2f59a7a259d0cbb12701972f02aadce8199",
+  "calibration_sha256": "c7c14a930695c4cf6c5bd5df3f50535da77fbb6e38b843092e137c67edf9ebfc",
+  "D_code_unchanged": true
+}

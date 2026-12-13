@@ -1,0 +1,109 @@
+{
+  "status": "fixed before E training and inference; post-Test validation supplement",
+  "method": "E",
+  "formula": "F=sum(softmax(logits)_c * log(RGB_c + 1/255)); gray=clip(mu_D+(F-mu_E)*sigma_D/sigma_E,0,1); output=(gray-0.4)/0.25",
+  "epsilon": 0.00392156862745098,
+  "initial_weights": [
+    0.299,
+    0.587,
+    0.114
+  ],
+  "calibration": "all pixels of 3400 locked training frames only; resized RGB [0,1]; unperturbed; fixed before training",
+  "training": {
+    "seed": 17,
+    "updates": 100,
+    "lr": 0.001,
+    "optimizer": "Adam",
+    "batch_size": 1,
+    "cnn_frozen": true,
+    "sampler": "same torch.randperm generator and train-index order as STEP26 D",
+    "objective": "native DSAC* pose backward_rgb"
+  },
+  "validation": {
+    "sequences": [
+      "01",
+      "02",
+      "04",
+      "06"
+    ],
+    "frames_per_sequence": 50,
+    "total_frames": 200,
+    "E0": [
+      "clean"
+    ],
+    "E": [
+      "clean",
+      "brightness_0.7",
+      "brightness_1.3",
+      "contrast_0.7",
+      "contrast_1.3",
+      "channel_gain_warm",
+      "channel_gain_cool"
+    ],
+    "new_inferences": 1600
+  },
+  "photometric_conditions": [
+    {
+      "id": "brightness_0.7",
+      "kind": "brightness",
+      "factor": 0.7
+    },
+    {
+      "id": "brightness_1.3",
+      "kind": "brightness",
+      "factor": 1.3
+    },
+    {
+      "id": "contrast_0.7",
+      "kind": "contrast",
+      "factor": 0.7
+    },
+    {
+      "id": "contrast_1.3",
+      "kind": "contrast",
+      "factor": 1.3
+    },
+    {
+      "id": "channel_gain_warm",
+      "kind": "channel_gain",
+      "gain": [
+        1.2,
+        1.0,
+        0.8
+      ]
+    },
+    {
+      "id": "channel_gain_cool",
+      "kind": "channel_gain",
+      "gain": [
+        0.8,
+        1.0,
+        1.2
+      ]
+    }
+  ],
+  "paths": {
+    "manifest": "outputs/chess_phase5_1/split_manifest.json",
+    "initial": "outputs/chess_initialization_20000/step15000/checkpoint_00015000.pt",
+    "D_checkpoint": "outputs/cd_pilot_15k_lr1e3_100/D/checkpoint_00000100.pt",
+    "D_log": "outputs/cd_pilot_15k_lr1e3_100/D/events.jsonl",
+    "step30_config": "outputs/step30_photometric_robustness/evaluation_config.json",
+    "D_runner": "scripts/ae_runner.py",
+    "D_projection": "src/color_projection.py",
+    "D_pose_eval": "scripts/chess_pose_eval.py",
+    "D_photometric": "outputs/step30_photometric_robustness/run_step30.py"
+  },
+  "sha256": {
+    "manifest": "3b8addb5cbf97b45b3a38b74aa14bf69c799a88248dac54f3886b34474a6e8d2",
+    "initial": "4c5ea7362ccf554a50a5e81cf8a8bd349a5b2ee67de342c980f9d3063ddaa23c",
+    "D_checkpoint": "512fa7bcb70d15d8b29ae96a1ee9417d8dd82de504ab433c0448d54816bdde9a",
+    "D_log": "bab320784dc82c7af336f832295e0c3e7de5f754b5bca7d90fd0fc30b50df462",
+    "step30_config": "4bdf752e7e9740c52d9859a4f3d82a6dfcb6a01f48a1e1aef8cfe79822f4ae8d",
+    "D_runner": "429d536cd032c9f5e42388412a7f0290ddb7174f888241478a6655c0ee19ae82",
+    "D_projection": "0d679d6ff921468c7798284f97f5b66b6534f79bb54efe7f1a00437b632bac5c",
+    "D_pose_eval": "1bcc90dc8485359255602bed08a076bdb1283e904f960c7f9306a2c532dbeb13",
+    "D_photometric": "2ffff9cd4bbb4e98a937b8b52e4d3e75ef82a4476426a0e6a9caedb6422ceb6c"
+  },
+  "manifest_sha256": "3b8addb5cbf97b45b3a38b74aa14bf69c799a88248dac54f3886b34474a6e8d2",
+  "dataset_stat_sha256": "85eb9dc5444c89c7f720991dd1e77215e9c7bd4e30d18f6e9f2e63274b93374d"
+}

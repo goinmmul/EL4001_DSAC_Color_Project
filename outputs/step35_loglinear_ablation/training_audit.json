@@ -1,0 +1,19 @@
+{
+  "status": "HOLD",
+  "stage": "CNN state integrity preflight before first optimizer update",
+  "completed_updates": 0,
+  "new_pose_inferences": 0,
+  "checkpoint_created": false,
+  "failure_type": "verification code device mismatch",
+  "failure": "torch.equal compared CUDA state_dict tensor with CPU reference tensor, raising RuntimeError before the training log and first optimizer update",
+  "correction_recorded": "train_step35.py now moves the checked state tensor to CPU before comparison; corrected training code was not executed because the user required stopping after technical verification failure",
+  "evaluation_config_sha256": "7101fe9693f3a3e2962dae0fc3d2a2f59a7a259d0cbb12701972f02aadce8199",
+  "calibration_stats_sha256": "c7c14a930695c4cf6c5bd5df3f50535da77fbb6e38b843092e137c67edf9ebfc",
+  "calibration_status": "PASS",
+  "calibration_frames": 3400,
+  "D_code_changed": false,
+  "D_checkpoint_changed": false,
+  "validation_status": "NOT RUN",
+  "E0_status": "NOT RUN",
+  "E_status": "NOT RUN"
+}

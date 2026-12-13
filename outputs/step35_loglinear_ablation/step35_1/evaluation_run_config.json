@@ -1,0 +1,24 @@
+{
+  "status": "fixed before first STEP35.1 pose inference",
+  "parent_config_sha256": "7101fe9693f3a3e2962dae0fc3d2a2f59a7a259d0cbb12701972f02aadce8199",
+  "calibration_sha256": "c7c14a930695c4cf6c5bd5df3f50535da77fbb6e38b843092e137c67edf9ebfc",
+  "checkpoint_sha256": "4dce375c312664caa00ce1b7292bfaa7152c43602f36374b2e37208de530a142",
+  "preflight_audit_sha256": "33ca37011b5cadfb823e04a7951d9df54a7ea860ecb59e0a9a4ecec6840a02f0",
+  "training_audit_sha256": "74430cd3d9343dc05695050d41060e51ecb89239f24235ee50169bbd0d784c34",
+  "manifest_sha256": "3b8addb5cbf97b45b3a38b74aa14bf69c799a88248dac54f3886b34474a6e8d2",
+  "source_step34_sha256": "98c1bae7c076bed6bf3867e74f1f6759c35f65515b0e6711422791066764be39",
+  "source_step30_sha256": "4b5e06bc46f018af1d2e8b7a1ab1e8d2202e860163a9902f6cb9c5567a8d75b1",
+  "jobs": 1600,
+  "seed": 17,
+  "pose": "fresh chess_pose_eval.estimate worker per image; same 64/10px/100px/8 settings as D",
+  "order": [
+    "E0 clean 200",
+    "E clean 200",
+    "E brightness_0.7 200",
+    "E brightness_1.3 200",
+    "E contrast_0.7 200",
+    "E contrast_1.3 200",
+    "E channel_gain_warm 200",
+    "E channel_gain_cool 200"
+  ]
+}

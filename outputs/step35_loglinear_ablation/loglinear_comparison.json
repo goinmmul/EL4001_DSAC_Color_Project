@@ -1,0 +1,139 @@
+{
+  "status": "HOLD",
+  "reason": "E preflight verification error before optimizer update; no E checkpoint or E validation pose results",
+  "new_pose_inferences": 0,
+  "source_clean_step34": "outputs/step34_fixed_color_ablation/fixed_color_comparison.json",
+  "source_clean_step34_sha256": "98c1bae7c076bed6bf3867e74f1f6759c35f65515b0e6711422791066764be39",
+  "existing_clean_reference": {
+    "A": {
+      "overall": {
+        "total": 200,
+        "valid": 200,
+        "failed": 0,
+        "valid_rate": 1.0,
+        "median_translation_cm_failure_as_infinity": 13.277491798545254,
+        "median_rotation_deg_failure_as_infinity": 3.5379278845134787,
+        "median_translation_cm_valid_only": 13.277491798545254,
+        "median_rotation_deg_valid_only": 3.5379278845134787,
+        "accuracy_5cm_5deg": 0.03,
+        "mean_translation_cm_valid_only": 22.23457593472947,
+        "mean_rotation_deg_valid_only": 8.291056664986082,
+        "accuracy_25cm_10deg": 0.71,
+        "failure_rate": 0.0
+      },
+      "source": "outputs/chess_initialization_20000/pose_15000.json"
+    },
+    "B-R": {
+      "overall": {
+        "total": 200,
+        "valid": 200,
+        "failed": 0,
+        "valid_rate": 1.0,
+        "median_translation_cm_failure_as_infinity": 14.80415752066574,
+        "median_rotation_deg_failure_as_infinity": 3.72288099867463,
+        "median_translation_cm_valid_only": 14.80415752066574,
+        "median_rotation_deg_valid_only": 3.72288099867463,
+        "accuracy_5cm_5deg": 0.075,
+        "mean_translation_cm_valid_only": 27.993546398732903,
+        "mean_rotation_deg_valid_only": 10.482999343789569,
+        "accuracy_25cm_10deg": 0.59,
+        "failure_rate": 0.0
+      },
+      "source": "new STEP34 inference"
+    },
+    "B-G": {
+      "overall": {
+        "total": 200,
+        "valid": 200,
+        "failed": 0,
+        "valid_rate": 1.0,
+        "median_translation_cm_failure_as_infinity": 15.555944691560288,
+        "median_rotation_deg_failure_as_infinity": 4.237353151703364,
+        "median_translation_cm_valid_only": 15.555944691560288,
+        "median_rotation_deg_valid_only": 4.237353151703364,
+        "accuracy_5cm_5deg": 0.005,
+        "mean_translation_cm_valid_only": 25.606805048167033,
+        "mean_rotation_deg_valid_only": 9.150909314522366,
+        "accuracy_25cm_10deg": 0.66,
+        "failure_rate": 0.0
+      },
+      "source": "new STEP34 inference"
+    },
+    "B-B": {
+      "overall": {
+        "total": 200,
+        "valid": 200,
+        "failed": 0,
+        "valid_rate": 1.0,
+        "median_translation_cm_failure_as_infinity": 18.62994465958168,
+        "median_rotation_deg_failure_as_infinity": 4.483983004885774,
+        "median_translation_cm_valid_only": 18.62994465958168,
+        "median_rotation_deg_valid_only": 4.483983004885774,
+        "accuracy_5cm_5deg": 0.02,
+        "mean_translation_cm_valid_only": 41.064698210967,
+        "mean_rotation_deg_valid_only": 12.151434908233565,
+        "accuracy_25cm_10deg": 0.56,
+        "failure_rate": 0.0
+      },
+      "source": "new STEP34 inference"
+    },
+    "Initial": {
+      "overall": {
+        "total": 200,
+        "valid": 200,
+        "failed": 0,
+        "valid_rate": 1.0,
+        "median_translation_cm_failure_as_infinity": 13.53197733053133,
+        "median_rotation_deg_failure_as_infinity": 3.5964178481452715,
+        "median_translation_cm_valid_only": 13.53197733053133,
+        "median_rotation_deg_valid_only": 3.5964178481452715,
+        "accuracy_5cm_5deg": 0.035,
+        "mean_translation_cm_valid_only": 22.436370512178847,
+        "mean_rotation_deg_valid_only": 8.265714486194515,
+        "accuracy_25cm_10deg": 0.68,
+        "failure_rate": 0.0
+      },
+      "source": "outputs/step29_final_lr_analysis/pose_comparison.json"
+    },
+    "C": {
+      "overall": {
+        "total": 200,
+        "valid": 200,
+        "failed": 0,
+        "valid_rate": 1.0,
+        "median_translation_cm_failure_as_infinity": 13.492686791760004,
+        "median_rotation_deg_failure_as_infinity": 3.5777062391147645,
+        "median_translation_cm_valid_only": 13.492686791760004,
+        "median_rotation_deg_valid_only": 3.5777062391147645,
+        "accuracy_5cm_5deg": 0.03,
+        "mean_translation_cm_valid_only": 22.44371999331771,
+        "mean_rotation_deg_valid_only": 8.331798206509044,
+        "accuracy_25cm_10deg": 0.7,
+        "failure_rate": 0.0
+      },
+      "source": "outputs/step29_final_lr_analysis/pose_comparison.json"
+    },
+    "D": {
+      "overall": {
+        "total": 200,
+        "valid": 200,
+        "failed": 0,
+        "valid_rate": 1.0,
+        "median_translation_cm_failure_as_infinity": 13.575630443946245,
+        "median_rotation_deg_failure_as_infinity": 3.5659742713602,
+        "median_translation_cm_valid_only": 13.575630443946245,
+        "median_rotation_deg_valid_only": 3.5659742713602,
+        "accuracy_5cm_5deg": 0.025,
+        "mean_translation_cm_valid_only": 23.043712484139323,
+        "mean_rotation_deg_valid_only": 8.40856481733449,
+        "accuracy_25cm_10deg": 0.685,
+        "failure_rate": 0.0
+      },
+      "source": "outputs/step29_final_lr_analysis/pose_comparison.json"
+    }
+  },
+  "E0": "NOT RUN",
+  "E": "NOT RUN",
+  "D_vs_E_robustness": "NOT AVAILABLE",
+  "paired_comparison": "NOT AVAILABLE"
+}

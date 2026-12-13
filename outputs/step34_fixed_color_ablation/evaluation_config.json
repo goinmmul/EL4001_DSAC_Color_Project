@@ -1,0 +1,47 @@
+{
+  "status": "pre-inference fixed; retrospective supplement after STEP31; no Test inference",
+  "methods": [
+    "A",
+    "B-R",
+    "B-G",
+    "B-B",
+    "Initial",
+    "C",
+    "D"
+  ],
+  "new_inference_methods": [
+    "B-R",
+    "B-G",
+    "B-B"
+  ],
+  "new_inference_count": 600,
+  "clean_only": true,
+  "seed": 17,
+  "manifest": "outputs/chess_phase5_1/split_manifest.json",
+  "manifest_sha256": "3b8addb5cbf97b45b3a38b74aa14bf69c799a88248dac54f3886b34474a6e8d2",
+  "sequences": [
+    "01",
+    "02",
+    "04",
+    "06"
+  ],
+  "frames_per_sequence": 50,
+  "total_frames": 200,
+  "initial_checkpoint": "outputs/chess_initialization_20000/step15000/checkpoint_00015000.pt",
+  "initial_checkpoint_sha256": "4c5ea7362ccf554a50a5e81cf8a8bd349a5b2ee67de342c980f9d3063ddaa23c",
+  "cd_checkpoints_sha256": {
+    "C": "ada4bc520c51ccf215e2d855f5b9cac4e02bc0263d72685ec25f54ed6fa3bb1d",
+    "D": "512fa7bcb70d15d8b29ae96a1ee9417d8dd82de504ab433c0448d54816bdde9a"
+  },
+  "reused_sources_sha256": {
+    "outputs/chess_initialization_20000/pose_15000.json": "0913fb970483a78fe8f76fe5a14a3356ce51413e424ef2348f51ba350eccd2d7",
+    "outputs/step29_final_lr_analysis/pose_comparison.json": "5245ea423773c85c8581a718ecc3ab63b74219c2359df8684363c44cb110bba7"
+  },
+  "preprocessing": {
+    "A": "unmodified upstream CamLocDataset mode=0 augment=False: skimage.imread -> ToPILImage -> Resize(480) -> PIL Grayscale -> ToTensor -> Normalize(mean=0.4,std=0.25)",
+    "B": "RGBDataset: skimage.imread -> ToPILImage -> Resize(480) -> ToTensor RGB [0,1]; select one channel -> Normalize(mean=0.4,std=0.25)",
+    "Initial": "RGBDataset then continuous float luma 0.299 R + 0.587 G + 0.114 B, same normalization"
+  },
+  "inference": "chess_pose_eval.estimate: fresh spawned DSAC* worker per image; forward_rgb 64 hypotheses, 10px inlier threshold, 100px max reprojection error, 8 refinements; native ThreadRand default seed 1305 per fresh worker; Python/NumPy/Torch seed 17 per method",
+  "reuse_note": "A legacy 15k pose result lacks an explicit Python seed field; its unaugmented official loader and the same fresh-worker forward_rgb wrapper use the native fixed default RNG seed. Reuse is limited to the verified same 200 ordered frames, checkpoint step, manifest and pose rows."
+}

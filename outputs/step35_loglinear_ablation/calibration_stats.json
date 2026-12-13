@@ -1,0 +1,46 @@
+{
+  "manifest_sha256": "3b8addb5cbf97b45b3a38b74aa14bf69c799a88248dac54f3886b34474a6e8d2",
+  "config_sha256": "7101fe9693f3a3e2962dae0fc3d2a2f59a7a259d0cbb12701972f02aadce8199",
+  "frames": 3400,
+  "pixel_count": 1044480000,
+  "mu_D": 0.459391739138466,
+  "sigma_D": 0.21373058477698206,
+  "mu_E": -0.9044493892990463,
+  "sigma_E": 0.5274482324839153,
+  "initial_D_gray_mean": 0.459391739138466,
+  "initial_D_gray_std": 0.21373058477698206,
+  "initial_E_gray_mean_after_clip": 0.46246435469474134,
+  "initial_E_gray_std_after_clip": 0.20521228731710203,
+  "initial_D_vs_E_gray_mae": 0.04763079523205991,
+  "initial_D_vs_E_normalized_mae": 0.19052318092823964,
+  "initial_E_clipping_ratio": 0.028369074563419118,
+  "synthetic_preflight": {
+    "zero": {
+      "output_min": -1.600000023841858,
+      "output_max": -1.600000023841858,
+      "finite": true
+    },
+    "black": {
+      "output_min": -1.600000023841858,
+      "output_max": -1.600000023841858,
+      "finite": true
+    },
+    "white": {
+      "output_min": 1.709901213645935,
+      "output_max": 1.709901213645935,
+      "finite": true
+    },
+    "constant": {
+      "output_min": 0.5927222967147827,
+      "output_max": 0.5927222967147827,
+      "finite": true
+    }
+  },
+  "projection_gradient_norm": 0.05677788704633713,
+  "d_code_unchanged_sha256": {
+    "D_runner": "429d536cd032c9f5e42388412a7f0290ddb7174f888241478a6655c0ee19ae82",
+    "D_projection": "0d679d6ff921468c7798284f97f5b66b6534f79bb54efe7f1a00437b632bac5c",
+    "D_pose_eval": "1bcc90dc8485359255602bed08a076bdb1283e904f960c7f9306a2c532dbeb13",
+    "D_photometric": "2ffff9cd4bbb4e98a937b8b52e4d3e75ef82a4476426a0e6a9caedb6422ceb6c"
+  }
+}

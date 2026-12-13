@@ -1,57 +1,60 @@
-# DSAC* RGB Color Projection Study
+# DSAC* Color Representation Study
 
-**Project status: EXPERIMENTS CLOSED.** This repository contains the project code, locked evaluation configurations, selected machine-readable results, and the [final evidence report](FINAL_PROJECT_REPORT.md). Training and inference are complete.
+**Project status: EXPERIMENTS CLOSED.** The [final report](FINAL_PROJECT_REPORT.md), [source-linked summary](EXPERIMENT_SUMMARY.csv), and [evidence index](EVIDENCE_INDEX.md) cover the completed experiments. STEP 34 and STEP 35.1 are post-Test validation supplements; they do not change the independent Test record.
 
-## Research motivation
+## Motivation and research questions
 
-DSAC* camera relocalization uses a one-channel image. We studied whether a learned RGB-to-gray input projection changes localization accuracy or synthetic photometric robustness, and whether training that same projection from a reprojection objective (Method C) or a pose objective (Method D) produces different outcomes. The [original A–E design](protocol/EXPERIMENT_PROTOCOL_KO.md) treated C versus D as the primary controlled comparison.
+DSAC* relocalizes a camera from a one-channel image. We examined fixed RGB representations and learned RGB-to-gray projections on 7-Scenes Chess. The midterm questions concern single-channel sufficiency (RQ1-1), linear versus log-linear projection (RQ1-2), the effect of two supervision choices on grayscale conversion under matched initialization and budget (RQ2-1), and how to define reprojection loss (RQ2-2). **C versus D remains the central controlled comparison.** RQ2-2 led to a specified and implemented loss; its relative optimality was not tested. See [PROJECT_STATUS.md](PROJECT_STATUS.md) and the [original protocol](protocol/EXPERIMENT_PROTOCOL_KO.md).
 
-## Completed methods
+## Methods and scope
 
-| Name | Input and training | Completed scope |
+All final validation comparisons use the same 15,000-update scene-coordinate CNN checkpoint. A, B, and Initial use it without further training. C, D, and E train projection logits for 100 updates with the CNN frozen, seed 17 and Adam LR 1e-3 for the final matched comparison. C uses the chosen GT-pose reprojection objective; D and E use native DSAC* pose supervision. C/D also have a separate LR 1e-2 validation ablation.
+
+| Method | Input representation | Completed evaluation |
 |---|---|---|
-| Initial | Continuous float RGB luma projection with weights (0.299, 0.587, 0.114) and the shared 15k CNN | Reference for final comparisons |
-| C | Learned softmax RGB mixing, GT-pose reprojection objective | Frozen-CNN pilots at LR 1e-3 and 1e-2 |
-| D | Same learned mixing, DSAC* pose objective | Frozen-CNN pilots at LR 1e-3 and 1e-2 |
+| A | Official upstream PIL grayscale, including 8-bit conversion | Clean validation only |
+| B-R / B-G / B-B | One resized float RGB channel with DSAC* normalization | Clean validation only; no channel-specific CNN training |
+| Initial | Continuous float luma `(0.299 R + 0.587 G + 0.114 B)` | Validation and 100-frame Test pilot |
+| C | Learned softmax linear RGB mix, reprojection supervision | Validation and 100-frame Test pilot |
+| D | Learned softmax linear RGB mix, pose supervision | Validation and 100-frame Test pilot |
+| E0 / E | Initial / learned log-linear RGB mix, fixed training-split calibration | Clean E0 and clean plus six photometric validation conditions for E |
 
-**Initial is not official Method A.** A uses PIL grayscale conversion, including 8-bit quantization. The planned single-channel B-R/B-G/B-B methods and log-linear E do not have completed matched final evaluations. E's formula was never finalized. See the [final report](FINAL_PROJECT_REPORT.md) and [projection code](src/color_projection.py).
+**Initial and official A are different inputs.** A follows the upstream resize → PIL grayscale → tensor → normalization path; Initial mixes resized float RGB before normalization. The [STEP 34 result](outputs/step34_fixed_color_ablation/fixed_color_comparison.json) measures their input and pose differences.
 
-## Dataset and evaluation protocol
+E uses `F = Σ softmax(θ)_c log(I_c + 1/255)` and `gray_E = clip(μ_D + (F − μ_E) σ_D/σ_E, 0, 1)`, then `(gray_E − 0.4)/0.25`. The four moments are fixed from all pixels in **3,400 training images**, without validation or Test input. This single-image adaptation differs from the pairwise rescaling and matchability objective in [Clement et al., Section III-B](https://arxiv.org/html/1904.01080v5); it is not a full reproduction. See [the E source](outputs/step35_loglinear_ablation/loglinear_projection.py), [calibration](outputs/step35_loglinear_ablation/calibration_stats.json), and [STEP 35.1 report](outputs/step35_loglinear_ablation/STEP35_1_REPORT.md).
 
-The study uses the official Microsoft 7-Scenes **Chess** sequence split: training-side sequences 01, 02, 04, 06 and independent Test sequences 03, 05. The [locked training manifest](outputs/chess_phase5_1/split_manifest.json) defines 3,400 training, 200 validation, and 400 embargo frames. Validation evaluation uses 50 frames from each training sequence, 200 total.
+## Dataset and evaluation
 
-The independent Test evaluation uses the [pre-inference Test manifest](outputs/step31_final_test/test_manifest.json): **50 frames from each Test sequence, 100 total**. It is a held-out pilot, **not** a full 2,000-frame Test benchmark. Train/Validation/Test image-ID overlap was zero. Model selection used validation only; C and D LR 1e-3 were chosen after comparing the six-condition mean validation 25cm/10° accuracy. No Test result was used to select a model. The selection rule and checkpoint digests are in the [Test configuration](outputs/step31_final_test/evaluation_config.json).
+The official Chess training sequences are 01, 02, 04, 06; the official Test sequences are 03 and 05. The [locked manifest](outputs/chess_phase5_1/split_manifest.json) assigns 3,400 train, 200 validation, and 400 embargo frames. Validation uses 50 frames from each training sequence. STEP 34/35.1 use these same 200 clean frames. E0 is clean-only; E uses Clean and the [six fixed STEP 30 perturbations](outputs/step30_photometric_robustness/evaluation_config.json): brightness 0.7/1.3, contrast 0.7/1.3, and warm/cool channel gain on float RGB before projection.
 
-The six synthetic conditions were fixed before their evaluation: brightness factors 0.7/1.3, contrast factors 0.7/1.3, and warm/cool RGB channel gains. They are applied to float RGB before projection, independently and with clipping to [0,1]. The exact formulas and seed policy are in the [validation configuration](outputs/step30_photometric_robustness/evaluation_config.json). Its brightness operation is multiplicative; the older general [ae_eval.py](scripts/ae_eval.py) helper uses an additive brightness argument.
+The independent [Test manifest](outputs/step31_final_test/test_manifest.json) contains **50 frames per Test sequence, 100 total**. It is a held-out pilot, not the full 2,000-frame Test benchmark. Only Initial, C LR 1e-3 and D LR 1e-3 were tested. Their LR choice used the six-condition mean validation 25cm/10° accuracy after STEP 30; Test results were not used for selection. **A, B, and E have no Test results.**
+
+## Main validation results
+
+Clean 200-frame pose accuracy below is from [STEP 34](outputs/step34_fixed_color_ablation/fixed_color_comparison.json) and [STEP 35.1](outputs/step35_loglinear_ablation/step35_1/loglinear_comparison.json). All methods generated 200/200 valid poses on Clean, but validity alone does not imply accurate localization.
+
+| Method | 5cm/5° | 25cm/10° |
+|---|---:|---:|
+| A | 3.0% | 71.0% |
+| B-R | 7.5% | 59.0% |
+| B-G | 0.5% | 66.0% |
+| B-B | 2.0% | 56.0% |
+| Initial | 3.5% | 68.0% |
+| C LR 1e-3 | 3.0% | 70.0% |
+| D LR 1e-3 | 2.5% | 68.5% |
+| E0 | 1.0% | 55.0% |
+| E | 0.5% | 54.5% |
+
+E's six-perturbation mean 25cm/10° validation accuracy was **41.58%**, versus **60.08%** for D. These are absolute perturbed accuracies. Clean-relative drops are reported separately in the [STEP 35.1 result](outputs/step35_loglinear_ablation/step35_1/loglinear_comparison.json). E0 was not evaluated under perturbations, so the D/E robustness gap cannot be attributed solely to E weight training. The independent 100-frame Test pilot remains mixed: Clean 25cm/10° was 89% Initial and 90% for C/D, while Clean 5cm/5° was 14% Initial, 11% C and 13% D ([Test result](outputs/step31_final_test/final_test_results.json)).
 
 ## Installation and reproduction
 
-The published code requires an NVIDIA CUDA environment and a separate upstream DSAC* checkout. **Dataset images and model checkpoints are not published** here; source manifests, [checkpoint metadata and hashes](outputs/checkpoint_provenance.json), and results are published. Without the exact checkpoints and 7-Scenes Chess data, the recorded pose results cannot be reproduced byte for byte.
+The code requires an NVIDIA CUDA environment, a separate upstream DSAC* checkout and the licensed 7-Scenes Chess images. The published [environment.yml](environment.yml) is an earlier candidate; recorded experiments used Conda `dsac-abi1`, Python 3.10 and PyTorch 2.7.1+cu126. Follow the [upstream compatibility notes](docs/UPSTREAM_COMPATIBILITY.md) and [setup script](scripts/prepare_upstream.sh). The upstream DSAC* source is BSD-3-Clause licensed; check the original 7-Scenes data terms separately. Dataset bytes, upstream source, model checkpoints and local build artifacts are excluded from this repository. [Checkpoint metadata](outputs/checkpoint_provenance.json) and SHA256 sidecars document local weights without redistributing them.
 
-1. Clone this repository and inspect [upstream compatibility notes](docs/UPSTREAM_COMPATIBILITY.md). The included [environment.yml](environment.yml) is an earlier candidate environment, **not** the exact experiment environment. Recorded runs used Conda dsac-abi1, Python 3.10, PyTorch 2.7.1+cu126, and upstream DSAC* commit 308775fa2210c29a3f3e6beab418ed48c8fdc30a; see the [LR audit](outputs/cd_pilot_15k_lr1e2_100/audit_metrics.json).
-2. Obtain the official DSAC* source and Chess dataset under the ignored external/ tree, following [scripts/prepare_upstream.sh](scripts/prepare_upstream.sh) and the official upstream setup instructions. Build and verify the DSAC* C++ extension for the local compiler/OpenCV ABI. The upstream source is BSD-3-Clause licensed; check the original 7-Scenes terms before downloading or using the dataset. Neither upstream source nor dataset bytes are redistributed here.
-3. Place the exact initialization and C/D checkpoints at the paths recorded in the [Test configuration](outputs/step31_final_test/evaluation_config.json), and verify their SHA256 sidecars. Review the [Test manifest](outputs/step31_final_test/test_manifest.json), [validation photometric configuration](outputs/step30_photometric_robustness/evaluation_config.json), and historical execution scripts under outputs/step29_final_lr_analysis/, outputs/step30_photometric_robustness/, and outputs/step31_final_test/ before independent reproduction.
-
-The repository's [source](src/), [scripts](scripts/), [protocol](protocol/), [evidence index](EVIDENCE_INDEX.md), and [experiment summary CSV](EXPERIMENT_SUMMARY.csv) can be inspected without local data and weights.
-
-## Main results
-
-The table reports **25cm/10° accuracy** for validation-selected C/D LR 1e-3. Values come from [validation robustness results](outputs/step30_photometric_robustness/robustness_comparison.json) and the [100-frame Test pilot](outputs/step31_final_test/final_test_results.json). These splits are not pooled.
-
-| Condition | Validation Initial / C / D | Test Initial / C / D |
-|---|---:|---:|
-| Clean | 68.0% / 70.0% / 68.5% | 89% / 90% / 90% |
-| Brightness 0.7 | 57.0% / 57.5% / 56.0% | 69% / 70% / 70% |
-| Brightness 1.3 | 49.5% / 49.0% / 50.0% | 55% / 54% / 53% |
-| Contrast 0.7 | 59.5% / 59.0% / 60.0% | 66% / 65% / 68% |
-| Contrast 1.3 | 56.0% / 56.5% / 58.0% | 79% / 79% / 76% |
-| Warm gain | 65.5% / 66.5% / 66.5% | 82% / 82% / 82% |
-| Cool gain | 70.5% / 71.5% / 70.0% | 93% / 95% / 93% |
-
-Larger LR changed RGB weights and scene-coordinate predictions more, but did not consistently improve pose accuracy. The Test pilot showed mixed gains and regressions. Clean Test 25cm/10° was 89% Initial versus 90% C and D; the primary 5cm/5° measure was 14% Initial, 11% C, and 13% D. See the [final report](FINAL_PROJECT_REPORT.md) for definitions, paired results, and provenance.
+The [STEP 34 scripts](outputs/step34_fixed_color_ablation/) and [STEP 35.1 scripts](outputs/step35_loglinear_ablation/) document the locked validation procedure. The initial STEP 35 attempt stopped at a CPU/GPU audit comparison before any update; its [HOLD audit](outputs/step35_loglinear_ablation/training_audit.json) is retained separately from the [passing STEP 35.1 audit](outputs/step35_loglinear_ablation/step35_1/training_audit.json). Reproducing numerical poses requires the exact checkpoint files, data, native DSAC* build and recorded environment.
 
 ## Limitations
 
-The final study covers one scene and one training seed. C/D pilots froze the CNN, and the initial CNN stage used a different augmentation policy. Photometric changes are synthetic. The Test evaluation includes 100 selected frames rather than the complete 2,000-frame benchmark. Initial does not represent official PIL Method A. Missing A/B/E comparisons, multi-seed uncertainty, and full-benchmark results are outside the completed evidence. Observed associations between scene-coordinate metrics and pose error are not causal claims. [Final report](FINAL_PROJECT_REPORT.md).
+The experiments cover one scene, one projection-training seed, 100-update projection pilots and a frozen CNN. B uses channel substitution without channel-specific CNN retraining. E's calibration changes the initial representation even with D's starting RGB weights. The six illumination changes are synthetic. Validation frames are temporally related; the independent Test pilot covers 100 selected images and excludes A/B/E. The chosen reprojection loss was defined and implemented, but no relative optimality claim was tested. Multiple seeds and the full Test benchmark are not completed. The results do not establish a general optimum color representation or causal mechanism.
 
 **EXPERIMENTS CLOSED.**

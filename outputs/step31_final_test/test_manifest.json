@@ -1,0 +1,725 @@
+{
+  "evaluation_scope": "held-out pilot, not full 7-Scenes benchmark",
+  "dataset": "official Microsoft 7-Scenes Chess split as linked by upstream setup_7scenes.py",
+  "source_train_split_sha256": "995e1b1a061737c86ad5c2f42e701fa68b8c47b043a23a3b74c5ec9178169719",
+  "source_test_split_sha256": "9e020cea4a6120181bd8d89e3d3ac6fdb928f226332340a87be998d764b4f401",
+  "full_train_image_ids_sha256": "25bb5c130b2e2abbc8f14801656866fb1fbc6174e562b19f0a996a9000650213",
+  "full_test_image_ids_sha256": "104f917bac0c6aa87cfcdeeede1095be06b8d45222ff81aa997df8b481c85d74",
+  "training_manifest_sha256": "3b8addb5cbf97b45b3a38b74aa14bf69c799a88248dac54f3886b34474a6e8d2",
+  "selection_rule": "sort filenames per official test sequence; select zero-based indices 10+20*k for k=0..49",
+  "full_test_images_per_sequence": 1000,
+  "selected_images_per_sequence": 50,
+  "train_sequences": [
+    "01",
+    "02",
+    "04",
+    "06"
+  ],
+  "test_sequences": [
+    "03",
+    "05"
+  ],
+  "train_validation_test_image_overlap": 0,
+  "records": [
+    {
+      "sequence": "03",
+      "bin": 0,
+      "image": "seq-03-frame-000010.color.png",
+      "pose": "seq-03-frame-000010.pose.txt",
+      "calibration": "seq-03-frame-000010.calibration.txt"
+    },
+    {
+      "sequence": "03",
+      "bin": 1,
+      "image": "seq-03-frame-000030.color.png",
+      "pose": "seq-03-frame-000030.pose.txt",
+      "calibration": "seq-03-frame-000030.calibration.txt"
+    },
+    {
+      "sequence": "03",
+      "bin": 2,
+      "image": "seq-03-frame-000050.color.png",
+      "pose": "seq-03-frame-000050.pose.txt",
+      "calibration": "seq-03-frame-000050.calibration.txt"
+    },
+    {
+      "sequence": "03",
+      "bin": 3,
+      "image": "seq-03-frame-000070.color.png",
+      "pose": "seq-03-frame-000070.pose.txt",
+      "calibration": "seq-03-frame-000070.calibration.txt"
+    },
+    {
+      "sequence": "03",
+      "bin": 4,
+      "image": "seq-03-frame-000090.color.png",
+      "pose": "seq-03-frame-000090.pose.txt",
+      "calibration": "seq-03-frame-000090.calibration.txt"
+    },
+    {
+      "sequence": "03",
+      "bin": 5,
+      "image": "seq-03-frame-000110.color.png",
+      "pose": "seq-03-frame-000110.pose.txt",
+      "calibration": "seq-03-frame-000110.calibration.txt"
+    },
+    {
+      "sequence": "03",
+      "bin": 6,
+      "image": "seq-03-frame-000130.color.png",
+      "pose": "seq-03-frame-000130.pose.txt",
+      "calibration": "seq-03-frame-000130.calibration.txt"
+    },
+    {
+      "sequence": "03",
+      "bin": 7,
+      "image": "seq-03-frame-000150.color.png",
+      "pose": "seq-03-frame-000150.pose.txt",
+      "calibration": "seq-03-frame-000150.calibration.txt"
+    },
+    {
+      "sequence": "03",
+      "bin": 8,
+      "image": "seq-03-frame-000170.color.png",
+      "pose": "seq-03-frame-000170.pose.txt",
+      "calibration": "seq-03-frame-000170.calibration.txt"
+    },
+    {
+      "sequence": "03",
+      "bin": 9,
+      "image": "seq-03-frame-000190.color.png",
+      "pose": "seq-03-frame-000190.pose.txt",
+      "calibration": "seq-03-frame-000190.calibration.txt"
+    },
+    {
+      "sequence": "03",
+      "bin": 10,
+      "image": "seq-03-frame-000210.color.png",
+      "pose": "seq-03-frame-000210.pose.txt",
+      "calibration": "seq-03-frame-000210.calibration.txt"
+    },
+    {
+      "sequence": "03",
+      "bin": 11,
+      "image": "seq-03-frame-000230.color.png",
+      "pose": "seq-03-frame-000230.pose.txt",
+      "calibration": "seq-03-frame-000230.calibration.txt"
+    },
+    {
+      "sequence": "03",
+      "bin": 12,
+      "image": "seq-03-frame-000250.color.png",
+      "pose": "seq-03-frame-000250.pose.txt",
+      "calibration": "seq-03-frame-000250.calibration.txt"
+    },
+    {
+      "sequence": "03",
+      "bin": 13,
+      "image": "seq-03-frame-000270.color.png",
+      "pose": "seq-03-frame-000270.pose.txt",
+      "calibration": "seq-03-frame-000270.calibration.txt"
+    },
+    {
+      "sequence": "03",
+      "bin": 14,
+      "image": "seq-03-frame-000290.color.png",
+      "pose": "seq-03-frame-000290.pose.txt",
+      "calibration": "seq-03-frame-000290.calibration.txt"
+    },
+    {
+      "sequence": "03",
+      "bin": 15,
+      "image": "seq-03-frame-000310.color.png",
+      "pose": "seq-03-frame-000310.pose.txt",
+      "calibration": "seq-03-frame-000310.calibration.txt"
+    },
+    {
+      "sequence": "03",
+      "bin": 16,
+      "image": "seq-03-frame-000330.color.png",
+      "pose": "seq-03-frame-000330.pose.txt",
+      "calibration": "seq-03-frame-000330.calibration.txt"
+    },
+    {
+      "sequence": "03",
+      "bin": 17,
+      "image": "seq-03-frame-000350.color.png",
+      "pose": "seq-03-frame-000350.pose.txt",
+      "calibration": "seq-03-frame-000350.calibration.txt"
+    },
+    {
+      "sequence": "03",
+      "bin": 18,
+      "image": "seq-03-frame-000370.color.png",
+      "pose": "seq-03-frame-000370.pose.txt",
+      "calibration": "seq-03-frame-000370.calibration.txt"
+    },
+    {
+      "sequence": "03",
+      "bin": 19,
+      "image": "seq-03-frame-000390.color.png",
+      "pose": "seq-03-frame-000390.pose.txt",
+      "calibration": "seq-03-frame-000390.calibration.txt"
+    },
+    {
+      "sequence": "03",
+      "bin": 20,
+      "image": "seq-03-frame-000410.color.png",
+      "pose": "seq-03-frame-000410.pose.txt",
+      "calibration": "seq-03-frame-000410.calibration.txt"
+    },
+    {
+      "sequence": "03",
+      "bin": 21,
+      "image": "seq-03-frame-000430.color.png",
+      "pose": "seq-03-frame-000430.pose.txt",
+      "calibration": "seq-03-frame-000430.calibration.txt"
+    },
+    {
+      "sequence": "03",
+      "bin": 22,
+      "image": "seq-03-frame-000450.color.png",
+      "pose": "seq-03-frame-000450.pose.txt",
+      "calibration": "seq-03-frame-000450.calibration.txt"
+    },
+    {
+      "sequence": "03",
+      "bin": 23,
+      "image": "seq-03-frame-000470.color.png",
+      "pose": "seq-03-frame-000470.pose.txt",
+      "calibration": "seq-03-frame-000470.calibration.txt"
+    },
+    {
+      "sequence": "03",
+      "bin": 24,
+      "image": "seq-03-frame-000490.color.png",
+      "pose": "seq-03-frame-000490.pose.txt",
+      "calibration": "seq-03-frame-000490.calibration.txt"
+    },
+    {
+      "sequence": "03",
+      "bin": 25,
+      "image": "seq-03-frame-000510.color.png",
+      "pose": "seq-03-frame-000510.pose.txt",
+      "calibration": "seq-03-frame-000510.calibration.txt"
+    },
+    {
+      "sequence": "03",
+      "bin": 26,
+      "image": "seq-03-frame-000530.color.png",
+      "pose": "seq-03-frame-000530.pose.txt",
+      "calibration": "seq-03-frame-000530.calibration.txt"
+    },
+    {
+      "sequence": "03",
+      "bin": 27,
+      "image": "seq-03-frame-000550.color.png",
+      "pose": "seq-03-frame-000550.pose.txt",
+      "calibration": "seq-03-frame-000550.calibration.txt"
+    },
+    {
+      "sequence": "03",
+      "bin": 28,
+      "image": "seq-03-frame-000570.color.png",
+      "pose": "seq-03-frame-000570.pose.txt",
+      "calibration": "seq-03-frame-000570.calibration.txt"
+    },
+    {
+      "sequence": "03",
+      "bin": 29,
+      "image": "seq-03-frame-000590.color.png",
+      "pose": "seq-03-frame-000590.pose.txt",
+      "calibration": "seq-03-frame-000590.calibration.txt"
+    },
+    {
+      "sequence": "03",
+      "bin": 30,
+      "image": "seq-03-frame-000610.color.png",
+      "pose": "seq-03-frame-000610.pose.txt",
+      "calibration": "seq-03-frame-000610.calibration.txt"
+    },
+    {
+      "sequence": "03",
+      "bin": 31,
+      "image": "seq-03-frame-000630.color.png",
+      "pose": "seq-03-frame-000630.pose.txt",
+      "calibration": "seq-03-frame-000630.calibration.txt"
+    },
+    {
+      "sequence": "03",
+      "bin": 32,
+      "image": "seq-03-frame-000650.color.png",
+      "pose": "seq-03-frame-000650.pose.txt",
+      "calibration": "seq-03-frame-000650.calibration.txt"
+    },
+    {
+      "sequence": "03",
+      "bin": 33,
+      "image": "seq-03-frame-000670.color.png",
+      "pose": "seq-03-frame-000670.pose.txt",
+      "calibration": "seq-03-frame-000670.calibration.txt"
+    },
+    {
+      "sequence": "03",
+      "bin": 34,
+      "image": "seq-03-frame-000690.color.png",
+      "pose": "seq-03-frame-000690.pose.txt",
+      "calibration": "seq-03-frame-000690.calibration.txt"
+    },
+    {
+      "sequence": "03",
+      "bin": 35,
+      "image": "seq-03-frame-000710.color.png",
+      "pose": "seq-03-frame-000710.pose.txt",
+      "calibration": "seq-03-frame-000710.calibration.txt"
+    },
+    {
+      "sequence": "03",
+      "bin": 36,
+      "image": "seq-03-frame-000730.color.png",
+      "pose": "seq-03-frame-000730.pose.txt",
+      "calibration": "seq-03-frame-000730.calibration.txt"
+    },
+    {
+      "sequence": "03",
+      "bin": 37,
+      "image": "seq-03-frame-000750.color.png",
+      "pose": "seq-03-frame-000750.pose.txt",
+      "calibration": "seq-03-frame-000750.calibration.txt"
+    },
+    {
+      "sequence": "03",
+      "bin": 38,
+      "image": "seq-03-frame-000770.color.png",
+      "pose": "seq-03-frame-000770.pose.txt",
+      "calibration": "seq-03-frame-000770.calibration.txt"
+    },
+    {
+      "sequence": "03",
+      "bin": 39,
+      "image": "seq-03-frame-000790.color.png",
+      "pose": "seq-03-frame-000790.pose.txt",
+      "calibration": "seq-03-frame-000790.calibration.txt"
+    },
+    {
+      "sequence": "03",
+      "bin": 40,
+      "image": "seq-03-frame-000810.color.png",
+      "pose": "seq-03-frame-000810.pose.txt",
+      "calibration": "seq-03-frame-000810.calibration.txt"
+    },
+    {
+      "sequence": "03",
+      "bin": 41,
+      "image": "seq-03-frame-000830.color.png",
+      "pose": "seq-03-frame-000830.pose.txt",
+      "calibration": "seq-03-frame-000830.calibration.txt"
+    },
+    {
+      "sequence": "03",
+      "bin": 42,
+      "image": "seq-03-frame-000850.color.png",
+      "pose": "seq-03-frame-000850.pose.txt",
+      "calibration": "seq-03-frame-000850.calibration.txt"
+    },
+    {
+      "sequence": "03",
+      "bin": 43,
+      "image": "seq-03-frame-000870.color.png",
+      "pose": "seq-03-frame-000870.pose.txt",
+      "calibration": "seq-03-frame-000870.calibration.txt"
+    },
+    {
+      "sequence": "03",
+      "bin": 44,
+      "image": "seq-03-frame-000890.color.png",
+      "pose": "seq-03-frame-000890.pose.txt",
+      "calibration": "seq-03-frame-000890.calibration.txt"
+    },
+    {
+      "sequence": "03",
+      "bin": 45,
+      "image": "seq-03-frame-000910.color.png",
+      "pose": "seq-03-frame-000910.pose.txt",
+      "calibration": "seq-03-frame-000910.calibration.txt"
+    },
+    {
+      "sequence": "03",
+      "bin": 46,
+      "image": "seq-03-frame-000930.color.png",
+      "pose": "seq-03-frame-000930.pose.txt",
+      "calibration": "seq-03-frame-000930.calibration.txt"
+    },
+    {
+      "sequence": "03",
+      "bin": 47,
+      "image": "seq-03-frame-000950.color.png",
+      "pose": "seq-03-frame-000950.pose.txt",
+      "calibration": "seq-03-frame-000950.calibration.txt"
+    },
+    {
+      "sequence": "03",
+      "bin": 48,
+      "image": "seq-03-frame-000970.color.png",
+      "pose": "seq-03-frame-000970.pose.txt",
+      "calibration": "seq-03-frame-000970.calibration.txt"
+    },
+    {
+      "sequence": "03",
+      "bin": 49,
+      "image": "seq-03-frame-000990.color.png",
+      "pose": "seq-03-frame-000990.pose.txt",
+      "calibration": "seq-03-frame-000990.calibration.txt"
+    },
+    {
+      "sequence": "05",
+      "bin": 0,
+      "image": "seq-05-frame-000010.color.png",
+      "pose": "seq-05-frame-000010.pose.txt",
+      "calibration": "seq-05-frame-000010.calibration.txt"
+    },
+    {
+      "sequence": "05",
+      "bin": 1,
+      "image": "seq-05-frame-000030.color.png",
+      "pose": "seq-05-frame-000030.pose.txt",
+      "calibration": "seq-05-frame-000030.calibration.txt"
+    },
+    {
+      "sequence": "05",
+      "bin": 2,
+      "image": "seq-05-frame-000050.color.png",
+      "pose": "seq-05-frame-000050.pose.txt",
+      "calibration": "seq-05-frame-000050.calibration.txt"
+    },
+    {
+      "sequence": "05",
+      "bin": 3,
+      "image": "seq-05-frame-000070.color.png",
+      "pose": "seq-05-frame-000070.pose.txt",
+      "calibration": "seq-05-frame-000070.calibration.txt"
+    },
+    {
+      "sequence": "05",
+      "bin": 4,
+      "image": "seq-05-frame-000090.color.png",
+      "pose": "seq-05-frame-000090.pose.txt",
+      "calibration": "seq-05-frame-000090.calibration.txt"
+    },
+    {
+      "sequence": "05",
+      "bin": 5,
+      "image": "seq-05-frame-000110.color.png",
+      "pose": "seq-05-frame-000110.pose.txt",
+      "calibration": "seq-05-frame-000110.calibration.txt"
+    },
+    {
+      "sequence": "05",
+      "bin": 6,
+      "image": "seq-05-frame-000130.color.png",
+      "pose": "seq-05-frame-000130.pose.txt",
+      "calibration": "seq-05-frame-000130.calibration.txt"
+    },
+    {
+      "sequence": "05",
+      "bin": 7,
+      "image": "seq-05-frame-000150.color.png",
+      "pose": "seq-05-frame-000150.pose.txt",
+      "calibration": "seq-05-frame-000150.calibration.txt"
+    },
+    {
+      "sequence": "05",
+      "bin": 8,
+      "image": "seq-05-frame-000170.color.png",
+      "pose": "seq-05-frame-000170.pose.txt",
+      "calibration": "seq-05-frame-000170.calibration.txt"
+    },
+    {
+      "sequence": "05",
+      "bin": 9,
+      "image": "seq-05-frame-000190.color.png",
+      "pose": "seq-05-frame-000190.pose.txt",
+      "calibration": "seq-05-frame-000190.calibration.txt"
+    },
+    {
+      "sequence": "05",
+      "bin": 10,
+      "image": "seq-05-frame-000210.color.png",
+      "pose": "seq-05-frame-000210.pose.txt",
+      "calibration": "seq-05-frame-000210.calibration.txt"
+    },
+    {
+      "sequence": "05",
+      "bin": 11,
+      "image": "seq-05-frame-000230.color.png",
+      "pose": "seq-05-frame-000230.pose.txt",
+      "calibration": "seq-05-frame-000230.calibration.txt"
+    },
+    {
+      "sequence": "05",
+      "bin": 12,
+      "image": "seq-05-frame-000250.color.png",
+      "pose": "seq-05-frame-000250.pose.txt",
+      "calibration": "seq-05-frame-000250.calibration.txt"
+    },
+    {
+      "sequence": "05",
+      "bin": 13,
+      "image": "seq-05-frame-000270.color.png",
+      "pose": "seq-05-frame-000270.pose.txt",
+      "calibration": "seq-05-frame-000270.calibration.txt"
+    },
+    {
+      "sequence": "05",
+      "bin": 14,
+      "image": "seq-05-frame-000290.color.png",
+      "pose": "seq-05-frame-000290.pose.txt",
+      "calibration": "seq-05-frame-000290.calibration.txt"
+    },
+    {
+      "sequence": "05",
+      "bin": 15,
+      "image": "seq-05-frame-000310.color.png",
+      "pose": "seq-05-frame-000310.pose.txt",
+      "calibration": "seq-05-frame-000310.calibration.txt"
+    },
+    {
+      "sequence": "05",
+      "bin": 16,
+      "image": "seq-05-frame-000330.color.png",
+      "pose": "seq-05-frame-000330.pose.txt",
+      "calibration": "seq-05-frame-000330.calibration.txt"
+    },
+    {
+      "sequence": "05",
+      "bin": 17,
+      "image": "seq-05-frame-000350.color.png",
+      "pose": "seq-05-frame-000350.pose.txt",
+      "calibration": "seq-05-frame-000350.calibration.txt"
+    },
+    {
+      "sequence": "05",
+      "bin": 18,
+      "image": "seq-05-frame-000370.color.png",
+      "pose": "seq-05-frame-000370.pose.txt",
+      "calibration": "seq-05-frame-000370.calibration.txt"
+    },
+    {
+      "sequence": "05",
+      "bin": 19,
+      "image": "seq-05-frame-000390.color.png",
+      "pose": "seq-05-frame-000390.pose.txt",
+      "calibration": "seq-05-frame-000390.calibration.txt"
+    },
+    {
+      "sequence": "05",
+      "bin": 20,
+      "image": "seq-05-frame-000410.color.png",
+      "pose": "seq-05-frame-000410.pose.txt",
+      "calibration": "seq-05-frame-000410.calibration.txt"
+    },
+    {
+      "sequence": "05",
+      "bin": 21,
+      "image": "seq-05-frame-000430.color.png",
+      "pose": "seq-05-frame-000430.pose.txt",
+      "calibration": "seq-05-frame-000430.calibration.txt"
+    },
+    {
+      "sequence": "05",
+      "bin": 22,
+      "image": "seq-05-frame-000450.color.png",
+      "pose": "seq-05-frame-000450.pose.txt",
+      "calibration": "seq-05-frame-000450.calibration.txt"
+    },
+    {
+      "sequence": "05",
+      "bin": 23,
+      "image": "seq-05-frame-000470.color.png",
+      "pose": "seq-05-frame-000470.pose.txt",
+      "calibration": "seq-05-frame-000470.calibration.txt"
+    },
+    {
+      "sequence": "05",
+      "bin": 24,
+      "image": "seq-05-frame-000490.color.png",
+      "pose": "seq-05-frame-000490.pose.txt",
+      "calibration": "seq-05-frame-000490.calibration.txt"
+    },
+    {
+      "sequence": "05",
+      "bin": 25,
+      "image": "seq-05-frame-000510.color.png",
+      "pose": "seq-05-frame-000510.pose.txt",
+      "calibration": "seq-05-frame-000510.calibration.txt"
+    },
+    {
+      "sequence": "05",
+      "bin": 26,
+      "image": "seq-05-frame-000530.color.png",
+      "pose": "seq-05-frame-000530.pose.txt",
+      "calibration": "seq-05-frame-000530.calibration.txt"
+    },
+    {
+      "sequence": "05",
+      "bin": 27,
+      "image": "seq-05-frame-000550.color.png",
+      "pose": "seq-05-frame-000550.pose.txt",
+      "calibration": "seq-05-frame-000550.calibration.txt"
+    },
+    {
+      "sequence": "05",
+      "bin": 28,
+      "image": "seq-05-frame-000570.color.png",
+      "pose": "seq-05-frame-000570.pose.txt",
+      "calibration": "seq-05-frame-000570.calibration.txt"
+    },
+    {
+      "sequence": "05",
+      "bin": 29,
+      "image": "seq-05-frame-000590.color.png",
+      "pose": "seq-05-frame-000590.pose.txt",
+      "calibration": "seq-05-frame-000590.calibration.txt"
+    },
+    {
+      "sequence": "05",
+      "bin": 30,
+      "image": "seq-05-frame-000610.color.png",
+      "pose": "seq-05-frame-000610.pose.txt",
+      "calibration": "seq-05-frame-000610.calibration.txt"
+    },
+    {
+      "sequence": "05",
+      "bin": 31,
+      "image": "seq-05-frame-000630.color.png",
+      "pose": "seq-05-frame-000630.pose.txt",
+      "calibration": "seq-05-frame-000630.calibration.txt"
+    },
+    {
+      "sequence": "05",
+      "bin": 32,
+      "image": "seq-05-frame-000650.color.png",
+      "pose": "seq-05-frame-000650.pose.txt",
+      "calibration": "seq-05-frame-000650.calibration.txt"
+    },
+    {
+      "sequence": "05",
+      "bin": 33,
+      "image": "seq-05-frame-000670.color.png",
+      "pose": "seq-05-frame-000670.pose.txt",
+      "calibration": "seq-05-frame-000670.calibration.txt"
+    },
+    {
+      "sequence": "05",
+      "bin": 34,
+      "image": "seq-05-frame-000690.color.png",
+      "pose": "seq-05-frame-000690.pose.txt",
+      "calibration": "seq-05-frame-000690.calibration.txt"
+    },
+    {
+      "sequence": "05",
+      "bin": 35,
+      "image": "seq-05-frame-000710.color.png",
+      "pose": "seq-05-frame-000710.pose.txt",
+      "calibration": "seq-05-frame-000710.calibration.txt"
+    },
+    {
+      "sequence": "05",
+      "bin": 36,
+      "image": "seq-05-frame-000730.color.png",
+      "pose": "seq-05-frame-000730.pose.txt",
+      "calibration": "seq-05-frame-000730.calibration.txt"
+    },
+    {
+      "sequence": "05",
+      "bin": 37,
+      "image": "seq-05-frame-000750.color.png",
+      "pose": "seq-05-frame-000750.pose.txt",
+      "calibration": "seq-05-frame-000750.calibration.txt"
+    },
+    {
+      "sequence": "05",
+      "bin": 38,
+      "image": "seq-05-frame-000770.color.png",
+      "pose": "seq-05-frame-000770.pose.txt",
+      "calibration": "seq-05-frame-000770.calibration.txt"
+    },
+    {
+      "sequence": "05",
+      "bin": 39,
+      "image": "seq-05-frame-000790.color.png",
+      "pose": "seq-05-frame-000790.pose.txt",
+      "calibration": "seq-05-frame-000790.calibration.txt"
+    },
+    {
+      "sequence": "05",
+      "bin": 40,
+      "image": "seq-05-frame-000810.color.png",
+      "pose": "seq-05-frame-000810.pose.txt",
+      "calibration": "seq-05-frame-000810.calibration.txt"
+    },
+    {
+      "sequence": "05",
+      "bin": 41,
+      "image": "seq-05-frame-000830.color.png",
+      "pose": "seq-05-frame-000830.pose.txt",
+      "calibration": "seq-05-frame-000830.calibration.txt"
+    },
+    {
+      "sequence": "05",
+      "bin": 42,
+      "image": "seq-05-frame-000850.color.png",
+      "pose": "seq-05-frame-000850.pose.txt",
+      "calibration": "seq-05-frame-000850.calibration.txt"
+    },
+    {
+      "sequence": "05",
+      "bin": 43,
+      "image": "seq-05-frame-000870.color.png",
+      "pose": "seq-05-frame-000870.pose.txt",
+      "calibration": "seq-05-frame-000870.calibration.txt"
+    },
+    {
+      "sequence": "05",
+      "bin": 44,
+      "image": "seq-05-frame-000890.color.png",
+      "pose": "seq-05-frame-000890.pose.txt",
+      "calibration": "seq-05-frame-000890.calibration.txt"
+    },
+    {
+      "sequence": "05",
+      "bin": 45,
+      "image": "seq-05-frame-000910.color.png",
+      "pose": "seq-05-frame-000910.pose.txt",
+      "calibration": "seq-05-frame-000910.calibration.txt"
+    },
+    {
+      "sequence": "05",
+      "bin": 46,
+      "image": "seq-05-frame-000930.color.png",
+      "pose": "seq-05-frame-000930.pose.txt",
+      "calibration": "seq-05-frame-000930.calibration.txt"
+    },
+    {
+      "sequence": "05",
+      "bin": 47,
+      "image": "seq-05-frame-000950.color.png",
+      "pose": "seq-05-frame-000950.pose.txt",
+      "calibration": "seq-05-frame-000950.calibration.txt"
+    },
+    {
+      "sequence": "05",
+      "bin": 48,
+      "image": "seq-05-frame-000970.color.png",
+      "pose": "seq-05-frame-000970.pose.txt",
+      "calibration": "seq-05-frame-000970.calibration.txt"
+    },
+    {
+      "sequence": "05",
+      "bin": 49,
+      "image": "seq-05-frame-000990.color.png",
+      "pose": "seq-05-frame-000990.pose.txt",
+      "calibration": "seq-05-frame-000990.calibration.txt"
+    }
+  ]
+}

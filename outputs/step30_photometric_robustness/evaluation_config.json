@@ -1,0 +1,96 @@
+{
+  "status": "new_precommitted_step30_conditions",
+  "seed": 17,
+  "repeats": 1,
+  "frames_per_sequence": 50,
+  "sequences": [
+    "01",
+    "02",
+    "04",
+    "06"
+  ],
+  "total_frames": 200,
+  "models": [
+    "Initial",
+    "C_1e-3",
+    "C_1e-2",
+    "D_1e-3",
+    "D_1e-2"
+  ],
+  "conditions": [
+    {
+      "id": "brightness_0.7",
+      "kind": "brightness",
+      "factor": 0.7
+    },
+    {
+      "id": "brightness_1.3",
+      "kind": "brightness",
+      "factor": 1.3
+    },
+    {
+      "id": "contrast_0.7",
+      "kind": "contrast",
+      "factor": 0.7
+    },
+    {
+      "id": "contrast_1.3",
+      "kind": "contrast",
+      "factor": 1.3
+    },
+    {
+      "id": "channel_gain_warm",
+      "kind": "channel_gain",
+      "gain": [
+        1.2,
+        1.0,
+        0.8
+      ]
+    },
+    {
+      "id": "channel_gain_cool",
+      "kind": "channel_gain",
+      "gain": [
+        0.8,
+        1.0,
+        1.2
+      ]
+    }
+  ],
+  "application_order": [
+    "RGB float [0,1]",
+    "single independent perturbation",
+    "clip [0,1]",
+    "RGB projection",
+    "DSAC normalization",
+    "frozen CNN",
+    "DSAC* pose estimation"
+  ],
+  "brightness_formula": "clip(factor * I, 0, 1)",
+  "contrast_formula": "clip(0.5 + factor * (I - 0.5), 0, 1)",
+  "channel_gain_formula": "clip(gain * I, 0, 1)",
+  "clean_reused": true,
+  "new_pose_inferences": 6000,
+  "paths": {
+    "clean_source": "outputs/step29_final_lr_analysis/pose_comparison.json",
+    "manifest": "outputs/chess_phase5_1/split_manifest.json",
+    "initial": "outputs/chess_initialization_20000/step15000/checkpoint_00015000.pt",
+    "C_1e-3": "outputs/cd_pilot_15k_lr1e3_100/C/checkpoint_00000100.pt",
+    "C_1e-2": "outputs/cd_pilot_15k_lr1e2_100/C/checkpoint_00000100.pt",
+    "D_1e-3": "outputs/cd_pilot_15k_lr1e3_100/D/checkpoint_00000100.pt",
+    "D_1e-2": "outputs/cd_pilot_15k_lr1e2_100/D/checkpoint_00000100.pt",
+    "ae_eval_code": "scripts/ae_eval.py",
+    "pose_eval_code": "scripts/chess_pose_eval.py"
+  },
+  "sha256": {
+    "clean_source": "5245ea423773c85c8581a718ecc3ab63b74219c2359df8684363c44cb110bba7",
+    "manifest": "3b8addb5cbf97b45b3a38b74aa14bf69c799a88248dac54f3886b34474a6e8d2",
+    "initial": "4c5ea7362ccf554a50a5e81cf8a8bd349a5b2ee67de342c980f9d3063ddaa23c",
+    "C_1e-3": "ada4bc520c51ccf215e2d855f5b9cac4e02bc0263d72685ec25f54ed6fa3bb1d",
+    "C_1e-2": "dcdc6071aa6305033449f78f647cea17d50d93ad30c3bb58c9116a620aeb6fde",
+    "D_1e-3": "512fa7bcb70d15d8b29ae96a1ee9417d8dd82de504ab433c0448d54816bdde9a",
+    "D_1e-2": "b5bb60861a8cfb99be31693535e3d05121ef47690aeefe588a7475697d191173",
+    "ae_eval_code": "759e71c7bbf4383c275c97e253459c5ea4b81febb59926ce3f629f479d9b40e3",
+    "pose_eval_code": "1bcc90dc8485359255602bed08a076bdb1283e904f960c7f9306a2c532dbeb13"
+  }
+}

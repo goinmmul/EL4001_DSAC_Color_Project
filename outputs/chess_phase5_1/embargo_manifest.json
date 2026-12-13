@@ -1,0 +1,2405 @@
+{
+  "rule": "validation 400-449; embargo 350-399,450-499 per sequence 01,02,04,06",
+  "records": [
+    {
+      "image": "seq-01-frame-000350.color.png",
+      "pose": "seq-01-frame-000350.pose.txt",
+      "calibration": "seq-01-frame-000350.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-01-frame-000351.color.png",
+      "pose": "seq-01-frame-000351.pose.txt",
+      "calibration": "seq-01-frame-000351.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-01-frame-000352.color.png",
+      "pose": "seq-01-frame-000352.pose.txt",
+      "calibration": "seq-01-frame-000352.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-01-frame-000353.color.png",
+      "pose": "seq-01-frame-000353.pose.txt",
+      "calibration": "seq-01-frame-000353.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-01-frame-000354.color.png",
+      "pose": "seq-01-frame-000354.pose.txt",
+      "calibration": "seq-01-frame-000354.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-01-frame-000355.color.png",
+      "pose": "seq-01-frame-000355.pose.txt",
+      "calibration": "seq-01-frame-000355.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-01-frame-000356.color.png",
+      "pose": "seq-01-frame-000356.pose.txt",
+      "calibration": "seq-01-frame-000356.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-01-frame-000357.color.png",
+      "pose": "seq-01-frame-000357.pose.txt",
+      "calibration": "seq-01-frame-000357.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-01-frame-000358.color.png",
+      "pose": "seq-01-frame-000358.pose.txt",
+      "calibration": "seq-01-frame-000358.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-01-frame-000359.color.png",
+      "pose": "seq-01-frame-000359.pose.txt",
+      "calibration": "seq-01-frame-000359.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-01-frame-000360.color.png",
+      "pose": "seq-01-frame-000360.pose.txt",
+      "calibration": "seq-01-frame-000360.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-01-frame-000361.color.png",
+      "pose": "seq-01-frame-000361.pose.txt",
+      "calibration": "seq-01-frame-000361.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-01-frame-000362.color.png",
+      "pose": "seq-01-frame-000362.pose.txt",
+      "calibration": "seq-01-frame-000362.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-01-frame-000363.color.png",
+      "pose": "seq-01-frame-000363.pose.txt",
+      "calibration": "seq-01-frame-000363.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-01-frame-000364.color.png",
+      "pose": "seq-01-frame-000364.pose.txt",
+      "calibration": "seq-01-frame-000364.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-01-frame-000365.color.png",
+      "pose": "seq-01-frame-000365.pose.txt",
+      "calibration": "seq-01-frame-000365.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-01-frame-000366.color.png",
+      "pose": "seq-01-frame-000366.pose.txt",
+      "calibration": "seq-01-frame-000366.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-01-frame-000367.color.png",
+      "pose": "seq-01-frame-000367.pose.txt",
+      "calibration": "seq-01-frame-000367.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-01-frame-000368.color.png",
+      "pose": "seq-01-frame-000368.pose.txt",
+      "calibration": "seq-01-frame-000368.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-01-frame-000369.color.png",
+      "pose": "seq-01-frame-000369.pose.txt",
+      "calibration": "seq-01-frame-000369.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-01-frame-000370.color.png",
+      "pose": "seq-01-frame-000370.pose.txt",
+      "calibration": "seq-01-frame-000370.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-01-frame-000371.color.png",
+      "pose": "seq-01-frame-000371.pose.txt",
+      "calibration": "seq-01-frame-000371.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-01-frame-000372.color.png",
+      "pose": "seq-01-frame-000372.pose.txt",
+      "calibration": "seq-01-frame-000372.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-01-frame-000373.color.png",
+      "pose": "seq-01-frame-000373.pose.txt",
+      "calibration": "seq-01-frame-000373.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-01-frame-000374.color.png",
+      "pose": "seq-01-frame-000374.pose.txt",
+      "calibration": "seq-01-frame-000374.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-01-frame-000375.color.png",
+      "pose": "seq-01-frame-000375.pose.txt",
+      "calibration": "seq-01-frame-000375.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-01-frame-000376.color.png",
+      "pose": "seq-01-frame-000376.pose.txt",
+      "calibration": "seq-01-frame-000376.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-01-frame-000377.color.png",
+      "pose": "seq-01-frame-000377.pose.txt",
+      "calibration": "seq-01-frame-000377.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-01-frame-000378.color.png",
+      "pose": "seq-01-frame-000378.pose.txt",
+      "calibration": "seq-01-frame-000378.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-01-frame-000379.color.png",
+      "pose": "seq-01-frame-000379.pose.txt",
+      "calibration": "seq-01-frame-000379.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-01-frame-000380.color.png",
+      "pose": "seq-01-frame-000380.pose.txt",
+      "calibration": "seq-01-frame-000380.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-01-frame-000381.color.png",
+      "pose": "seq-01-frame-000381.pose.txt",
+      "calibration": "seq-01-frame-000381.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-01-frame-000382.color.png",
+      "pose": "seq-01-frame-000382.pose.txt",
+      "calibration": "seq-01-frame-000382.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-01-frame-000383.color.png",
+      "pose": "seq-01-frame-000383.pose.txt",
+      "calibration": "seq-01-frame-000383.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-01-frame-000384.color.png",
+      "pose": "seq-01-frame-000384.pose.txt",
+      "calibration": "seq-01-frame-000384.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-01-frame-000385.color.png",
+      "pose": "seq-01-frame-000385.pose.txt",
+      "calibration": "seq-01-frame-000385.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-01-frame-000386.color.png",
+      "pose": "seq-01-frame-000386.pose.txt",
+      "calibration": "seq-01-frame-000386.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-01-frame-000387.color.png",
+      "pose": "seq-01-frame-000387.pose.txt",
+      "calibration": "seq-01-frame-000387.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-01-frame-000388.color.png",
+      "pose": "seq-01-frame-000388.pose.txt",
+      "calibration": "seq-01-frame-000388.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-01-frame-000389.color.png",
+      "pose": "seq-01-frame-000389.pose.txt",
+      "calibration": "seq-01-frame-000389.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-01-frame-000390.color.png",
+      "pose": "seq-01-frame-000390.pose.txt",
+      "calibration": "seq-01-frame-000390.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-01-frame-000391.color.png",
+      "pose": "seq-01-frame-000391.pose.txt",
+      "calibration": "seq-01-frame-000391.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-01-frame-000392.color.png",
+      "pose": "seq-01-frame-000392.pose.txt",
+      "calibration": "seq-01-frame-000392.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-01-frame-000393.color.png",
+      "pose": "seq-01-frame-000393.pose.txt",
+      "calibration": "seq-01-frame-000393.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-01-frame-000394.color.png",
+      "pose": "seq-01-frame-000394.pose.txt",
+      "calibration": "seq-01-frame-000394.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-01-frame-000395.color.png",
+      "pose": "seq-01-frame-000395.pose.txt",
+      "calibration": "seq-01-frame-000395.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-01-frame-000396.color.png",
+      "pose": "seq-01-frame-000396.pose.txt",
+      "calibration": "seq-01-frame-000396.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-01-frame-000397.color.png",
+      "pose": "seq-01-frame-000397.pose.txt",
+      "calibration": "seq-01-frame-000397.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-01-frame-000398.color.png",
+      "pose": "seq-01-frame-000398.pose.txt",
+      "calibration": "seq-01-frame-000398.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-01-frame-000399.color.png",
+      "pose": "seq-01-frame-000399.pose.txt",
+      "calibration": "seq-01-frame-000399.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-01-frame-000450.color.png",
+      "pose": "seq-01-frame-000450.pose.txt",
+      "calibration": "seq-01-frame-000450.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-01-frame-000451.color.png",
+      "pose": "seq-01-frame-000451.pose.txt",
+      "calibration": "seq-01-frame-000451.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-01-frame-000452.color.png",
+      "pose": "seq-01-frame-000452.pose.txt",
+      "calibration": "seq-01-frame-000452.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-01-frame-000453.color.png",
+      "pose": "seq-01-frame-000453.pose.txt",
+      "calibration": "seq-01-frame-000453.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-01-frame-000454.color.png",
+      "pose": "seq-01-frame-000454.pose.txt",
+      "calibration": "seq-01-frame-000454.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-01-frame-000455.color.png",
+      "pose": "seq-01-frame-000455.pose.txt",
+      "calibration": "seq-01-frame-000455.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-01-frame-000456.color.png",
+      "pose": "seq-01-frame-000456.pose.txt",
+      "calibration": "seq-01-frame-000456.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-01-frame-000457.color.png",
+      "pose": "seq-01-frame-000457.pose.txt",
+      "calibration": "seq-01-frame-000457.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-01-frame-000458.color.png",
+      "pose": "seq-01-frame-000458.pose.txt",
+      "calibration": "seq-01-frame-000458.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-01-frame-000459.color.png",
+      "pose": "seq-01-frame-000459.pose.txt",
+      "calibration": "seq-01-frame-000459.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-01-frame-000460.color.png",
+      "pose": "seq-01-frame-000460.pose.txt",
+      "calibration": "seq-01-frame-000460.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-01-frame-000461.color.png",
+      "pose": "seq-01-frame-000461.pose.txt",
+      "calibration": "seq-01-frame-000461.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-01-frame-000462.color.png",
+      "pose": "seq-01-frame-000462.pose.txt",
+      "calibration": "seq-01-frame-000462.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-01-frame-000463.color.png",
+      "pose": "seq-01-frame-000463.pose.txt",
+      "calibration": "seq-01-frame-000463.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-01-frame-000464.color.png",
+      "pose": "seq-01-frame-000464.pose.txt",
+      "calibration": "seq-01-frame-000464.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-01-frame-000465.color.png",
+      "pose": "seq-01-frame-000465.pose.txt",
+      "calibration": "seq-01-frame-000465.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-01-frame-000466.color.png",
+      "pose": "seq-01-frame-000466.pose.txt",
+      "calibration": "seq-01-frame-000466.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-01-frame-000467.color.png",
+      "pose": "seq-01-frame-000467.pose.txt",
+      "calibration": "seq-01-frame-000467.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-01-frame-000468.color.png",
+      "pose": "seq-01-frame-000468.pose.txt",
+      "calibration": "seq-01-frame-000468.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-01-frame-000469.color.png",
+      "pose": "seq-01-frame-000469.pose.txt",
+      "calibration": "seq-01-frame-000469.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-01-frame-000470.color.png",
+      "pose": "seq-01-frame-000470.pose.txt",
+      "calibration": "seq-01-frame-000470.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-01-frame-000471.color.png",
+      "pose": "seq-01-frame-000471.pose.txt",
+      "calibration": "seq-01-frame-000471.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-01-frame-000472.color.png",
+      "pose": "seq-01-frame-000472.pose.txt",
+      "calibration": "seq-01-frame-000472.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-01-frame-000473.color.png",
+      "pose": "seq-01-frame-000473.pose.txt",
+      "calibration": "seq-01-frame-000473.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-01-frame-000474.color.png",
+      "pose": "seq-01-frame-000474.pose.txt",
+      "calibration": "seq-01-frame-000474.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-01-frame-000475.color.png",
+      "pose": "seq-01-frame-000475.pose.txt",
+      "calibration": "seq-01-frame-000475.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-01-frame-000476.color.png",
+      "pose": "seq-01-frame-000476.pose.txt",
+      "calibration": "seq-01-frame-000476.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-01-frame-000477.color.png",
+      "pose": "seq-01-frame-000477.pose.txt",
+      "calibration": "seq-01-frame-000477.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-01-frame-000478.color.png",
+      "pose": "seq-01-frame-000478.pose.txt",
+      "calibration": "seq-01-frame-000478.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-01-frame-000479.color.png",
+      "pose": "seq-01-frame-000479.pose.txt",
+      "calibration": "seq-01-frame-000479.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-01-frame-000480.color.png",
+      "pose": "seq-01-frame-000480.pose.txt",
+      "calibration": "seq-01-frame-000480.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-01-frame-000481.color.png",
+      "pose": "seq-01-frame-000481.pose.txt",
+      "calibration": "seq-01-frame-000481.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-01-frame-000482.color.png",
+      "pose": "seq-01-frame-000482.pose.txt",
+      "calibration": "seq-01-frame-000482.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-01-frame-000483.color.png",
+      "pose": "seq-01-frame-000483.pose.txt",
+      "calibration": "seq-01-frame-000483.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-01-frame-000484.color.png",
+      "pose": "seq-01-frame-000484.pose.txt",
+      "calibration": "seq-01-frame-000484.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-01-frame-000485.color.png",
+      "pose": "seq-01-frame-000485.pose.txt",
+      "calibration": "seq-01-frame-000485.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-01-frame-000486.color.png",
+      "pose": "seq-01-frame-000486.pose.txt",
+      "calibration": "seq-01-frame-000486.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-01-frame-000487.color.png",
+      "pose": "seq-01-frame-000487.pose.txt",
+      "calibration": "seq-01-frame-000487.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-01-frame-000488.color.png",
+      "pose": "seq-01-frame-000488.pose.txt",
+      "calibration": "seq-01-frame-000488.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-01-frame-000489.color.png",
+      "pose": "seq-01-frame-000489.pose.txt",
+      "calibration": "seq-01-frame-000489.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-01-frame-000490.color.png",
+      "pose": "seq-01-frame-000490.pose.txt",
+      "calibration": "seq-01-frame-000490.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-01-frame-000491.color.png",
+      "pose": "seq-01-frame-000491.pose.txt",
+      "calibration": "seq-01-frame-000491.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-01-frame-000492.color.png",
+      "pose": "seq-01-frame-000492.pose.txt",
+      "calibration": "seq-01-frame-000492.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-01-frame-000493.color.png",
+      "pose": "seq-01-frame-000493.pose.txt",
+      "calibration": "seq-01-frame-000493.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-01-frame-000494.color.png",
+      "pose": "seq-01-frame-000494.pose.txt",
+      "calibration": "seq-01-frame-000494.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-01-frame-000495.color.png",
+      "pose": "seq-01-frame-000495.pose.txt",
+      "calibration": "seq-01-frame-000495.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-01-frame-000496.color.png",
+      "pose": "seq-01-frame-000496.pose.txt",
+      "calibration": "seq-01-frame-000496.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-01-frame-000497.color.png",
+      "pose": "seq-01-frame-000497.pose.txt",
+      "calibration": "seq-01-frame-000497.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-01-frame-000498.color.png",
+      "pose": "seq-01-frame-000498.pose.txt",
+      "calibration": "seq-01-frame-000498.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-01-frame-000499.color.png",
+      "pose": "seq-01-frame-000499.pose.txt",
+      "calibration": "seq-01-frame-000499.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-02-frame-000350.color.png",
+      "pose": "seq-02-frame-000350.pose.txt",
+      "calibration": "seq-02-frame-000350.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-02-frame-000351.color.png",
+      "pose": "seq-02-frame-000351.pose.txt",
+      "calibration": "seq-02-frame-000351.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-02-frame-000352.color.png",
+      "pose": "seq-02-frame-000352.pose.txt",
+      "calibration": "seq-02-frame-000352.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-02-frame-000353.color.png",
+      "pose": "seq-02-frame-000353.pose.txt",
+      "calibration": "seq-02-frame-000353.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-02-frame-000354.color.png",
+      "pose": "seq-02-frame-000354.pose.txt",
+      "calibration": "seq-02-frame-000354.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-02-frame-000355.color.png",
+      "pose": "seq-02-frame-000355.pose.txt",
+      "calibration": "seq-02-frame-000355.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-02-frame-000356.color.png",
+      "pose": "seq-02-frame-000356.pose.txt",
+      "calibration": "seq-02-frame-000356.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-02-frame-000357.color.png",
+      "pose": "seq-02-frame-000357.pose.txt",
+      "calibration": "seq-02-frame-000357.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-02-frame-000358.color.png",
+      "pose": "seq-02-frame-000358.pose.txt",
+      "calibration": "seq-02-frame-000358.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-02-frame-000359.color.png",
+      "pose": "seq-02-frame-000359.pose.txt",
+      "calibration": "seq-02-frame-000359.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-02-frame-000360.color.png",
+      "pose": "seq-02-frame-000360.pose.txt",
+      "calibration": "seq-02-frame-000360.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-02-frame-000361.color.png",
+      "pose": "seq-02-frame-000361.pose.txt",
+      "calibration": "seq-02-frame-000361.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-02-frame-000362.color.png",
+      "pose": "seq-02-frame-000362.pose.txt",
+      "calibration": "seq-02-frame-000362.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-02-frame-000363.color.png",
+      "pose": "seq-02-frame-000363.pose.txt",
+      "calibration": "seq-02-frame-000363.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-02-frame-000364.color.png",
+      "pose": "seq-02-frame-000364.pose.txt",
+      "calibration": "seq-02-frame-000364.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-02-frame-000365.color.png",
+      "pose": "seq-02-frame-000365.pose.txt",
+      "calibration": "seq-02-frame-000365.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-02-frame-000366.color.png",
+      "pose": "seq-02-frame-000366.pose.txt",
+      "calibration": "seq-02-frame-000366.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-02-frame-000367.color.png",
+      "pose": "seq-02-frame-000367.pose.txt",
+      "calibration": "seq-02-frame-000367.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-02-frame-000368.color.png",
+      "pose": "seq-02-frame-000368.pose.txt",
+      "calibration": "seq-02-frame-000368.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-02-frame-000369.color.png",
+      "pose": "seq-02-frame-000369.pose.txt",
+      "calibration": "seq-02-frame-000369.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-02-frame-000370.color.png",
+      "pose": "seq-02-frame-000370.pose.txt",
+      "calibration": "seq-02-frame-000370.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-02-frame-000371.color.png",
+      "pose": "seq-02-frame-000371.pose.txt",
+      "calibration": "seq-02-frame-000371.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-02-frame-000372.color.png",
+      "pose": "seq-02-frame-000372.pose.txt",
+      "calibration": "seq-02-frame-000372.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-02-frame-000373.color.png",
+      "pose": "seq-02-frame-000373.pose.txt",
+      "calibration": "seq-02-frame-000373.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-02-frame-000374.color.png",
+      "pose": "seq-02-frame-000374.pose.txt",
+      "calibration": "seq-02-frame-000374.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-02-frame-000375.color.png",
+      "pose": "seq-02-frame-000375.pose.txt",
+      "calibration": "seq-02-frame-000375.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-02-frame-000376.color.png",
+      "pose": "seq-02-frame-000376.pose.txt",
+      "calibration": "seq-02-frame-000376.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-02-frame-000377.color.png",
+      "pose": "seq-02-frame-000377.pose.txt",
+      "calibration": "seq-02-frame-000377.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-02-frame-000378.color.png",
+      "pose": "seq-02-frame-000378.pose.txt",
+      "calibration": "seq-02-frame-000378.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-02-frame-000379.color.png",
+      "pose": "seq-02-frame-000379.pose.txt",
+      "calibration": "seq-02-frame-000379.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-02-frame-000380.color.png",
+      "pose": "seq-02-frame-000380.pose.txt",
+      "calibration": "seq-02-frame-000380.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-02-frame-000381.color.png",
+      "pose": "seq-02-frame-000381.pose.txt",
+      "calibration": "seq-02-frame-000381.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-02-frame-000382.color.png",
+      "pose": "seq-02-frame-000382.pose.txt",
+      "calibration": "seq-02-frame-000382.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-02-frame-000383.color.png",
+      "pose": "seq-02-frame-000383.pose.txt",
+      "calibration": "seq-02-frame-000383.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-02-frame-000384.color.png",
+      "pose": "seq-02-frame-000384.pose.txt",
+      "calibration": "seq-02-frame-000384.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-02-frame-000385.color.png",
+      "pose": "seq-02-frame-000385.pose.txt",
+      "calibration": "seq-02-frame-000385.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-02-frame-000386.color.png",
+      "pose": "seq-02-frame-000386.pose.txt",
+      "calibration": "seq-02-frame-000386.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-02-frame-000387.color.png",
+      "pose": "seq-02-frame-000387.pose.txt",
+      "calibration": "seq-02-frame-000387.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-02-frame-000388.color.png",
+      "pose": "seq-02-frame-000388.pose.txt",
+      "calibration": "seq-02-frame-000388.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-02-frame-000389.color.png",
+      "pose": "seq-02-frame-000389.pose.txt",
+      "calibration": "seq-02-frame-000389.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-02-frame-000390.color.png",
+      "pose": "seq-02-frame-000390.pose.txt",
+      "calibration": "seq-02-frame-000390.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-02-frame-000391.color.png",
+      "pose": "seq-02-frame-000391.pose.txt",
+      "calibration": "seq-02-frame-000391.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-02-frame-000392.color.png",
+      "pose": "seq-02-frame-000392.pose.txt",
+      "calibration": "seq-02-frame-000392.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-02-frame-000393.color.png",
+      "pose": "seq-02-frame-000393.pose.txt",
+      "calibration": "seq-02-frame-000393.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-02-frame-000394.color.png",
+      "pose": "seq-02-frame-000394.pose.txt",
+      "calibration": "seq-02-frame-000394.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-02-frame-000395.color.png",
+      "pose": "seq-02-frame-000395.pose.txt",
+      "calibration": "seq-02-frame-000395.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-02-frame-000396.color.png",
+      "pose": "seq-02-frame-000396.pose.txt",
+      "calibration": "seq-02-frame-000396.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-02-frame-000397.color.png",
+      "pose": "seq-02-frame-000397.pose.txt",
+      "calibration": "seq-02-frame-000397.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-02-frame-000398.color.png",
+      "pose": "seq-02-frame-000398.pose.txt",
+      "calibration": "seq-02-frame-000398.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-02-frame-000399.color.png",
+      "pose": "seq-02-frame-000399.pose.txt",
+      "calibration": "seq-02-frame-000399.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-02-frame-000450.color.png",
+      "pose": "seq-02-frame-000450.pose.txt",
+      "calibration": "seq-02-frame-000450.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-02-frame-000451.color.png",
+      "pose": "seq-02-frame-000451.pose.txt",
+      "calibration": "seq-02-frame-000451.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-02-frame-000452.color.png",
+      "pose": "seq-02-frame-000452.pose.txt",
+      "calibration": "seq-02-frame-000452.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-02-frame-000453.color.png",
+      "pose": "seq-02-frame-000453.pose.txt",
+      "calibration": "seq-02-frame-000453.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-02-frame-000454.color.png",
+      "pose": "seq-02-frame-000454.pose.txt",
+      "calibration": "seq-02-frame-000454.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-02-frame-000455.color.png",
+      "pose": "seq-02-frame-000455.pose.txt",
+      "calibration": "seq-02-frame-000455.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-02-frame-000456.color.png",
+      "pose": "seq-02-frame-000456.pose.txt",
+      "calibration": "seq-02-frame-000456.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-02-frame-000457.color.png",
+      "pose": "seq-02-frame-000457.pose.txt",
+      "calibration": "seq-02-frame-000457.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-02-frame-000458.color.png",
+      "pose": "seq-02-frame-000458.pose.txt",
+      "calibration": "seq-02-frame-000458.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-02-frame-000459.color.png",
+      "pose": "seq-02-frame-000459.pose.txt",
+      "calibration": "seq-02-frame-000459.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-02-frame-000460.color.png",
+      "pose": "seq-02-frame-000460.pose.txt",
+      "calibration": "seq-02-frame-000460.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-02-frame-000461.color.png",
+      "pose": "seq-02-frame-000461.pose.txt",
+      "calibration": "seq-02-frame-000461.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-02-frame-000462.color.png",
+      "pose": "seq-02-frame-000462.pose.txt",
+      "calibration": "seq-02-frame-000462.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-02-frame-000463.color.png",
+      "pose": "seq-02-frame-000463.pose.txt",
+      "calibration": "seq-02-frame-000463.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-02-frame-000464.color.png",
+      "pose": "seq-02-frame-000464.pose.txt",
+      "calibration": "seq-02-frame-000464.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-02-frame-000465.color.png",
+      "pose": "seq-02-frame-000465.pose.txt",
+      "calibration": "seq-02-frame-000465.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-02-frame-000466.color.png",
+      "pose": "seq-02-frame-000466.pose.txt",
+      "calibration": "seq-02-frame-000466.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-02-frame-000467.color.png",
+      "pose": "seq-02-frame-000467.pose.txt",
+      "calibration": "seq-02-frame-000467.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-02-frame-000468.color.png",
+      "pose": "seq-02-frame-000468.pose.txt",
+      "calibration": "seq-02-frame-000468.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-02-frame-000469.color.png",
+      "pose": "seq-02-frame-000469.pose.txt",
+      "calibration": "seq-02-frame-000469.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-02-frame-000470.color.png",
+      "pose": "seq-02-frame-000470.pose.txt",
+      "calibration": "seq-02-frame-000470.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-02-frame-000471.color.png",
+      "pose": "seq-02-frame-000471.pose.txt",
+      "calibration": "seq-02-frame-000471.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-02-frame-000472.color.png",
+      "pose": "seq-02-frame-000472.pose.txt",
+      "calibration": "seq-02-frame-000472.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-02-frame-000473.color.png",
+      "pose": "seq-02-frame-000473.pose.txt",
+      "calibration": "seq-02-frame-000473.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-02-frame-000474.color.png",
+      "pose": "seq-02-frame-000474.pose.txt",
+      "calibration": "seq-02-frame-000474.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-02-frame-000475.color.png",
+      "pose": "seq-02-frame-000475.pose.txt",
+      "calibration": "seq-02-frame-000475.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-02-frame-000476.color.png",
+      "pose": "seq-02-frame-000476.pose.txt",
+      "calibration": "seq-02-frame-000476.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-02-frame-000477.color.png",
+      "pose": "seq-02-frame-000477.pose.txt",
+      "calibration": "seq-02-frame-000477.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-02-frame-000478.color.png",
+      "pose": "seq-02-frame-000478.pose.txt",
+      "calibration": "seq-02-frame-000478.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-02-frame-000479.color.png",
+      "pose": "seq-02-frame-000479.pose.txt",
+      "calibration": "seq-02-frame-000479.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-02-frame-000480.color.png",
+      "pose": "seq-02-frame-000480.pose.txt",
+      "calibration": "seq-02-frame-000480.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-02-frame-000481.color.png",
+      "pose": "seq-02-frame-000481.pose.txt",
+      "calibration": "seq-02-frame-000481.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-02-frame-000482.color.png",
+      "pose": "seq-02-frame-000482.pose.txt",
+      "calibration": "seq-02-frame-000482.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-02-frame-000483.color.png",
+      "pose": "seq-02-frame-000483.pose.txt",
+      "calibration": "seq-02-frame-000483.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-02-frame-000484.color.png",
+      "pose": "seq-02-frame-000484.pose.txt",
+      "calibration": "seq-02-frame-000484.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-02-frame-000485.color.png",
+      "pose": "seq-02-frame-000485.pose.txt",
+      "calibration": "seq-02-frame-000485.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-02-frame-000486.color.png",
+      "pose": "seq-02-frame-000486.pose.txt",
+      "calibration": "seq-02-frame-000486.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-02-frame-000487.color.png",
+      "pose": "seq-02-frame-000487.pose.txt",
+      "calibration": "seq-02-frame-000487.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-02-frame-000488.color.png",
+      "pose": "seq-02-frame-000488.pose.txt",
+      "calibration": "seq-02-frame-000488.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-02-frame-000489.color.png",
+      "pose": "seq-02-frame-000489.pose.txt",
+      "calibration": "seq-02-frame-000489.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-02-frame-000490.color.png",
+      "pose": "seq-02-frame-000490.pose.txt",
+      "calibration": "seq-02-frame-000490.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-02-frame-000491.color.png",
+      "pose": "seq-02-frame-000491.pose.txt",
+      "calibration": "seq-02-frame-000491.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-02-frame-000492.color.png",
+      "pose": "seq-02-frame-000492.pose.txt",
+      "calibration": "seq-02-frame-000492.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-02-frame-000493.color.png",
+      "pose": "seq-02-frame-000493.pose.txt",
+      "calibration": "seq-02-frame-000493.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-02-frame-000494.color.png",
+      "pose": "seq-02-frame-000494.pose.txt",
+      "calibration": "seq-02-frame-000494.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-02-frame-000495.color.png",
+      "pose": "seq-02-frame-000495.pose.txt",
+      "calibration": "seq-02-frame-000495.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-02-frame-000496.color.png",
+      "pose": "seq-02-frame-000496.pose.txt",
+      "calibration": "seq-02-frame-000496.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-02-frame-000497.color.png",
+      "pose": "seq-02-frame-000497.pose.txt",
+      "calibration": "seq-02-frame-000497.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-02-frame-000498.color.png",
+      "pose": "seq-02-frame-000498.pose.txt",
+      "calibration": "seq-02-frame-000498.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-02-frame-000499.color.png",
+      "pose": "seq-02-frame-000499.pose.txt",
+      "calibration": "seq-02-frame-000499.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-04-frame-000350.color.png",
+      "pose": "seq-04-frame-000350.pose.txt",
+      "calibration": "seq-04-frame-000350.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-04-frame-000351.color.png",
+      "pose": "seq-04-frame-000351.pose.txt",
+      "calibration": "seq-04-frame-000351.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-04-frame-000352.color.png",
+      "pose": "seq-04-frame-000352.pose.txt",
+      "calibration": "seq-04-frame-000352.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-04-frame-000353.color.png",
+      "pose": "seq-04-frame-000353.pose.txt",
+      "calibration": "seq-04-frame-000353.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-04-frame-000354.color.png",
+      "pose": "seq-04-frame-000354.pose.txt",
+      "calibration": "seq-04-frame-000354.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-04-frame-000355.color.png",
+      "pose": "seq-04-frame-000355.pose.txt",
+      "calibration": "seq-04-frame-000355.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-04-frame-000356.color.png",
+      "pose": "seq-04-frame-000356.pose.txt",
+      "calibration": "seq-04-frame-000356.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-04-frame-000357.color.png",
+      "pose": "seq-04-frame-000357.pose.txt",
+      "calibration": "seq-04-frame-000357.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-04-frame-000358.color.png",
+      "pose": "seq-04-frame-000358.pose.txt",
+      "calibration": "seq-04-frame-000358.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-04-frame-000359.color.png",
+      "pose": "seq-04-frame-000359.pose.txt",
+      "calibration": "seq-04-frame-000359.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-04-frame-000360.color.png",
+      "pose": "seq-04-frame-000360.pose.txt",
+      "calibration": "seq-04-frame-000360.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-04-frame-000361.color.png",
+      "pose": "seq-04-frame-000361.pose.txt",
+      "calibration": "seq-04-frame-000361.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-04-frame-000362.color.png",
+      "pose": "seq-04-frame-000362.pose.txt",
+      "calibration": "seq-04-frame-000362.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-04-frame-000363.color.png",
+      "pose": "seq-04-frame-000363.pose.txt",
+      "calibration": "seq-04-frame-000363.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-04-frame-000364.color.png",
+      "pose": "seq-04-frame-000364.pose.txt",
+      "calibration": "seq-04-frame-000364.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-04-frame-000365.color.png",
+      "pose": "seq-04-frame-000365.pose.txt",
+      "calibration": "seq-04-frame-000365.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-04-frame-000366.color.png",
+      "pose": "seq-04-frame-000366.pose.txt",
+      "calibration": "seq-04-frame-000366.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-04-frame-000367.color.png",
+      "pose": "seq-04-frame-000367.pose.txt",
+      "calibration": "seq-04-frame-000367.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-04-frame-000368.color.png",
+      "pose": "seq-04-frame-000368.pose.txt",
+      "calibration": "seq-04-frame-000368.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-04-frame-000369.color.png",
+      "pose": "seq-04-frame-000369.pose.txt",
+      "calibration": "seq-04-frame-000369.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-04-frame-000370.color.png",
+      "pose": "seq-04-frame-000370.pose.txt",
+      "calibration": "seq-04-frame-000370.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-04-frame-000371.color.png",
+      "pose": "seq-04-frame-000371.pose.txt",
+      "calibration": "seq-04-frame-000371.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-04-frame-000372.color.png",
+      "pose": "seq-04-frame-000372.pose.txt",
+      "calibration": "seq-04-frame-000372.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-04-frame-000373.color.png",
+      "pose": "seq-04-frame-000373.pose.txt",
+      "calibration": "seq-04-frame-000373.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-04-frame-000374.color.png",
+      "pose": "seq-04-frame-000374.pose.txt",
+      "calibration": "seq-04-frame-000374.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-04-frame-000375.color.png",
+      "pose": "seq-04-frame-000375.pose.txt",
+      "calibration": "seq-04-frame-000375.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-04-frame-000376.color.png",
+      "pose": "seq-04-frame-000376.pose.txt",
+      "calibration": "seq-04-frame-000376.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-04-frame-000377.color.png",
+      "pose": "seq-04-frame-000377.pose.txt",
+      "calibration": "seq-04-frame-000377.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-04-frame-000378.color.png",
+      "pose": "seq-04-frame-000378.pose.txt",
+      "calibration": "seq-04-frame-000378.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-04-frame-000379.color.png",
+      "pose": "seq-04-frame-000379.pose.txt",
+      "calibration": "seq-04-frame-000379.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-04-frame-000380.color.png",
+      "pose": "seq-04-frame-000380.pose.txt",
+      "calibration": "seq-04-frame-000380.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-04-frame-000381.color.png",
+      "pose": "seq-04-frame-000381.pose.txt",
+      "calibration": "seq-04-frame-000381.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-04-frame-000382.color.png",
+      "pose": "seq-04-frame-000382.pose.txt",
+      "calibration": "seq-04-frame-000382.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-04-frame-000383.color.png",
+      "pose": "seq-04-frame-000383.pose.txt",
+      "calibration": "seq-04-frame-000383.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-04-frame-000384.color.png",
+      "pose": "seq-04-frame-000384.pose.txt",
+      "calibration": "seq-04-frame-000384.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-04-frame-000385.color.png",
+      "pose": "seq-04-frame-000385.pose.txt",
+      "calibration": "seq-04-frame-000385.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-04-frame-000386.color.png",
+      "pose": "seq-04-frame-000386.pose.txt",
+      "calibration": "seq-04-frame-000386.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-04-frame-000387.color.png",
+      "pose": "seq-04-frame-000387.pose.txt",
+      "calibration": "seq-04-frame-000387.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-04-frame-000388.color.png",
+      "pose": "seq-04-frame-000388.pose.txt",
+      "calibration": "seq-04-frame-000388.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-04-frame-000389.color.png",
+      "pose": "seq-04-frame-000389.pose.txt",
+      "calibration": "seq-04-frame-000389.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-04-frame-000390.color.png",
+      "pose": "seq-04-frame-000390.pose.txt",
+      "calibration": "seq-04-frame-000390.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-04-frame-000391.color.png",
+      "pose": "seq-04-frame-000391.pose.txt",
+      "calibration": "seq-04-frame-000391.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-04-frame-000392.color.png",
+      "pose": "seq-04-frame-000392.pose.txt",
+      "calibration": "seq-04-frame-000392.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-04-frame-000393.color.png",
+      "pose": "seq-04-frame-000393.pose.txt",
+      "calibration": "seq-04-frame-000393.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-04-frame-000394.color.png",
+      "pose": "seq-04-frame-000394.pose.txt",
+      "calibration": "seq-04-frame-000394.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-04-frame-000395.color.png",
+      "pose": "seq-04-frame-000395.pose.txt",
+      "calibration": "seq-04-frame-000395.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-04-frame-000396.color.png",
+      "pose": "seq-04-frame-000396.pose.txt",
+      "calibration": "seq-04-frame-000396.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-04-frame-000397.color.png",
+      "pose": "seq-04-frame-000397.pose.txt",
+      "calibration": "seq-04-frame-000397.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-04-frame-000398.color.png",
+      "pose": "seq-04-frame-000398.pose.txt",
+      "calibration": "seq-04-frame-000398.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-04-frame-000399.color.png",
+      "pose": "seq-04-frame-000399.pose.txt",
+      "calibration": "seq-04-frame-000399.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-04-frame-000450.color.png",
+      "pose": "seq-04-frame-000450.pose.txt",
+      "calibration": "seq-04-frame-000450.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-04-frame-000451.color.png",
+      "pose": "seq-04-frame-000451.pose.txt",
+      "calibration": "seq-04-frame-000451.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-04-frame-000452.color.png",
+      "pose": "seq-04-frame-000452.pose.txt",
+      "calibration": "seq-04-frame-000452.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-04-frame-000453.color.png",
+      "pose": "seq-04-frame-000453.pose.txt",
+      "calibration": "seq-04-frame-000453.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-04-frame-000454.color.png",
+      "pose": "seq-04-frame-000454.pose.txt",
+      "calibration": "seq-04-frame-000454.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-04-frame-000455.color.png",
+      "pose": "seq-04-frame-000455.pose.txt",
+      "calibration": "seq-04-frame-000455.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-04-frame-000456.color.png",
+      "pose": "seq-04-frame-000456.pose.txt",
+      "calibration": "seq-04-frame-000456.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-04-frame-000457.color.png",
+      "pose": "seq-04-frame-000457.pose.txt",
+      "calibration": "seq-04-frame-000457.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-04-frame-000458.color.png",
+      "pose": "seq-04-frame-000458.pose.txt",
+      "calibration": "seq-04-frame-000458.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-04-frame-000459.color.png",
+      "pose": "seq-04-frame-000459.pose.txt",
+      "calibration": "seq-04-frame-000459.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-04-frame-000460.color.png",
+      "pose": "seq-04-frame-000460.pose.txt",
+      "calibration": "seq-04-frame-000460.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-04-frame-000461.color.png",
+      "pose": "seq-04-frame-000461.pose.txt",
+      "calibration": "seq-04-frame-000461.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-04-frame-000462.color.png",
+      "pose": "seq-04-frame-000462.pose.txt",
+      "calibration": "seq-04-frame-000462.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-04-frame-000463.color.png",
+      "pose": "seq-04-frame-000463.pose.txt",
+      "calibration": "seq-04-frame-000463.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-04-frame-000464.color.png",
+      "pose": "seq-04-frame-000464.pose.txt",
+      "calibration": "seq-04-frame-000464.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-04-frame-000465.color.png",
+      "pose": "seq-04-frame-000465.pose.txt",
+      "calibration": "seq-04-frame-000465.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-04-frame-000466.color.png",
+      "pose": "seq-04-frame-000466.pose.txt",
+      "calibration": "seq-04-frame-000466.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-04-frame-000467.color.png",
+      "pose": "seq-04-frame-000467.pose.txt",
+      "calibration": "seq-04-frame-000467.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-04-frame-000468.color.png",
+      "pose": "seq-04-frame-000468.pose.txt",
+      "calibration": "seq-04-frame-000468.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-04-frame-000469.color.png",
+      "pose": "seq-04-frame-000469.pose.txt",
+      "calibration": "seq-04-frame-000469.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-04-frame-000470.color.png",
+      "pose": "seq-04-frame-000470.pose.txt",
+      "calibration": "seq-04-frame-000470.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-04-frame-000471.color.png",
+      "pose": "seq-04-frame-000471.pose.txt",
+      "calibration": "seq-04-frame-000471.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-04-frame-000472.color.png",
+      "pose": "seq-04-frame-000472.pose.txt",
+      "calibration": "seq-04-frame-000472.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-04-frame-000473.color.png",
+      "pose": "seq-04-frame-000473.pose.txt",
+      "calibration": "seq-04-frame-000473.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-04-frame-000474.color.png",
+      "pose": "seq-04-frame-000474.pose.txt",
+      "calibration": "seq-04-frame-000474.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-04-frame-000475.color.png",
+      "pose": "seq-04-frame-000475.pose.txt",
+      "calibration": "seq-04-frame-000475.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-04-frame-000476.color.png",
+      "pose": "seq-04-frame-000476.pose.txt",
+      "calibration": "seq-04-frame-000476.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-04-frame-000477.color.png",
+      "pose": "seq-04-frame-000477.pose.txt",
+      "calibration": "seq-04-frame-000477.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-04-frame-000478.color.png",
+      "pose": "seq-04-frame-000478.pose.txt",
+      "calibration": "seq-04-frame-000478.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-04-frame-000479.color.png",
+      "pose": "seq-04-frame-000479.pose.txt",
+      "calibration": "seq-04-frame-000479.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-04-frame-000480.color.png",
+      "pose": "seq-04-frame-000480.pose.txt",
+      "calibration": "seq-04-frame-000480.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-04-frame-000481.color.png",
+      "pose": "seq-04-frame-000481.pose.txt",
+      "calibration": "seq-04-frame-000481.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-04-frame-000482.color.png",
+      "pose": "seq-04-frame-000482.pose.txt",
+      "calibration": "seq-04-frame-000482.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-04-frame-000483.color.png",
+      "pose": "seq-04-frame-000483.pose.txt",
+      "calibration": "seq-04-frame-000483.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-04-frame-000484.color.png",
+      "pose": "seq-04-frame-000484.pose.txt",
+      "calibration": "seq-04-frame-000484.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-04-frame-000485.color.png",
+      "pose": "seq-04-frame-000485.pose.txt",
+      "calibration": "seq-04-frame-000485.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-04-frame-000486.color.png",
+      "pose": "seq-04-frame-000486.pose.txt",
+      "calibration": "seq-04-frame-000486.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-04-frame-000487.color.png",
+      "pose": "seq-04-frame-000487.pose.txt",
+      "calibration": "seq-04-frame-000487.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-04-frame-000488.color.png",
+      "pose": "seq-04-frame-000488.pose.txt",
+      "calibration": "seq-04-frame-000488.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-04-frame-000489.color.png",
+      "pose": "seq-04-frame-000489.pose.txt",
+      "calibration": "seq-04-frame-000489.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-04-frame-000490.color.png",
+      "pose": "seq-04-frame-000490.pose.txt",
+      "calibration": "seq-04-frame-000490.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-04-frame-000491.color.png",
+      "pose": "seq-04-frame-000491.pose.txt",
+      "calibration": "seq-04-frame-000491.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-04-frame-000492.color.png",
+      "pose": "seq-04-frame-000492.pose.txt",
+      "calibration": "seq-04-frame-000492.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-04-frame-000493.color.png",
+      "pose": "seq-04-frame-000493.pose.txt",
+      "calibration": "seq-04-frame-000493.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-04-frame-000494.color.png",
+      "pose": "seq-04-frame-000494.pose.txt",
+      "calibration": "seq-04-frame-000494.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-04-frame-000495.color.png",
+      "pose": "seq-04-frame-000495.pose.txt",
+      "calibration": "seq-04-frame-000495.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-04-frame-000496.color.png",
+      "pose": "seq-04-frame-000496.pose.txt",
+      "calibration": "seq-04-frame-000496.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-04-frame-000497.color.png",
+      "pose": "seq-04-frame-000497.pose.txt",
+      "calibration": "seq-04-frame-000497.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-04-frame-000498.color.png",
+      "pose": "seq-04-frame-000498.pose.txt",
+      "calibration": "seq-04-frame-000498.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-04-frame-000499.color.png",
+      "pose": "seq-04-frame-000499.pose.txt",
+      "calibration": "seq-04-frame-000499.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-06-frame-000350.color.png",
+      "pose": "seq-06-frame-000350.pose.txt",
+      "calibration": "seq-06-frame-000350.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-06-frame-000351.color.png",
+      "pose": "seq-06-frame-000351.pose.txt",
+      "calibration": "seq-06-frame-000351.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-06-frame-000352.color.png",
+      "pose": "seq-06-frame-000352.pose.txt",
+      "calibration": "seq-06-frame-000352.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-06-frame-000353.color.png",
+      "pose": "seq-06-frame-000353.pose.txt",
+      "calibration": "seq-06-frame-000353.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-06-frame-000354.color.png",
+      "pose": "seq-06-frame-000354.pose.txt",
+      "calibration": "seq-06-frame-000354.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-06-frame-000355.color.png",
+      "pose": "seq-06-frame-000355.pose.txt",
+      "calibration": "seq-06-frame-000355.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-06-frame-000356.color.png",
+      "pose": "seq-06-frame-000356.pose.txt",
+      "calibration": "seq-06-frame-000356.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-06-frame-000357.color.png",
+      "pose": "seq-06-frame-000357.pose.txt",
+      "calibration": "seq-06-frame-000357.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-06-frame-000358.color.png",
+      "pose": "seq-06-frame-000358.pose.txt",
+      "calibration": "seq-06-frame-000358.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-06-frame-000359.color.png",
+      "pose": "seq-06-frame-000359.pose.txt",
+      "calibration": "seq-06-frame-000359.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-06-frame-000360.color.png",
+      "pose": "seq-06-frame-000360.pose.txt",
+      "calibration": "seq-06-frame-000360.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-06-frame-000361.color.png",
+      "pose": "seq-06-frame-000361.pose.txt",
+      "calibration": "seq-06-frame-000361.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-06-frame-000362.color.png",
+      "pose": "seq-06-frame-000362.pose.txt",
+      "calibration": "seq-06-frame-000362.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-06-frame-000363.color.png",
+      "pose": "seq-06-frame-000363.pose.txt",
+      "calibration": "seq-06-frame-000363.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-06-frame-000364.color.png",
+      "pose": "seq-06-frame-000364.pose.txt",
+      "calibration": "seq-06-frame-000364.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-06-frame-000365.color.png",
+      "pose": "seq-06-frame-000365.pose.txt",
+      "calibration": "seq-06-frame-000365.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-06-frame-000366.color.png",
+      "pose": "seq-06-frame-000366.pose.txt",
+      "calibration": "seq-06-frame-000366.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-06-frame-000367.color.png",
+      "pose": "seq-06-frame-000367.pose.txt",
+      "calibration": "seq-06-frame-000367.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-06-frame-000368.color.png",
+      "pose": "seq-06-frame-000368.pose.txt",
+      "calibration": "seq-06-frame-000368.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-06-frame-000369.color.png",
+      "pose": "seq-06-frame-000369.pose.txt",
+      "calibration": "seq-06-frame-000369.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-06-frame-000370.color.png",
+      "pose": "seq-06-frame-000370.pose.txt",
+      "calibration": "seq-06-frame-000370.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-06-frame-000371.color.png",
+      "pose": "seq-06-frame-000371.pose.txt",
+      "calibration": "seq-06-frame-000371.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-06-frame-000372.color.png",
+      "pose": "seq-06-frame-000372.pose.txt",
+      "calibration": "seq-06-frame-000372.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-06-frame-000373.color.png",
+      "pose": "seq-06-frame-000373.pose.txt",
+      "calibration": "seq-06-frame-000373.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-06-frame-000374.color.png",
+      "pose": "seq-06-frame-000374.pose.txt",
+      "calibration": "seq-06-frame-000374.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-06-frame-000375.color.png",
+      "pose": "seq-06-frame-000375.pose.txt",
+      "calibration": "seq-06-frame-000375.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-06-frame-000376.color.png",
+      "pose": "seq-06-frame-000376.pose.txt",
+      "calibration": "seq-06-frame-000376.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-06-frame-000377.color.png",
+      "pose": "seq-06-frame-000377.pose.txt",
+      "calibration": "seq-06-frame-000377.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-06-frame-000378.color.png",
+      "pose": "seq-06-frame-000378.pose.txt",
+      "calibration": "seq-06-frame-000378.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-06-frame-000379.color.png",
+      "pose": "seq-06-frame-000379.pose.txt",
+      "calibration": "seq-06-frame-000379.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-06-frame-000380.color.png",
+      "pose": "seq-06-frame-000380.pose.txt",
+      "calibration": "seq-06-frame-000380.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-06-frame-000381.color.png",
+      "pose": "seq-06-frame-000381.pose.txt",
+      "calibration": "seq-06-frame-000381.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-06-frame-000382.color.png",
+      "pose": "seq-06-frame-000382.pose.txt",
+      "calibration": "seq-06-frame-000382.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-06-frame-000383.color.png",
+      "pose": "seq-06-frame-000383.pose.txt",
+      "calibration": "seq-06-frame-000383.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-06-frame-000384.color.png",
+      "pose": "seq-06-frame-000384.pose.txt",
+      "calibration": "seq-06-frame-000384.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-06-frame-000385.color.png",
+      "pose": "seq-06-frame-000385.pose.txt",
+      "calibration": "seq-06-frame-000385.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-06-frame-000386.color.png",
+      "pose": "seq-06-frame-000386.pose.txt",
+      "calibration": "seq-06-frame-000386.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-06-frame-000387.color.png",
+      "pose": "seq-06-frame-000387.pose.txt",
+      "calibration": "seq-06-frame-000387.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-06-frame-000388.color.png",
+      "pose": "seq-06-frame-000388.pose.txt",
+      "calibration": "seq-06-frame-000388.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-06-frame-000389.color.png",
+      "pose": "seq-06-frame-000389.pose.txt",
+      "calibration": "seq-06-frame-000389.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-06-frame-000390.color.png",
+      "pose": "seq-06-frame-000390.pose.txt",
+      "calibration": "seq-06-frame-000390.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-06-frame-000391.color.png",
+      "pose": "seq-06-frame-000391.pose.txt",
+      "calibration": "seq-06-frame-000391.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-06-frame-000392.color.png",
+      "pose": "seq-06-frame-000392.pose.txt",
+      "calibration": "seq-06-frame-000392.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-06-frame-000393.color.png",
+      "pose": "seq-06-frame-000393.pose.txt",
+      "calibration": "seq-06-frame-000393.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-06-frame-000394.color.png",
+      "pose": "seq-06-frame-000394.pose.txt",
+      "calibration": "seq-06-frame-000394.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-06-frame-000395.color.png",
+      "pose": "seq-06-frame-000395.pose.txt",
+      "calibration": "seq-06-frame-000395.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-06-frame-000396.color.png",
+      "pose": "seq-06-frame-000396.pose.txt",
+      "calibration": "seq-06-frame-000396.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-06-frame-000397.color.png",
+      "pose": "seq-06-frame-000397.pose.txt",
+      "calibration": "seq-06-frame-000397.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-06-frame-000398.color.png",
+      "pose": "seq-06-frame-000398.pose.txt",
+      "calibration": "seq-06-frame-000398.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-06-frame-000399.color.png",
+      "pose": "seq-06-frame-000399.pose.txt",
+      "calibration": "seq-06-frame-000399.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-06-frame-000450.color.png",
+      "pose": "seq-06-frame-000450.pose.txt",
+      "calibration": "seq-06-frame-000450.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-06-frame-000451.color.png",
+      "pose": "seq-06-frame-000451.pose.txt",
+      "calibration": "seq-06-frame-000451.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-06-frame-000452.color.png",
+      "pose": "seq-06-frame-000452.pose.txt",
+      "calibration": "seq-06-frame-000452.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-06-frame-000453.color.png",
+      "pose": "seq-06-frame-000453.pose.txt",
+      "calibration": "seq-06-frame-000453.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-06-frame-000454.color.png",
+      "pose": "seq-06-frame-000454.pose.txt",
+      "calibration": "seq-06-frame-000454.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-06-frame-000455.color.png",
+      "pose": "seq-06-frame-000455.pose.txt",
+      "calibration": "seq-06-frame-000455.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-06-frame-000456.color.png",
+      "pose": "seq-06-frame-000456.pose.txt",
+      "calibration": "seq-06-frame-000456.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-06-frame-000457.color.png",
+      "pose": "seq-06-frame-000457.pose.txt",
+      "calibration": "seq-06-frame-000457.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-06-frame-000458.color.png",
+      "pose": "seq-06-frame-000458.pose.txt",
+      "calibration": "seq-06-frame-000458.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-06-frame-000459.color.png",
+      "pose": "seq-06-frame-000459.pose.txt",
+      "calibration": "seq-06-frame-000459.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-06-frame-000460.color.png",
+      "pose": "seq-06-frame-000460.pose.txt",
+      "calibration": "seq-06-frame-000460.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-06-frame-000461.color.png",
+      "pose": "seq-06-frame-000461.pose.txt",
+      "calibration": "seq-06-frame-000461.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-06-frame-000462.color.png",
+      "pose": "seq-06-frame-000462.pose.txt",
+      "calibration": "seq-06-frame-000462.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-06-frame-000463.color.png",
+      "pose": "seq-06-frame-000463.pose.txt",
+      "calibration": "seq-06-frame-000463.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-06-frame-000464.color.png",
+      "pose": "seq-06-frame-000464.pose.txt",
+      "calibration": "seq-06-frame-000464.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-06-frame-000465.color.png",
+      "pose": "seq-06-frame-000465.pose.txt",
+      "calibration": "seq-06-frame-000465.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-06-frame-000466.color.png",
+      "pose": "seq-06-frame-000466.pose.txt",
+      "calibration": "seq-06-frame-000466.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-06-frame-000467.color.png",
+      "pose": "seq-06-frame-000467.pose.txt",
+      "calibration": "seq-06-frame-000467.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-06-frame-000468.color.png",
+      "pose": "seq-06-frame-000468.pose.txt",
+      "calibration": "seq-06-frame-000468.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-06-frame-000469.color.png",
+      "pose": "seq-06-frame-000469.pose.txt",
+      "calibration": "seq-06-frame-000469.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-06-frame-000470.color.png",
+      "pose": "seq-06-frame-000470.pose.txt",
+      "calibration": "seq-06-frame-000470.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-06-frame-000471.color.png",
+      "pose": "seq-06-frame-000471.pose.txt",
+      "calibration": "seq-06-frame-000471.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-06-frame-000472.color.png",
+      "pose": "seq-06-frame-000472.pose.txt",
+      "calibration": "seq-06-frame-000472.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-06-frame-000473.color.png",
+      "pose": "seq-06-frame-000473.pose.txt",
+      "calibration": "seq-06-frame-000473.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-06-frame-000474.color.png",
+      "pose": "seq-06-frame-000474.pose.txt",
+      "calibration": "seq-06-frame-000474.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-06-frame-000475.color.png",
+      "pose": "seq-06-frame-000475.pose.txt",
+      "calibration": "seq-06-frame-000475.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-06-frame-000476.color.png",
+      "pose": "seq-06-frame-000476.pose.txt",
+      "calibration": "seq-06-frame-000476.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-06-frame-000477.color.png",
+      "pose": "seq-06-frame-000477.pose.txt",
+      "calibration": "seq-06-frame-000477.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-06-frame-000478.color.png",
+      "pose": "seq-06-frame-000478.pose.txt",
+      "calibration": "seq-06-frame-000478.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-06-frame-000479.color.png",
+      "pose": "seq-06-frame-000479.pose.txt",
+      "calibration": "seq-06-frame-000479.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-06-frame-000480.color.png",
+      "pose": "seq-06-frame-000480.pose.txt",
+      "calibration": "seq-06-frame-000480.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-06-frame-000481.color.png",
+      "pose": "seq-06-frame-000481.pose.txt",
+      "calibration": "seq-06-frame-000481.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-06-frame-000482.color.png",
+      "pose": "seq-06-frame-000482.pose.txt",
+      "calibration": "seq-06-frame-000482.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-06-frame-000483.color.png",
+      "pose": "seq-06-frame-000483.pose.txt",
+      "calibration": "seq-06-frame-000483.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-06-frame-000484.color.png",
+      "pose": "seq-06-frame-000484.pose.txt",
+      "calibration": "seq-06-frame-000484.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-06-frame-000485.color.png",
+      "pose": "seq-06-frame-000485.pose.txt",
+      "calibration": "seq-06-frame-000485.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-06-frame-000486.color.png",
+      "pose": "seq-06-frame-000486.pose.txt",
+      "calibration": "seq-06-frame-000486.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-06-frame-000487.color.png",
+      "pose": "seq-06-frame-000487.pose.txt",
+      "calibration": "seq-06-frame-000487.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-06-frame-000488.color.png",
+      "pose": "seq-06-frame-000488.pose.txt",
+      "calibration": "seq-06-frame-000488.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-06-frame-000489.color.png",
+      "pose": "seq-06-frame-000489.pose.txt",
+      "calibration": "seq-06-frame-000489.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-06-frame-000490.color.png",
+      "pose": "seq-06-frame-000490.pose.txt",
+      "calibration": "seq-06-frame-000490.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-06-frame-000491.color.png",
+      "pose": "seq-06-frame-000491.pose.txt",
+      "calibration": "seq-06-frame-000491.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-06-frame-000492.color.png",
+      "pose": "seq-06-frame-000492.pose.txt",
+      "calibration": "seq-06-frame-000492.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-06-frame-000493.color.png",
+      "pose": "seq-06-frame-000493.pose.txt",
+      "calibration": "seq-06-frame-000493.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-06-frame-000494.color.png",
+      "pose": "seq-06-frame-000494.pose.txt",
+      "calibration": "seq-06-frame-000494.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-06-frame-000495.color.png",
+      "pose": "seq-06-frame-000495.pose.txt",
+      "calibration": "seq-06-frame-000495.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-06-frame-000496.color.png",
+      "pose": "seq-06-frame-000496.pose.txt",
+      "calibration": "seq-06-frame-000496.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-06-frame-000497.color.png",
+      "pose": "seq-06-frame-000497.pose.txt",
+      "calibration": "seq-06-frame-000497.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-06-frame-000498.color.png",
+      "pose": "seq-06-frame-000498.pose.txt",
+      "calibration": "seq-06-frame-000498.calibration.txt",
+      "split": "embargo"
+    },
+    {
+      "image": "seq-06-frame-000499.color.png",
+      "pose": "seq-06-frame-000499.pose.txt",
+      "calibration": "seq-06-frame-000499.calibration.txt",
+      "split": "embargo"
+    }
+  ]
+}

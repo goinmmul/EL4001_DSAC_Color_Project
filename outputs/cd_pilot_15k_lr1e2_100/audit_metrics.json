@@ -1,0 +1,160 @@
+{
+  "STEP26": {
+    "C": {
+      "checkpoint_sha256": "ada4bc520c51ccf215e2d855f5b9cac4e02bc0263d72685ec25f54ed6fa3bb1d",
+      "updates": 100,
+      "initial_weights": [
+        0.299,
+        0.587,
+        0.114
+      ],
+      "final_weights": [
+        0.30142062281681636,
+        0.5801437336461441,
+        0.11843564353703959
+      ],
+      "weight_l1_change": 0.013712532707711791,
+      "input_change": {
+        "mean_absolute": 0.0012214416565268292,
+        "max_absolute": 0.017490320142977578,
+        "scale": "DSAC normalized input",
+        "sampled_training_frames": 100
+      },
+      "cnn_entries_changed": 0,
+      "cnn_changed_keys": [],
+      "first_loss": 65.15565490722656,
+      "last_loss": 64.46855163574219,
+      "loss_min": 22.846195220947266,
+      "loss_max": 92.83600616455078,
+      "loss_median": 49.387590408325195,
+      "loss_first10_mean": 47.35916862487793,
+      "loss_last10_mean": 55.490008163452146,
+      "loss_nonfinite": 0,
+      "gradient_norm_min": null,
+      "gradient_norm_median": null,
+      "gradient_norm_max": null,
+      "gradient_nonfinite": null,
+      "validation_loss": 70.1118602180481,
+      "sample_order_matches_step26": null
+    },
+    "D": {
+      "checkpoint_sha256": "512fa7bcb70d15d8b29ae96a1ee9417d8dd82de504ab433c0448d54816bdde9a",
+      "updates": 100,
+      "initial_weights": [
+        0.299,
+        0.587,
+        0.114
+      ],
+      "final_weights": [
+        0.3039720877801256,
+        0.5816252709288768,
+        0.11440264129099753
+      ],
+      "weight_l1_change": 0.010749458142246246,
+      "input_change": {
+        "mean_absolute": 0.0016963359107900272,
+        "max_absolute": 0.01615450983176357,
+        "scale": "DSAC normalized input",
+        "sampled_training_frames": 100
+      },
+      "cnn_entries_changed": 0,
+      "cnn_changed_keys": [],
+      "first_loss": 23.34895566930775,
+      "last_loss": 10.009787457443842,
+      "loss_min": 3.432601209542995,
+      "loss_max": 63.82995693533097,
+      "loss_median": 13.365499650957013,
+      "loss_first10_mean": 10.114316108232018,
+      "loss_last10_mean": 21.29191528503027,
+      "loss_nonfinite": 0,
+      "gradient_norm_min": null,
+      "gradient_norm_median": null,
+      "gradient_norm_max": null,
+      "gradient_nonfinite": null,
+      "validation_loss": 70.10448596954346,
+      "sample_order_matches_step26": null
+    }
+  },
+  "STEP28": {
+    "C": {
+      "checkpoint_sha256": "dcdc6071aa6305033449f78f647cea17d50d93ad30c3bb58c9116a620aeb6fde",
+      "updates": 100,
+      "initial_weights": [
+        0.299,
+        0.587,
+        0.114
+      ],
+      "final_weights": [
+        0.315954577107976,
+        0.5339108234241577,
+        0.15013459946786617
+      ],
+      "weight_l1_change": 0.10617835315168438,
+      "input_change": {
+        "mean_absolute": 0.009493177725626467,
+        "max_absolute": 0.14070527008824152,
+        "scale": "DSAC normalized input",
+        "sampled_training_frames": 100
+      },
+      "cnn_entries_changed": 0,
+      "cnn_changed_keys": [],
+      "first_loss": 65.15565490722656,
+      "last_loss": 64.62495422363281,
+      "loss_min": 22.86046028137207,
+      "loss_max": 92.65241241455078,
+      "loss_median": 49.36373329162598,
+      "loss_first10_mean": 47.3529972076416,
+      "loss_last10_mean": 55.475365447998044,
+      "loss_nonfinite": 0,
+      "gradient_norm_min": 0.19551257556588725,
+      "gradient_norm_median": 2.1790254781706615,
+      "gradient_norm_max": 12.489654591129517,
+      "gradient_nonfinite": 0,
+      "validation_loss": 70.09471755981446,
+      "sample_order_matches_step26": true
+    },
+    "D": {
+      "checkpoint_sha256": "b5bb60861a8cfb99be31693535e3d05121ef47690aeefe588a7475697d191173",
+      "updates": 100,
+      "initial_weights": [
+        0.299,
+        0.587,
+        0.114
+      ],
+      "final_weights": [
+        0.2935076989566786,
+        0.5789156202690605,
+        0.1275766807742608
+      ],
+      "weight_l1_change": 0.027153361548521618,
+      "input_change": {
+        "mean_absolute": 0.003661780999123316,
+        "max_absolute": 0.04523726369321204,
+        "scale": "DSAC normalized input",
+        "sampled_training_frames": 100
+      },
+      "cnn_entries_changed": 0,
+      "cnn_changed_keys": [],
+      "first_loss": 23.34895566930775,
+      "last_loss": 12.388529129311083,
+      "loss_min": 3.3768409519213844,
+      "loss_max": 73.81740239238697,
+      "loss_median": 12.894354983215187,
+      "loss_first10_mean": 9.926689449464824,
+      "loss_last10_mean": 22.65646592599353,
+      "loss_nonfinite": 0,
+      "gradient_norm_min": 0.2748313552337317,
+      "gradient_norm_median": 4.26950683297323,
+      "gradient_norm_max": 85.00974521319476,
+      "gradient_nonfinite": 0,
+      "validation_loss": 70.1571443748474,
+      "sample_order_matches_step26": true
+    }
+  },
+  "integrity": {
+    "initial_sha256": "4c5ea7362ccf554a50a5e81cf8a8bd349a5b2ee67de342c980f9d3063ddaa23c",
+    "manifest_sha256": "3b8addb5cbf97b45b3a38b74aa14bf69c799a88248dac54f3886b34474a6e8d2",
+    "runner_sha256": "1d8bf7a46f3d852957dad25b9995266940622ea2c3ee1d9baea885f64fd7c9b5",
+    "all_checkpoint_sidecars_match": true
+  }
+}

@@ -1,0 +1,235 @@
+{
+  "checkpoint_sha256": "96efe50bb52834ba68a1260d075d6b489583cbd89c8e7b7aa3cad46f2c171a95",
+  "manifest_sha256": "3b8addb5cbf97b45b3a38b74aa14bf69c799a88248dac54f3886b34474a6e8d2",
+  "dataset_stat_sha256": "85eb9dc5444c89c7f720991dd1e77215e9c7bd4e30d18f6e9f2e63274b93374d",
+  "checkpoint_step": 20000,
+  "counts": {
+    "train": 3400,
+    "validation": 200,
+    "embargo": 400
+  },
+  "indices": [
+    2202,
+    2220
+  ],
+  "images": [
+    "seq-04-frame-000202.color.png",
+    "seq-04-frame-000220.color.png"
+  ],
+  "seed_selection": 202620,
+  "optimizer": {
+    "name": "Adam",
+    "lr": 1e-06,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "eps": 1e-08,
+    "weight_decay": 0
+  },
+  "methods": {
+    "C": {
+      "initial_logits": [
+        -1.207311749458313,
+        -0.5327304601669312,
+        -2.1715569496154785
+      ],
+      "initial_weights": [
+        0.29899999499320984,
+        0.5870000123977661,
+        0.11399997770786285
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "seed": null,
+          "loss": 46.38593292236328,
+          "reprojection_diagnostic": 46.38593292236328,
+          "valid": 4800,
+          "total": 4800,
+          "valid_fraction": 1.0,
+          "gradient": [
+            -0.6800815463066101,
+            1.0824730396270752,
+            -0.40239110589027405
+          ],
+          "gradient_l2": 1.3402154445648193,
+          "logits_before": [
+            -1.207311749458313,
+            -0.5327304601669312,
+            -2.1715569496154785
+          ],
+          "logits_after": [
+            -1.2073107957839966,
+            -0.5327314734458923,
+            -2.171555995941162
+          ],
+          "logit_delta_l2": 1.686927248556458e-06,
+          "weights_after": [
+            0.2990003228187561,
+            0.5869995355606079,
+            0.11400012671947479
+          ],
+          "elapsed_seconds": 1.491814045002684,
+          "worker_seconds": null,
+          "gpu_peak_allocated_bytes": 341469696,
+          "gpu_peak_reserved_bytes": 421527552,
+          "parent_peak_rss_kib": 1792604,
+          "child_peak_rss_kib": 0
+        },
+        {
+          "step": 2,
+          "seed": null,
+          "loss": 61.260536193847656,
+          "reprojection_diagnostic": 61.260536193847656,
+          "valid": 4800,
+          "total": 4800,
+          "valid_fraction": 1.0,
+          "gradient": [
+            -1.8686412572860718,
+            1.5123389959335327,
+            0.3563028872013092
+          ],
+          "gradient_l2": 2.4302141666412354,
+          "logits_before": [
+            -1.2073107957839966,
+            -0.5327314734458923,
+            -2.171555995941162
+          ],
+          "logits_after": [
+            -1.2073098421096802,
+            -0.5327324867248535,
+            -2.171555995941162
+          ],
+          "logit_delta_l2": 1.39148448852211e-06,
+          "weights_after": [
+            0.29900071024894714,
+            0.5869991183280945,
+            0.11400015652179718
+          ],
+          "elapsed_seconds": 0.03284544900088804,
+          "worker_seconds": null,
+          "gpu_peak_allocated_bytes": 341470720,
+          "gpu_peak_reserved_bytes": 421527552,
+          "parent_peak_rss_kib": 1792604,
+          "child_peak_rss_kib": 0
+        }
+      ],
+      "final_logits": [
+        -1.2073098421096802,
+        -0.5327324867248535,
+        -2.171555995941162
+      ]
+    },
+    "D": {
+      "initial_logits": [
+        -1.207311749458313,
+        -0.5327304601669312,
+        -2.1715569496154785
+      ],
+      "initial_weights": [
+        0.29899999499320984,
+        0.5870000123977661,
+        0.11399997770786285
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "seed": 170001,
+          "loss": 7.249415613245862,
+          "reprojection_diagnostic": 46.38593292236328,
+          "valid": 4800,
+          "total": 4800,
+          "valid_fraction": 1.0,
+          "gradient": [
+            -7.041731357574463,
+            7.253681182861328,
+            -0.21195203065872192
+          ],
+          "gradient_l2": 10.111715316772461,
+          "logits_before": [
+            -1.207311749458313,
+            -0.5327304601669312,
+            -2.1715569496154785
+          ],
+          "logits_after": [
+            -1.2073107957839966,
+            -0.5327314734458923,
+            -2.171555995941162
+          ],
+          "logit_delta_l2": 1.686927248556458e-06,
+          "weights_after": [
+            0.2990003228187561,
+            0.5869995355606079,
+            0.11400012671947479
+          ],
+          "elapsed_seconds": 5.319669164004154,
+          "worker_seconds": 2.267638530996919,
+          "gpu_peak_allocated_bytes": 440296448,
+          "gpu_peak_reserved_bytes": 482344960,
+          "parent_peak_rss_kib": 1793116,
+          "child_peak_rss_kib": 1793116
+        },
+        {
+          "step": 2,
+          "seed": 170002,
+          "loss": 8.438606829859241,
+          "reprojection_diagnostic": 61.260536193847656,
+          "valid": 4800,
+          "total": 4800,
+          "valid_fraction": 1.0,
+          "gradient": [
+            55.1912956237793,
+            -53.65875244140625,
+            -1.5325042009353638
+          ],
+          "gradient_l2": 76.99149322509766,
+          "logits_before": [
+            -1.2073107957839966,
+            -0.5327314734458923,
+            -2.171555995941162
+          ],
+          "logits_after": [
+            -1.2073113918304443,
+            -0.5327308177947998,
+            -2.171555280685425
+          ],
+          "logit_delta_l2": 1.1387451195332687e-06,
+          "weights_after": [
+            0.299000084400177,
+            0.586999773979187,
+            0.11400017142295837
+          ],
+          "elapsed_seconds": 2.384101933996135,
+          "worker_seconds": 2.218097081000451,
+          "gpu_peak_allocated_bytes": 341718528,
+          "gpu_peak_reserved_bytes": 482344960,
+          "parent_peak_rss_kib": 1793116,
+          "child_peak_rss_kib": 1793116
+        }
+      ],
+      "final_logits": [
+        -1.2073113918304443,
+        -0.5327308177947998,
+        -2.171555280685425
+      ]
+    }
+  },
+  "worker_reference": {
+    "loss": 7.249415613245862,
+    "worker_loss": 7.249415613245862,
+    "direct_logit_gradient": [
+      -7.041731357574463,
+      7.253681182861328,
+      -0.21195203065872192
+    ],
+    "worker_logit_gradient": [
+      -7.041731357574463,
+      7.253681182861328,
+      -0.21195203065872192
+    ],
+    "logit_gradient_max_abs_diff": 0.0,
+    "loss_abs_diff": 0.0
+  },
+  "gpu": "NVIDIA GeForce RTX 4060"
+}

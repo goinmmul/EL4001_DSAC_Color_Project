@@ -1,5 +1,7 @@
 external/
 datasets/
+# Generated outputs stay ignored by default. Only audited text artifacts are
+# explicitly added for the final publication; raw logs/weights remain local.
 outputs/
 checkpoints/
 weights/
@@ -11,8 +13,24 @@ __pycache__/
 .pytest_cache/
 *.pyc
 .venv/
+venv/
+env/
 .env
+.env.*
+.aws/
+.codex/
+.agents/
+*.pem
+*.key
+*.p12
+*.pfx
+*credentials*
+*secret*
 *.so
 *.o
+*.log
+*.tmp
+*.swp
+.DS_Store
 build/
 dist/

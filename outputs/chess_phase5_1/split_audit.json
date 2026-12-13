@@ -1,0 +1,4013 @@
+{
+  "validation": 200,
+  "train": 3400,
+  "embargo": 400,
+  "nearest_frame_gap_min": 51,
+  "pairs": 400,
+  "exact_pairs": 0,
+  "pixel_mae_median": 53.690752029418945,
+  "translation_m_median": 0.7372980912384305,
+  "rotation_deg_median": 22.182115904228027,
+  "pairs_data": [
+    {
+      "seq": "01",
+      "val": 400,
+      "train": 349,
+      "frame_gap": 51,
+      "pixel_mae": 62.780574798583984,
+      "translation_m": 0.7123284256352503,
+      "rotation_deg": 24.775067174613604,
+      "exact": false
+    },
+    {
+      "seq": "01",
+      "val": 400,
+      "train": 500,
+      "frame_gap": 100,
+      "pixel_mae": 57.81071090698242,
+      "translation_m": 1.000527887630543,
+      "rotation_deg": 27.058885367668047,
+      "exact": false
+    },
+    {
+      "seq": "01",
+      "val": 401,
+      "train": 349,
+      "frame_gap": 52,
+      "pixel_mae": 63.318965911865234,
+      "translation_m": 0.7209866235575563,
+      "rotation_deg": 25.76829184440036,
+      "exact": false
+    },
+    {
+      "seq": "01",
+      "val": 401,
+      "train": 500,
+      "frame_gap": 99,
+      "pixel_mae": 59.07802200317383,
+      "translation_m": 1.0093304713851858,
+      "rotation_deg": 27.941603221369043,
+      "exact": false
+    },
+    {
+      "seq": "01",
+      "val": 402,
+      "train": 349,
+      "frame_gap": 53,
+      "pixel_mae": 63.50442886352539,
+      "translation_m": 0.7274897089355439,
+      "rotation_deg": 26.27888382934825,
+      "exact": false
+    },
+    {
+      "seq": "01",
+      "val": 402,
+      "train": 500,
+      "frame_gap": 98,
+      "pixel_mae": 59.378204345703125,
+      "translation_m": 1.015559664840197,
+      "rotation_deg": 28.17759526663231,
+      "exact": false
+    },
+    {
+      "seq": "01",
+      "val": 403,
+      "train": 349,
+      "frame_gap": 54,
+      "pixel_mae": 63.765052795410156,
+      "translation_m": 0.7335514292536033,
+      "rotation_deg": 26.664986336498224,
+      "exact": false
+    },
+    {
+      "seq": "01",
+      "val": 403,
+      "train": 500,
+      "frame_gap": 97,
+      "pixel_mae": 60.061466217041016,
+      "translation_m": 1.022435884837349,
+      "rotation_deg": 28.506441520137866,
+      "exact": false
+    },
+    {
+      "seq": "01",
+      "val": 404,
+      "train": 349,
+      "frame_gap": 55,
+      "pixel_mae": 63.899658203125,
+      "translation_m": 0.7403023161608787,
+      "rotation_deg": 27.508872294671527,
+      "exact": false
+    },
+    {
+      "seq": "01",
+      "val": 404,
+      "train": 500,
+      "frame_gap": 96,
+      "pixel_mae": 60.946372985839844,
+      "translation_m": 1.0285437857239765,
+      "rotation_deg": 29.06294186596215,
+      "exact": false
+    },
+    {
+      "seq": "01",
+      "val": 405,
+      "train": 349,
+      "frame_gap": 56,
+      "pixel_mae": 63.95121383666992,
+      "translation_m": 0.7445775493868546,
+      "rotation_deg": 27.81305951573627,
+      "exact": false
+    },
+    {
+      "seq": "01",
+      "val": 405,
+      "train": 500,
+      "frame_gap": 95,
+      "pixel_mae": 61.128299713134766,
+      "translation_m": 1.0335159875819036,
+      "rotation_deg": 29.13617973193973,
+      "exact": false
+    },
+    {
+      "seq": "01",
+      "val": 406,
+      "train": 349,
+      "frame_gap": 57,
+      "pixel_mae": 63.76497268676758,
+      "translation_m": 0.7459577514057285,
+      "rotation_deg": 27.98614573042724,
+      "exact": false
+    },
+    {
+      "seq": "01",
+      "val": 406,
+      "train": 500,
+      "frame_gap": 94,
+      "pixel_mae": 61.09037399291992,
+      "translation_m": 1.0353409442736874,
+      "rotation_deg": 29.23362646701707,
+      "exact": false
+    },
+    {
+      "seq": "01",
+      "val": 407,
+      "train": 349,
+      "frame_gap": 58,
+      "pixel_mae": 63.91054153442383,
+      "translation_m": 0.7498904861712684,
+      "rotation_deg": 28.276257868082226,
+      "exact": false
+    },
+    {
+      "seq": "01",
+      "val": 407,
+      "train": 500,
+      "frame_gap": 93,
+      "pixel_mae": 61.45095443725586,
+      "translation_m": 1.0398743579765501,
+      "rotation_deg": 29.392276764055104,
+      "exact": false
+    },
+    {
+      "seq": "01",
+      "val": 408,
+      "train": 349,
+      "frame_gap": 59,
+      "pixel_mae": 63.90107727050781,
+      "translation_m": 0.7528149179252266,
+      "rotation_deg": 28.154066557036526,
+      "exact": false
+    },
+    {
+      "seq": "01",
+      "val": 408,
+      "train": 500,
+      "frame_gap": 92,
+      "pixel_mae": 60.897151947021484,
+      "translation_m": 1.044676594480837,
+      "rotation_deg": 29.12720207682696,
+      "exact": false
+    },
+    {
+      "seq": "01",
+      "val": 409,
+      "train": 349,
+      "frame_gap": 60,
+      "pixel_mae": 63.41807556152344,
+      "translation_m": 0.7526707542645464,
+      "rotation_deg": 27.56787383459041,
+      "exact": false
+    },
+    {
+      "seq": "01",
+      "val": 409,
+      "train": 500,
+      "frame_gap": 91,
+      "pixel_mae": 59.78822326660156,
+      "translation_m": 1.047274490503858,
+      "rotation_deg": 28.380797279712766,
+      "exact": false
+    },
+    {
+      "seq": "01",
+      "val": 410,
+      "train": 349,
+      "frame_gap": 61,
+      "pixel_mae": 62.99331283569336,
+      "translation_m": 0.7538422609216118,
+      "rotation_deg": 26.584607521799025,
+      "exact": false
+    },
+    {
+      "seq": "01",
+      "val": 410,
+      "train": 500,
+      "frame_gap": 90,
+      "pixel_mae": 58.851287841796875,
+      "translation_m": 1.0471352378119785,
+      "rotation_deg": 26.925252853550024,
+      "exact": false
+    },
+    {
+      "seq": "01",
+      "val": 411,
+      "train": 349,
+      "frame_gap": 62,
+      "pixel_mae": 61.24010467529297,
+      "translation_m": 0.7530248499894444,
+      "rotation_deg": 25.620287537572953,
+      "exact": false
+    },
+    {
+      "seq": "01",
+      "val": 411,
+      "train": 500,
+      "frame_gap": 89,
+      "pixel_mae": 58.087440490722656,
+      "translation_m": 1.0454994546880285,
+      "rotation_deg": 25.623999457865853,
+      "exact": false
+    },
+    {
+      "seq": "01",
+      "val": 412,
+      "train": 349,
+      "frame_gap": 63,
+      "pixel_mae": 58.58022689819336,
+      "translation_m": 0.7492382969146372,
+      "rotation_deg": 23.327333290138164,
+      "exact": false
+    },
+    {
+      "seq": "01",
+      "val": 412,
+      "train": 500,
+      "frame_gap": 88,
+      "pixel_mae": 55.49058151245117,
+      "translation_m": 1.0370263198829501,
+      "rotation_deg": 22.83613911447011,
+      "exact": false
+    },
+    {
+      "seq": "01",
+      "val": 413,
+      "train": 349,
+      "frame_gap": 64,
+      "pixel_mae": 57.28606414794922,
+      "translation_m": 0.7474460789265976,
+      "rotation_deg": 21.29540932142936,
+      "exact": false
+    },
+    {
+      "seq": "01",
+      "val": 413,
+      "train": 500,
+      "frame_gap": 87,
+      "pixel_mae": 55.028865814208984,
+      "translation_m": 1.029591322206672,
+      "rotation_deg": 20.66537491081303,
+      "exact": false
+    },
+    {
+      "seq": "01",
+      "val": 414,
+      "train": 349,
+      "frame_gap": 65,
+      "pixel_mae": 55.72846221923828,
+      "translation_m": 0.7421920459936086,
+      "rotation_deg": 19.467652199254374,
+      "exact": false
+    },
+    {
+      "seq": "01",
+      "val": 414,
+      "train": 500,
+      "frame_gap": 86,
+      "pixel_mae": 53.57197952270508,
+      "translation_m": 1.0169839337840132,
+      "rotation_deg": 17.98636544322907,
+      "exact": false
+    },
+    {
+      "seq": "01",
+      "val": 415,
+      "train": 349,
+      "frame_gap": 66,
+      "pixel_mae": 55.040191650390625,
+      "translation_m": 0.7395882395968589,
+      "rotation_deg": 18.75472709088539,
+      "exact": false
+    },
+    {
+      "seq": "01",
+      "val": 415,
+      "train": 500,
+      "frame_gap": 85,
+      "pixel_mae": 52.68156433105469,
+      "translation_m": 1.011041348991524,
+      "rotation_deg": 16.348100301688184,
+      "exact": false
+    },
+    {
+      "seq": "01",
+      "val": 416,
+      "train": 349,
+      "frame_gap": 67,
+      "pixel_mae": 55.656944274902344,
+      "translation_m": 0.7370519104561922,
+      "rotation_deg": 17.627277131695784,
+      "exact": false
+    },
+    {
+      "seq": "01",
+      "val": 416,
+      "train": 500,
+      "frame_gap": 84,
+      "pixel_mae": 53.571434020996094,
+      "translation_m": 1.006457471709215,
+      "rotation_deg": 14.192087526014774,
+      "exact": false
+    },
+    {
+      "seq": "01",
+      "val": 417,
+      "train": 349,
+      "frame_gap": 68,
+      "pixel_mae": 55.47132873535156,
+      "translation_m": 0.7387717971374522,
+      "rotation_deg": 17.585225283844522,
+      "exact": false
+    },
+    {
+      "seq": "01",
+      "val": 417,
+      "train": 500,
+      "frame_gap": 83,
+      "pixel_mae": 53.13895797729492,
+      "translation_m": 1.0070512398834637,
+      "rotation_deg": 14.052759404187853,
+      "exact": false
+    },
+    {
+      "seq": "01",
+      "val": 418,
+      "train": 349,
+      "frame_gap": 69,
+      "pixel_mae": 54.757938385009766,
+      "translation_m": 0.7374475998789158,
+      "rotation_deg": 17.469211809383534,
+      "exact": false
+    },
+    {
+      "seq": "01",
+      "val": 418,
+      "train": 500,
+      "frame_gap": 82,
+      "pixel_mae": 52.46982192993164,
+      "translation_m": 1.003953205556834,
+      "rotation_deg": 13.46811323260078,
+      "exact": false
+    },
+    {
+      "seq": "01",
+      "val": 419,
+      "train": 349,
+      "frame_gap": 70,
+      "pixel_mae": 55.66191482543945,
+      "translation_m": 0.7385722567499153,
+      "rotation_deg": 17.207144608153584,
+      "exact": false
+    },
+    {
+      "seq": "01",
+      "val": 419,
+      "train": 500,
+      "frame_gap": 81,
+      "pixel_mae": 52.82854461669922,
+      "translation_m": 1.0040266917891871,
+      "rotation_deg": 12.290309796572437,
+      "exact": false
+    },
+    {
+      "seq": "01",
+      "val": 420,
+      "train": 349,
+      "frame_gap": 71,
+      "pixel_mae": 55.093849182128906,
+      "translation_m": 0.7381894576008633,
+      "rotation_deg": 17.112574172119256,
+      "exact": false
+    },
+    {
+      "seq": "01",
+      "val": 420,
+      "train": 500,
+      "frame_gap": 80,
+      "pixel_mae": 51.73102951049805,
+      "translation_m": 1.0041912655047565,
+      "rotation_deg": 12.230282633862963,
+      "exact": false
+    },
+    {
+      "seq": "01",
+      "val": 421,
+      "train": 349,
+      "frame_gap": 72,
+      "pixel_mae": 55.075443267822266,
+      "translation_m": 0.7368131852716189,
+      "rotation_deg": 16.99514868061078,
+      "exact": false
+    },
+    {
+      "seq": "01",
+      "val": 421,
+      "train": 500,
+      "frame_gap": 79,
+      "pixel_mae": 51.914588928222656,
+      "translation_m": 1.0026410654549318,
+      "rotation_deg": 11.10483057432576,
+      "exact": false
+    },
+    {
+      "seq": "01",
+      "val": 422,
+      "train": 349,
+      "frame_gap": 73,
+      "pixel_mae": 53.89211654663086,
+      "translation_m": 0.736230819048714,
+      "rotation_deg": 16.979555035418432,
+      "exact": false
+    },
+    {
+      "seq": "01",
+      "val": 422,
+      "train": 500,
+      "frame_gap": 78,
+      "pixel_mae": 51.519065856933594,
+      "translation_m": 1.0024702966201815,
+      "rotation_deg": 10.673830099489525,
+      "exact": false
+    },
+    {
+      "seq": "01",
+      "val": 423,
+      "train": 349,
+      "frame_gap": 74,
+      "pixel_mae": 53.430816650390625,
+      "translation_m": 0.7371485825979451,
+      "rotation_deg": 16.716101152393353,
+      "exact": false
+    },
+    {
+      "seq": "01",
+      "val": 423,
+      "train": 500,
+      "frame_gap": 77,
+      "pixel_mae": 50.858489990234375,
+      "translation_m": 1.0035303889083587,
+      "rotation_deg": 10.434624610149216,
+      "exact": false
+    },
+    {
+      "seq": "01",
+      "val": 424,
+      "train": 349,
+      "frame_gap": 75,
+      "pixel_mae": 53.283790588378906,
+      "translation_m": 0.739086125212493,
+      "rotation_deg": 17.10630193283679,
+      "exact": false
+    },
+    {
+      "seq": "01",
+      "val": 424,
+      "train": 500,
+      "frame_gap": 76,
+      "pixel_mae": 49.7775993347168,
+      "translation_m": 1.0063395826378736,
+      "rotation_deg": 11.33838502112382,
+      "exact": false
+    },
+    {
+      "seq": "01",
+      "val": 425,
+      "train": 349,
+      "frame_gap": 76,
+      "pixel_mae": 52.73232650756836,
+      "translation_m": 0.7386530715349885,
+      "rotation_deg": 17.00546121692406,
+      "exact": false
+    },
+    {
+      "seq": "01",
+      "val": 425,
+      "train": 500,
+      "frame_gap": 75,
+      "pixel_mae": 49.42850875854492,
+      "translation_m": 1.0063092249713723,
+      "rotation_deg": 11.47587988860228,
+      "exact": false
+    },
+    {
+      "seq": "01",
+      "val": 426,
+      "train": 349,
+      "frame_gap": 77,
+      "pixel_mae": 51.993343353271484,
+      "translation_m": 0.7383900983874063,
+      "rotation_deg": 16.93222011233716,
+      "exact": false
+    },
+    {
+      "seq": "01",
+      "val": 426,
+      "train": 500,
+      "frame_gap": 74,
+      "pixel_mae": 48.389732360839844,
+      "translation_m": 1.0071405228639672,
+      "rotation_deg": 12.118189615893396,
+      "exact": false
+    },
+    {
+      "seq": "01",
+      "val": 427,
+      "train": 349,
+      "frame_gap": 78,
+      "pixel_mae": 51.33639907836914,
+      "translation_m": 0.7359138740517006,
+      "rotation_deg": 16.81728110871676,
+      "exact": false
+    },
+    {
+      "seq": "01",
+      "val": 427,
+      "train": 500,
+      "frame_gap": 73,
+      "pixel_mae": 47.544456481933594,
+      "translation_m": 1.0061580997091792,
+      "rotation_deg": 12.641048540919595,
+      "exact": false
+    },
+    {
+      "seq": "01",
+      "val": 428,
+      "train": 349,
+      "frame_gap": 79,
+      "pixel_mae": 50.87239456176758,
+      "translation_m": 0.7343616995160694,
+      "rotation_deg": 16.603044651807515,
+      "exact": false
+    },
+    {
+      "seq": "01",
+      "val": 428,
+      "train": 500,
+      "frame_gap": 72,
+      "pixel_mae": 47.18186950683594,
+      "translation_m": 1.0049074319356848,
+      "rotation_deg": 12.963213244051873,
+      "exact": false
+    },
+    {
+      "seq": "01",
+      "val": 429,
+      "train": 349,
+      "frame_gap": 80,
+      "pixel_mae": 50.4426383972168,
+      "translation_m": 0.7325777219288517,
+      "rotation_deg": 16.426096252977654,
+      "exact": false
+    },
+    {
+      "seq": "01",
+      "val": 429,
+      "train": 500,
+      "frame_gap": 71,
+      "pixel_mae": 46.91688537597656,
+      "translation_m": 1.0027857417612211,
+      "rotation_deg": 13.348368433996026,
+      "exact": false
+    },
+    {
+      "seq": "01",
+      "val": 430,
+      "train": 349,
+      "frame_gap": 81,
+      "pixel_mae": 50.884544372558594,
+      "translation_m": 0.7305986549534145,
+      "rotation_deg": 16.741334430120563,
+      "exact": false
+    },
+    {
+      "seq": "01",
+      "val": 430,
+      "train": 500,
+      "frame_gap": 70,
+      "pixel_mae": 47.45690155029297,
+      "translation_m": 1.0006130637502808,
+      "rotation_deg": 14.20769760921802,
+      "exact": false
+    },
+    {
+      "seq": "01",
+      "val": 431,
+      "train": 349,
+      "frame_gap": 82,
+      "pixel_mae": 51.35335922241211,
+      "translation_m": 0.728114984074423,
+      "rotation_deg": 16.92612127794997,
+      "exact": false
+    },
+    {
+      "seq": "01",
+      "val": 431,
+      "train": 500,
+      "frame_gap": 69,
+      "pixel_mae": 47.7182731628418,
+      "translation_m": 0.9986995754978634,
+      "rotation_deg": 14.549104045579806,
+      "exact": false
+    },
+    {
+      "seq": "01",
+      "val": 432,
+      "train": 349,
+      "frame_gap": 83,
+      "pixel_mae": 51.09136962890625,
+      "translation_m": 0.7236526576650631,
+      "rotation_deg": 16.97679424381235,
+      "exact": false
+    },
+    {
+      "seq": "01",
+      "val": 432,
+      "train": 500,
+      "frame_gap": 68,
+      "pixel_mae": 47.38272476196289,
+      "translation_m": 0.9929965583681476,
+      "rotation_deg": 14.912817037087951,
+      "exact": false
+    },
+    {
+      "seq": "01",
+      "val": 433,
+      "train": 349,
+      "frame_gap": 84,
+      "pixel_mae": 51.69011688232422,
+      "translation_m": 0.7208614682563482,
+      "rotation_deg": 17.26379628153639,
+      "exact": false
+    },
+    {
+      "seq": "01",
+      "val": 433,
+      "train": 500,
+      "frame_gap": 67,
+      "pixel_mae": 47.7470817565918,
+      "translation_m": 0.9888920607877528,
+      "rotation_deg": 15.44266014970476,
+      "exact": false
+    },
+    {
+      "seq": "01",
+      "val": 434,
+      "train": 349,
+      "frame_gap": 85,
+      "pixel_mae": 51.14799118041992,
+      "translation_m": 0.715248692887102,
+      "rotation_deg": 17.10201033255492,
+      "exact": false
+    },
+    {
+      "seq": "01",
+      "val": 434,
+      "train": 500,
+      "frame_gap": 66,
+      "pixel_mae": 47.6275520324707,
+      "translation_m": 0.9839101773866661,
+      "rotation_deg": 15.999405927234301,
+      "exact": false
+    },
+    {
+      "seq": "01",
+      "val": 435,
+      "train": 349,
+      "frame_gap": 86,
+      "pixel_mae": 52.823673248291016,
+      "translation_m": 0.7094431284903172,
+      "rotation_deg": 17.83634963990825,
+      "exact": false
+    },
+    {
+      "seq": "01",
+      "val": 435,
+      "train": 500,
+      "frame_gap": 65,
+      "pixel_mae": 49.31076431274414,
+      "translation_m": 0.9781176740593057,
+      "rotation_deg": 16.74657857021803,
+      "exact": false
+    },
+    {
+      "seq": "01",
+      "val": 436,
+      "train": 349,
+      "frame_gap": 87,
+      "pixel_mae": 53.18354034423828,
+      "translation_m": 0.7031763442147033,
+      "rotation_deg": 17.75159352563087,
+      "exact": false
+    },
+    {
+      "seq": "01",
+      "val": 436,
+      "train": 500,
+      "frame_gap": 64,
+      "pixel_mae": 49.357276916503906,
+      "translation_m": 0.969976775016454,
+      "rotation_deg": 16.560620555043084,
+      "exact": false
+    },
+    {
+      "seq": "01",
+      "val": 437,
+      "train": 349,
+      "frame_gap": 88,
+      "pixel_mae": 52.94645690917969,
+      "translation_m": 0.6953805278974023,
+      "rotation_deg": 17.637923414415695,
+      "exact": false
+    },
+    {
+      "seq": "01",
+      "val": 437,
+      "train": 500,
+      "frame_gap": 63,
+      "pixel_mae": 49.74803924560547,
+      "translation_m": 0.9629595267587249,
+      "rotation_deg": 17.02946304308988,
+      "exact": false
+    },
+    {
+      "seq": "01",
+      "val": 438,
+      "train": 349,
+      "frame_gap": 89,
+      "pixel_mae": 53.179744720458984,
+      "translation_m": 0.6877255599753336,
+      "rotation_deg": 17.93240448512812,
+      "exact": false
+    },
+    {
+      "seq": "01",
+      "val": 438,
+      "train": 500,
+      "frame_gap": 62,
+      "pixel_mae": 49.747108459472656,
+      "translation_m": 0.9542456955736917,
+      "rotation_deg": 17.37671317478175,
+      "exact": false
+    },
+    {
+      "seq": "01",
+      "val": 439,
+      "train": 349,
+      "frame_gap": 90,
+      "pixel_mae": 52.399635314941406,
+      "translation_m": 0.6839237024684524,
+      "rotation_deg": 17.64901675851267,
+      "exact": false
+    },
+    {
+      "seq": "01",
+      "val": 439,
+      "train": 500,
+      "frame_gap": 61,
+      "pixel_mae": 49.45711898803711,
+      "translation_m": 0.9498164915285022,
+      "rotation_deg": 17.35386656502031,
+      "exact": false
+    },
+    {
+      "seq": "01",
+      "val": 440,
+      "train": 349,
+      "frame_gap": 91,
+      "pixel_mae": 52.19841003417969,
+      "translation_m": 0.6767340064941719,
+      "rotation_deg": 17.638014935536933,
+      "exact": false
+    },
+    {
+      "seq": "01",
+      "val": 440,
+      "train": 500,
+      "frame_gap": 60,
+      "pixel_mae": 48.96038055419922,
+      "translation_m": 0.940936461094204,
+      "rotation_deg": 17.401016700037196,
+      "exact": false
+    },
+    {
+      "seq": "01",
+      "val": 441,
+      "train": 349,
+      "frame_gap": 92,
+      "pixel_mae": 52.19395065307617,
+      "translation_m": 0.6699704782943323,
+      "rotation_deg": 17.561620633519905,
+      "exact": false
+    },
+    {
+      "seq": "01",
+      "val": 441,
+      "train": 500,
+      "frame_gap": 59,
+      "pixel_mae": 49.05794143676758,
+      "translation_m": 0.9340669896309169,
+      "rotation_deg": 17.781904210966346,
+      "exact": false
+    },
+    {
+      "seq": "01",
+      "val": 442,
+      "train": 349,
+      "frame_gap": 93,
+      "pixel_mae": 52.1530876159668,
+      "translation_m": 0.6612098683740328,
+      "rotation_deg": 17.56850238203164,
+      "exact": false
+    },
+    {
+      "seq": "01",
+      "val": 442,
+      "train": 500,
+      "frame_gap": 58,
+      "pixel_mae": 49.091732025146484,
+      "translation_m": 0.9236774414791632,
+      "rotation_deg": 17.799209651518396,
+      "exact": false
+    },
+    {
+      "seq": "01",
+      "val": 443,
+      "train": 349,
+      "frame_gap": 94,
+      "pixel_mae": 51.45670700073242,
+      "translation_m": 0.6516293301217944,
+      "rotation_deg": 17.472012381886078,
+      "exact": false
+    },
+    {
+      "seq": "01",
+      "val": 443,
+      "train": 500,
+      "frame_gap": 57,
+      "pixel_mae": 48.41220474243164,
+      "translation_m": 0.9131631965475289,
+      "rotation_deg": 17.66441062253566,
+      "exact": false
+    },
+    {
+      "seq": "01",
+      "val": 444,
+      "train": 349,
+      "frame_gap": 95,
+      "pixel_mae": 51.98355484008789,
+      "translation_m": 0.6438868469103229,
+      "rotation_deg": 17.294241814707174,
+      "exact": false
+    },
+    {
+      "seq": "01",
+      "val": 444,
+      "train": 500,
+      "frame_gap": 56,
+      "pixel_mae": 48.17925262451172,
+      "translation_m": 0.9027205493303392,
+      "rotation_deg": 17.379697862558956,
+      "exact": false
+    },
+    {
+      "seq": "01",
+      "val": 445,
+      "train": 349,
+      "frame_gap": 96,
+      "pixel_mae": 51.8380241394043,
+      "translation_m": 0.6345596080593261,
+      "rotation_deg": 17.082120390034667,
+      "exact": false
+    },
+    {
+      "seq": "01",
+      "val": 445,
+      "train": 500,
+      "frame_gap": 55,
+      "pixel_mae": 47.961368560791016,
+      "translation_m": 0.8923612971409803,
+      "rotation_deg": 17.249107857202503,
+      "exact": false
+    },
+    {
+      "seq": "01",
+      "val": 446,
+      "train": 349,
+      "frame_gap": 97,
+      "pixel_mae": 51.851226806640625,
+      "translation_m": 0.6308944425060766,
+      "rotation_deg": 17.053833480064327,
+      "exact": false
+    },
+    {
+      "seq": "01",
+      "val": 446,
+      "train": 500,
+      "frame_gap": 54,
+      "pixel_mae": 47.80819320678711,
+      "translation_m": 0.8871515744326371,
+      "rotation_deg": 17.073447331072366,
+      "exact": false
+    },
+    {
+      "seq": "01",
+      "val": 447,
+      "train": 349,
+      "frame_gap": 98,
+      "pixel_mae": 51.806732177734375,
+      "translation_m": 0.6212894199697967,
+      "rotation_deg": 16.97676181727456,
+      "exact": false
+    },
+    {
+      "seq": "01",
+      "val": 447,
+      "train": 500,
+      "frame_gap": 53,
+      "pixel_mae": 48.04000473022461,
+      "translation_m": 0.8746141711208275,
+      "rotation_deg": 16.99510895862709,
+      "exact": false
+    },
+    {
+      "seq": "01",
+      "val": 448,
+      "train": 349,
+      "frame_gap": 99,
+      "pixel_mae": 52.065032958984375,
+      "translation_m": 0.6109795621575799,
+      "rotation_deg": 16.943642598902127,
+      "exact": false
+    },
+    {
+      "seq": "01",
+      "val": 448,
+      "train": 500,
+      "frame_gap": 52,
+      "pixel_mae": 47.7468147277832,
+      "translation_m": 0.8612175173986041,
+      "rotation_deg": 16.794796695266193,
+      "exact": false
+    },
+    {
+      "seq": "01",
+      "val": 449,
+      "train": 349,
+      "frame_gap": 100,
+      "pixel_mae": 52.16591262817383,
+      "translation_m": 0.5998647007958977,
+      "rotation_deg": 16.65406001032618,
+      "exact": false
+    },
+    {
+      "seq": "01",
+      "val": 449,
+      "train": 500,
+      "frame_gap": 51,
+      "pixel_mae": 47.8111457824707,
+      "translation_m": 0.8455085758569809,
+      "rotation_deg": 16.72146600354341,
+      "exact": false
+    },
+    {
+      "seq": "02",
+      "val": 400,
+      "train": 349,
+      "frame_gap": 51,
+      "pixel_mae": 62.24851608276367,
+      "translation_m": 0.7190556086198876,
+      "rotation_deg": 10.129555405613516,
+      "exact": false
+    },
+    {
+      "seq": "02",
+      "val": 400,
+      "train": 500,
+      "frame_gap": 100,
+      "pixel_mae": 58.128761291503906,
+      "translation_m": 1.4769578255138827,
+      "rotation_deg": 31.935985657904116,
+      "exact": false
+    },
+    {
+      "seq": "02",
+      "val": 401,
+      "train": 349,
+      "frame_gap": 52,
+      "pixel_mae": 63.18960189819336,
+      "translation_m": 0.7255876302179785,
+      "rotation_deg": 10.624562825910365,
+      "exact": false
+    },
+    {
+      "seq": "02",
+      "val": 401,
+      "train": 500,
+      "frame_gap": 99,
+      "pixel_mae": 57.588619232177734,
+      "translation_m": 1.4697261097666032,
+      "rotation_deg": 31.414914038211656,
+      "exact": false
+    },
+    {
+      "seq": "02",
+      "val": 402,
+      "train": 349,
+      "frame_gap": 53,
+      "pixel_mae": 63.3594970703125,
+      "translation_m": 0.735897041253705,
+      "rotation_deg": 10.96323281567402,
+      "exact": false
+    },
+    {
+      "seq": "02",
+      "val": 402,
+      "train": 500,
+      "frame_gap": 98,
+      "pixel_mae": 56.33233642578125,
+      "translation_m": 1.4609425540762726,
+      "rotation_deg": 31.065533489044533,
+      "exact": false
+    },
+    {
+      "seq": "02",
+      "val": 403,
+      "train": 349,
+      "frame_gap": 54,
+      "pixel_mae": 63.57139587402344,
+      "translation_m": 0.744795318404093,
+      "rotation_deg": 11.299278089072804,
+      "exact": false
+    },
+    {
+      "seq": "02",
+      "val": 403,
+      "train": 500,
+      "frame_gap": 97,
+      "pixel_mae": 55.82978439331055,
+      "translation_m": 1.4518100329018315,
+      "rotation_deg": 30.904105425272796,
+      "exact": false
+    },
+    {
+      "seq": "02",
+      "val": 404,
+      "train": 349,
+      "frame_gap": 55,
+      "pixel_mae": 63.764617919921875,
+      "translation_m": 0.7505309787893074,
+      "rotation_deg": 11.631228416525996,
+      "exact": false
+    },
+    {
+      "seq": "02",
+      "val": 404,
+      "train": 500,
+      "frame_gap": 96,
+      "pixel_mae": 53.32011413574219,
+      "translation_m": 1.4461376180163648,
+      "rotation_deg": 30.9955313415657,
+      "exact": false
+    },
+    {
+      "seq": "02",
+      "val": 405,
+      "train": 349,
+      "frame_gap": 56,
+      "pixel_mae": 64.3270492553711,
+      "translation_m": 0.7592235278884045,
+      "rotation_deg": 12.50763400302235,
+      "exact": false
+    },
+    {
+      "seq": "02",
+      "val": 405,
+      "train": 500,
+      "frame_gap": 95,
+      "pixel_mae": 52.77996063232422,
+      "translation_m": 1.4360001418948052,
+      "rotation_deg": 31.200758084737636,
+      "exact": false
+    },
+    {
+      "seq": "02",
+      "val": 406,
+      "train": 349,
+      "frame_gap": 57,
+      "pixel_mae": 64.3861312866211,
+      "translation_m": 0.76265318685015,
+      "rotation_deg": 12.777790803683212,
+      "exact": false
+    },
+    {
+      "seq": "02",
+      "val": 406,
+      "train": 500,
+      "frame_gap": 94,
+      "pixel_mae": 52.21834945678711,
+      "translation_m": 1.432829178995992,
+      "rotation_deg": 31.494291851683585,
+      "exact": false
+    },
+    {
+      "seq": "02",
+      "val": 407,
+      "train": 349,
+      "frame_gap": 58,
+      "pixel_mae": 64.98792266845703,
+      "translation_m": 0.7679697479023625,
+      "rotation_deg": 13.074055377191984,
+      "exact": false
+    },
+    {
+      "seq": "02",
+      "val": 407,
+      "train": 500,
+      "frame_gap": 93,
+      "pixel_mae": 53.131385803222656,
+      "translation_m": 1.4283772997087676,
+      "rotation_deg": 31.93054761654263,
+      "exact": false
+    },
+    {
+      "seq": "02",
+      "val": 408,
+      "train": 349,
+      "frame_gap": 59,
+      "pixel_mae": 65.01202392578125,
+      "translation_m": 0.7780196153823856,
+      "rotation_deg": 13.556256620544842,
+      "exact": false
+    },
+    {
+      "seq": "02",
+      "val": 408,
+      "train": 500,
+      "frame_gap": 92,
+      "pixel_mae": 53.533592224121094,
+      "translation_m": 1.418260158224845,
+      "rotation_deg": 32.387658806557305,
+      "exact": false
+    },
+    {
+      "seq": "02",
+      "val": 409,
+      "train": 349,
+      "frame_gap": 60,
+      "pixel_mae": 64.72039794921875,
+      "translation_m": 0.7828934368493046,
+      "rotation_deg": 13.64136274649295,
+      "exact": false
+    },
+    {
+      "seq": "02",
+      "val": 409,
+      "train": 500,
+      "frame_gap": 91,
+      "pixel_mae": 53.221824645996094,
+      "translation_m": 1.410455024120392,
+      "rotation_deg": 32.482531649857776,
+      "exact": false
+    },
+    {
+      "seq": "02",
+      "val": 410,
+      "train": 349,
+      "frame_gap": 61,
+      "pixel_mae": 65.0155258178711,
+      "translation_m": 0.790150791342094,
+      "rotation_deg": 13.576879019042064,
+      "exact": false
+    },
+    {
+      "seq": "02",
+      "val": 410,
+      "train": 500,
+      "frame_gap": 90,
+      "pixel_mae": 52.90152359008789,
+      "translation_m": 1.4002415065318112,
+      "rotation_deg": 33.540744837785475,
+      "exact": false
+    },
+    {
+      "seq": "02",
+      "val": 411,
+      "train": 349,
+      "frame_gap": 62,
+      "pixel_mae": 65.69158935546875,
+      "translation_m": 0.7948801468057386,
+      "rotation_deg": 13.79836118248796,
+      "exact": false
+    },
+    {
+      "seq": "02",
+      "val": 411,
+      "train": 500,
+      "frame_gap": 89,
+      "pixel_mae": 53.31806945800781,
+      "translation_m": 1.3933859207285597,
+      "rotation_deg": 34.056545174419085,
+      "exact": false
+    },
+    {
+      "seq": "02",
+      "val": 412,
+      "train": 349,
+      "frame_gap": 63,
+      "pixel_mae": 65.88711547851562,
+      "translation_m": 0.8040767475383623,
+      "rotation_deg": 14.230918732026229,
+      "exact": false
+    },
+    {
+      "seq": "02",
+      "val": 412,
+      "train": 500,
+      "frame_gap": 88,
+      "pixel_mae": 53.90524673461914,
+      "translation_m": 1.382063651891886,
+      "rotation_deg": 34.411714436608335,
+      "exact": false
+    },
+    {
+      "seq": "02",
+      "val": 413,
+      "train": 349,
+      "frame_gap": 64,
+      "pixel_mae": 65.85836029052734,
+      "translation_m": 0.8085429787484485,
+      "rotation_deg": 14.512127893401782,
+      "exact": false
+    },
+    {
+      "seq": "02",
+      "val": 413,
+      "train": 500,
+      "frame_gap": 87,
+      "pixel_mae": 53.938323974609375,
+      "translation_m": 1.3757751407957082,
+      "rotation_deg": 34.241962342552604,
+      "exact": false
+    },
+    {
+      "seq": "02",
+      "val": 414,
+      "train": 349,
+      "frame_gap": 65,
+      "pixel_mae": 65.96593475341797,
+      "translation_m": 0.8196088935243219,
+      "rotation_deg": 14.455919275944039,
+      "exact": false
+    },
+    {
+      "seq": "02",
+      "val": 414,
+      "train": 500,
+      "frame_gap": 86,
+      "pixel_mae": 53.95610809326172,
+      "translation_m": 1.35964719569598,
+      "rotation_deg": 33.63665320261683,
+      "exact": false
+    },
+    {
+      "seq": "02",
+      "val": 415,
+      "train": 349,
+      "frame_gap": 66,
+      "pixel_mae": 66.10139465332031,
+      "translation_m": 0.8267397402408644,
+      "rotation_deg": 14.506540856502914,
+      "exact": false
+    },
+    {
+      "seq": "02",
+      "val": 415,
+      "train": 500,
+      "frame_gap": 85,
+      "pixel_mae": 53.930545806884766,
+      "translation_m": 1.3507806201309411,
+      "rotation_deg": 33.47160184306961,
+      "exact": false
+    },
+    {
+      "seq": "02",
+      "val": 416,
+      "train": 349,
+      "frame_gap": 67,
+      "pixel_mae": 66.57079315185547,
+      "translation_m": 0.8407253583632844,
+      "rotation_deg": 14.997125557527013,
+      "exact": false
+    },
+    {
+      "seq": "02",
+      "val": 416,
+      "train": 500,
+      "frame_gap": 84,
+      "pixel_mae": 54.011959075927734,
+      "translation_m": 1.3376668118250432,
+      "rotation_deg": 32.926102734655124,
+      "exact": false
+    },
+    {
+      "seq": "02",
+      "val": 417,
+      "train": 349,
+      "frame_gap": 68,
+      "pixel_mae": 66.79842376708984,
+      "translation_m": 0.8471311309268402,
+      "rotation_deg": 15.337835679426966,
+      "exact": false
+    },
+    {
+      "seq": "02",
+      "val": 417,
+      "train": 500,
+      "frame_gap": 83,
+      "pixel_mae": 54.24974822998047,
+      "translation_m": 1.3304664742418415,
+      "rotation_deg": 32.47168234677873,
+      "exact": false
+    },
+    {
+      "seq": "02",
+      "val": 418,
+      "train": 349,
+      "frame_gap": 69,
+      "pixel_mae": 66.75701904296875,
+      "translation_m": 0.8636130571358512,
+      "rotation_deg": 15.439104838136293,
+      "exact": false
+    },
+    {
+      "seq": "02",
+      "val": 418,
+      "train": 500,
+      "frame_gap": 82,
+      "pixel_mae": 54.06090545654297,
+      "translation_m": 1.3119105834662725,
+      "rotation_deg": 31.0116714675285,
+      "exact": false
+    },
+    {
+      "seq": "02",
+      "val": 419,
+      "train": 349,
+      "frame_gap": 70,
+      "pixel_mae": 66.3859634399414,
+      "translation_m": 0.8732951352673233,
+      "rotation_deg": 15.765300854324074,
+      "exact": false
+    },
+    {
+      "seq": "02",
+      "val": 419,
+      "train": 500,
+      "frame_gap": 81,
+      "pixel_mae": 53.67991256713867,
+      "translation_m": 1.3028309322323834,
+      "rotation_deg": 30.202829537884107,
+      "exact": false
+    },
+    {
+      "seq": "02",
+      "val": 420,
+      "train": 349,
+      "frame_gap": 71,
+      "pixel_mae": 66.05745697021484,
+      "translation_m": 0.8829158609381078,
+      "rotation_deg": 15.955905981627334,
+      "exact": false
+    },
+    {
+      "seq": "02",
+      "val": 420,
+      "train": 500,
+      "frame_gap": 80,
+      "pixel_mae": 53.54199981689453,
+      "translation_m": 1.2914608099412312,
+      "rotation_deg": 29.497906271127572,
+      "exact": false
+    },
+    {
+      "seq": "02",
+      "val": 421,
+      "train": 349,
+      "frame_gap": 72,
+      "pixel_mae": 65.49796295166016,
+      "translation_m": 0.901388537400115,
+      "rotation_deg": 15.587008429338402,
+      "exact": false
+    },
+    {
+      "seq": "02",
+      "val": 421,
+      "train": 500,
+      "frame_gap": 79,
+      "pixel_mae": 52.06605529785156,
+      "translation_m": 1.2726474083431296,
+      "rotation_deg": 28.455964798299618,
+      "exact": false
+    },
+    {
+      "seq": "02",
+      "val": 422,
+      "train": 349,
+      "frame_gap": 73,
+      "pixel_mae": 65.20267486572266,
+      "translation_m": 0.9102655633533765,
+      "rotation_deg": 15.382875791930312,
+      "exact": false
+    },
+    {
+      "seq": "02",
+      "val": 422,
+      "train": 500,
+      "frame_gap": 78,
+      "pixel_mae": 51.151363372802734,
+      "translation_m": 1.2647062586062163,
+      "rotation_deg": 27.939944006946888,
+      "exact": false
+    },
+    {
+      "seq": "02",
+      "val": 423,
+      "train": 349,
+      "frame_gap": 74,
+      "pixel_mae": 64.8429946899414,
+      "translation_m": 0.9296294838956645,
+      "rotation_deg": 15.208938075313558,
+      "exact": false
+    },
+    {
+      "seq": "02",
+      "val": 423,
+      "train": 500,
+      "frame_gap": 77,
+      "pixel_mae": 50.579097747802734,
+      "translation_m": 1.245698071962328,
+      "rotation_deg": 26.427370595509412,
+      "exact": false
+    },
+    {
+      "seq": "02",
+      "val": 424,
+      "train": 349,
+      "frame_gap": 75,
+      "pixel_mae": 64.90267181396484,
+      "translation_m": 0.9376742852510579,
+      "rotation_deg": 15.290805901294425,
+      "exact": false
+    },
+    {
+      "seq": "02",
+      "val": 424,
+      "train": 500,
+      "frame_gap": 76,
+      "pixel_mae": 50.75547790527344,
+      "translation_m": 1.2398607432190043,
+      "rotation_deg": 25.619136161438334,
+      "exact": false
+    },
+    {
+      "seq": "02",
+      "val": 425,
+      "train": 349,
+      "frame_gap": 76,
+      "pixel_mae": 64.72626495361328,
+      "translation_m": 0.9560831744462016,
+      "rotation_deg": 15.973460672460421,
+      "exact": false
+    },
+    {
+      "seq": "02",
+      "val": 425,
+      "train": 500,
+      "frame_gap": 75,
+      "pixel_mae": 51.26045227050781,
+      "translation_m": 1.223382059982412,
+      "rotation_deg": 24.101208016600744,
+      "exact": false
+    },
+    {
+      "seq": "02",
+      "val": 426,
+      "train": 349,
+      "frame_gap": 77,
+      "pixel_mae": 64.45259857177734,
+      "translation_m": 0.9641344238459972,
+      "rotation_deg": 16.33040760712085,
+      "exact": false
+    },
+    {
+      "seq": "02",
+      "val": 426,
+      "train": 500,
+      "frame_gap": 74,
+      "pixel_mae": 51.17783737182617,
+      "translation_m": 1.2150679236241528,
+      "rotation_deg": 23.42077395508324,
+      "exact": false
+    },
+    {
+      "seq": "02",
+      "val": 427,
+      "train": 349,
+      "frame_gap": 78,
+      "pixel_mae": 64.09192657470703,
+      "translation_m": 0.9787993677662664,
+      "rotation_deg": 16.662948396838637,
+      "exact": false
+    },
+    {
+      "seq": "02",
+      "val": 427,
+      "train": 500,
+      "frame_gap": 73,
+      "pixel_mae": 51.44742965698242,
+      "translation_m": 1.1993271270730608,
+      "rotation_deg": 22.491510104729077,
+      "exact": false
+    },
+    {
+      "seq": "02",
+      "val": 428,
+      "train": 349,
+      "frame_gap": 79,
+      "pixel_mae": 63.88466262817383,
+      "translation_m": 0.986036602094297,
+      "rotation_deg": 16.884305099237814,
+      "exact": false
+    },
+    {
+      "seq": "02",
+      "val": 428,
+      "train": 500,
+      "frame_gap": 72,
+      "pixel_mae": 51.45692825317383,
+      "translation_m": 1.1941260030458603,
+      "rotation_deg": 22.067044057150586,
+      "exact": false
+    },
+    {
+      "seq": "02",
+      "val": 429,
+      "train": 349,
+      "frame_gap": 80,
+      "pixel_mae": 64.06585693359375,
+      "translation_m": 1.0009654938989985,
+      "rotation_deg": 17.953486259629752,
+      "exact": false
+    },
+    {
+      "seq": "02",
+      "val": 429,
+      "train": 500,
+      "frame_gap": 71,
+      "pixel_mae": 52.401458740234375,
+      "translation_m": 1.1773665885032902,
+      "rotation_deg": 20.668699830615623,
+      "exact": false
+    },
+    {
+      "seq": "02",
+      "val": 430,
+      "train": 349,
+      "frame_gap": 81,
+      "pixel_mae": 64.10932159423828,
+      "translation_m": 1.0062389742461864,
+      "rotation_deg": 18.547687241484017,
+      "exact": false
+    },
+    {
+      "seq": "02",
+      "val": 430,
+      "train": 500,
+      "frame_gap": 70,
+      "pixel_mae": 53.39659118652344,
+      "translation_m": 1.1694156806764027,
+      "rotation_deg": 19.8374803450149,
+      "exact": false
+    },
+    {
+      "seq": "02",
+      "val": 431,
+      "train": 349,
+      "frame_gap": 82,
+      "pixel_mae": 63.98200607299805,
+      "translation_m": 1.0182581438131342,
+      "rotation_deg": 19.505330067693222,
+      "exact": false
+    },
+    {
+      "seq": "02",
+      "val": 431,
+      "train": 500,
+      "frame_gap": 69,
+      "pixel_mae": 54.97949981689453,
+      "translation_m": 1.1546676382610972,
+      "rotation_deg": 18.556680460812416,
+      "exact": false
+    },
+    {
+      "seq": "02",
+      "val": 432,
+      "train": 349,
+      "frame_gap": 83,
+      "pixel_mae": 64.05618286132812,
+      "translation_m": 1.0229604102290553,
+      "rotation_deg": 19.680019814806332,
+      "exact": false
+    },
+    {
+      "seq": "02",
+      "val": 432,
+      "train": 500,
+      "frame_gap": 68,
+      "pixel_mae": 55.16920852661133,
+      "translation_m": 1.1465319367544717,
+      "rotation_deg": 18.305766954505792,
+      "exact": false
+    },
+    {
+      "seq": "02",
+      "val": 433,
+      "train": 349,
+      "frame_gap": 84,
+      "pixel_mae": 63.84661102294922,
+      "translation_m": 1.0338673520414552,
+      "rotation_deg": 19.90737608101671,
+      "exact": false
+    },
+    {
+      "seq": "02",
+      "val": 433,
+      "train": 500,
+      "frame_gap": 67,
+      "pixel_mae": 55.26579284667969,
+      "translation_m": 1.1291986844415274,
+      "rotation_deg": 17.954661389896295,
+      "exact": false
+    },
+    {
+      "seq": "02",
+      "val": 434,
+      "train": 349,
+      "frame_gap": 85,
+      "pixel_mae": 64.0629653930664,
+      "translation_m": 1.0390916400111256,
+      "rotation_deg": 19.906818057531257,
+      "exact": false
+    },
+    {
+      "seq": "02",
+      "val": 434,
+      "train": 500,
+      "frame_gap": 66,
+      "pixel_mae": 54.90984344482422,
+      "translation_m": 1.1206319236014168,
+      "rotation_deg": 17.976755077851635,
+      "exact": false
+    },
+    {
+      "seq": "02",
+      "val": 435,
+      "train": 349,
+      "frame_gap": 86,
+      "pixel_mae": 63.1590461730957,
+      "translation_m": 1.0494267306029006,
+      "rotation_deg": 19.991216640099918,
+      "exact": false
+    },
+    {
+      "seq": "02",
+      "val": 435,
+      "train": 500,
+      "frame_gap": 65,
+      "pixel_mae": 54.131988525390625,
+      "translation_m": 1.1017272553396542,
+      "rotation_deg": 17.95821151292892,
+      "exact": false
+    },
+    {
+      "seq": "02",
+      "val": 436,
+      "train": 349,
+      "frame_gap": 87,
+      "pixel_mae": 64.13949584960938,
+      "translation_m": 1.0603963204139424,
+      "rotation_deg": 19.918567752970176,
+      "exact": false
+    },
+    {
+      "seq": "02",
+      "val": 436,
+      "train": 500,
+      "frame_gap": 64,
+      "pixel_mae": 53.97946548461914,
+      "translation_m": 1.0843389389514022,
+      "rotation_deg": 18.055469066947154,
+      "exact": false
+    },
+    {
+      "seq": "02",
+      "val": 437,
+      "train": 349,
+      "frame_gap": 88,
+      "pixel_mae": 65.05244445800781,
+      "translation_m": 1.065066379505315,
+      "rotation_deg": 19.939797955526647,
+      "exact": false
+    },
+    {
+      "seq": "02",
+      "val": 437,
+      "train": 500,
+      "frame_gap": 63,
+      "pixel_mae": 54.133056640625,
+      "translation_m": 1.0765479557240483,
+      "rotation_deg": 18.08003044037264,
+      "exact": false
+    },
+    {
+      "seq": "02",
+      "val": 438,
+      "train": 349,
+      "frame_gap": 89,
+      "pixel_mae": 65.46343994140625,
+      "translation_m": 1.078085834084734,
+      "rotation_deg": 20.739789914272695,
+      "exact": false
+    },
+    {
+      "seq": "02",
+      "val": 438,
+      "train": 500,
+      "frame_gap": 62,
+      "pixel_mae": 54.4779167175293,
+      "translation_m": 1.0514811506441852,
+      "rotation_deg": 17.299387443454613,
+      "exact": false
+    },
+    {
+      "seq": "02",
+      "val": 439,
+      "train": 349,
+      "frame_gap": 90,
+      "pixel_mae": 66.18206024169922,
+      "translation_m": 1.0823754617334802,
+      "rotation_deg": 21.224529379812996,
+      "exact": false
+    },
+    {
+      "seq": "02",
+      "val": 439,
+      "train": 500,
+      "frame_gap": 61,
+      "pixel_mae": 55.446739196777344,
+      "translation_m": 1.0421893090935987,
+      "rotation_deg": 16.888665861234056,
+      "exact": false
+    },
+    {
+      "seq": "02",
+      "val": 440,
+      "train": 349,
+      "frame_gap": 91,
+      "pixel_mae": 66.23375701904297,
+      "translation_m": 1.0893863325808737,
+      "rotation_deg": 21.751792849987087,
+      "exact": false
+    },
+    {
+      "seq": "02",
+      "val": 440,
+      "train": 500,
+      "frame_gap": 60,
+      "pixel_mae": 55.443115234375,
+      "translation_m": 1.023340422613711,
+      "rotation_deg": 16.236764312681654,
+      "exact": false
+    },
+    {
+      "seq": "02",
+      "val": 441,
+      "train": 349,
+      "frame_gap": 92,
+      "pixel_mae": 66.23382568359375,
+      "translation_m": 1.092972783559205,
+      "rotation_deg": 22.07318972792426,
+      "exact": false
+    },
+    {
+      "seq": "02",
+      "val": 441,
+      "train": 500,
+      "frame_gap": 59,
+      "pixel_mae": 55.447017669677734,
+      "translation_m": 1.0141784900111206,
+      "rotation_deg": 15.79808276379974,
+      "exact": false
+    },
+    {
+      "seq": "02",
+      "val": 442,
+      "train": 349,
+      "frame_gap": 93,
+      "pixel_mae": 66.02635955810547,
+      "translation_m": 1.0963958231686748,
+      "rotation_deg": 22.512346483354012,
+      "exact": false
+    },
+    {
+      "seq": "02",
+      "val": 442,
+      "train": 500,
+      "frame_gap": 58,
+      "pixel_mae": 54.781742095947266,
+      "translation_m": 0.9927275549863955,
+      "rotation_deg": 15.280530766023944,
+      "exact": false
+    },
+    {
+      "seq": "02",
+      "val": 443,
+      "train": 349,
+      "frame_gap": 94,
+      "pixel_mae": 66.03887176513672,
+      "translation_m": 1.097716642775328,
+      "rotation_deg": 22.2910420805318,
+      "exact": false
+    },
+    {
+      "seq": "02",
+      "val": 443,
+      "train": 500,
+      "frame_gap": 57,
+      "pixel_mae": 53.96381759643555,
+      "translation_m": 0.9826770686123196,
+      "rotation_deg": 15.377580072278453,
+      "exact": false
+    },
+    {
+      "seq": "02",
+      "val": 444,
+      "train": 349,
+      "frame_gap": 95,
+      "pixel_mae": 65.72223663330078,
+      "translation_m": 1.107019490555128,
+      "rotation_deg": 22.805881126306403,
+      "exact": false
+    },
+    {
+      "seq": "02",
+      "val": 444,
+      "train": 500,
+      "frame_gap": 56,
+      "pixel_mae": 53.88139724731445,
+      "translation_m": 0.9571674608954129,
+      "rotation_deg": 14.83894136457859,
+      "exact": false
+    },
+    {
+      "seq": "02",
+      "val": 445,
+      "train": 349,
+      "frame_gap": 96,
+      "pixel_mae": 65.81947326660156,
+      "translation_m": 1.105814695456404,
+      "rotation_deg": 23.105784665863325,
+      "exact": false
+    },
+    {
+      "seq": "02",
+      "val": 445,
+      "train": 500,
+      "frame_gap": 55,
+      "pixel_mae": 54.501163482666016,
+      "translation_m": 0.9529148411258772,
+      "rotation_deg": 14.516053880729945,
+      "exact": false
+    },
+    {
+      "seq": "02",
+      "val": 446,
+      "train": 349,
+      "frame_gap": 97,
+      "pixel_mae": 65.40359497070312,
+      "translation_m": 1.1166423608102036,
+      "rotation_deg": 24.106352998903226,
+      "exact": false
+    },
+    {
+      "seq": "02",
+      "val": 446,
+      "train": 500,
+      "frame_gap": 54,
+      "pixel_mae": 54.993038177490234,
+      "translation_m": 0.9283680798473005,
+      "rotation_deg": 13.513354564631392,
+      "exact": false
+    },
+    {
+      "seq": "02",
+      "val": 447,
+      "train": 349,
+      "frame_gap": 98,
+      "pixel_mae": 65.39542388916016,
+      "translation_m": 1.120847050053578,
+      "rotation_deg": 24.587947186814997,
+      "exact": false
+    },
+    {
+      "seq": "02",
+      "val": 447,
+      "train": 500,
+      "frame_gap": 53,
+      "pixel_mae": 55.51310729980469,
+      "translation_m": 0.9172112123370068,
+      "rotation_deg": 13.035745876062451,
+      "exact": false
+    },
+    {
+      "seq": "02",
+      "val": 448,
+      "train": 349,
+      "frame_gap": 99,
+      "pixel_mae": 64.80529022216797,
+      "translation_m": 1.1268486092876182,
+      "rotation_deg": 24.972604770012406,
+      "exact": false
+    },
+    {
+      "seq": "02",
+      "val": 448,
+      "train": 500,
+      "frame_gap": 52,
+      "pixel_mae": 53.70159149169922,
+      "translation_m": 0.8959381999505823,
+      "rotation_deg": 12.577137152105772,
+      "exact": false
+    },
+    {
+      "seq": "02",
+      "val": 449,
+      "train": 349,
+      "frame_gap": 100,
+      "pixel_mae": 65.2015609741211,
+      "translation_m": 1.1326172897876317,
+      "rotation_deg": 24.918324891510537,
+      "exact": false
+    },
+    {
+      "seq": "02",
+      "val": 449,
+      "train": 500,
+      "frame_gap": 51,
+      "pixel_mae": 53.40367126464844,
+      "translation_m": 0.8818396549659158,
+      "rotation_deg": 12.64128034689991,
+      "exact": false
+    },
+    {
+      "seq": "04",
+      "val": 400,
+      "train": 349,
+      "frame_gap": 51,
+      "pixel_mae": 53.342891693115234,
+      "translation_m": 0.1764458099618663,
+      "rotation_deg": 23.871604492966476,
+      "exact": false
+    },
+    {
+      "seq": "04",
+      "val": 400,
+      "train": 500,
+      "frame_gap": 100,
+      "pixel_mae": 57.50017547607422,
+      "translation_m": 0.7108681919935302,
+      "rotation_deg": 68.11984756394999,
+      "exact": false
+    },
+    {
+      "seq": "04",
+      "val": 401,
+      "train": 349,
+      "frame_gap": 52,
+      "pixel_mae": 53.67729949951172,
+      "translation_m": 0.17651662901844695,
+      "rotation_deg": 24.386553116119977,
+      "exact": false
+    },
+    {
+      "seq": "04",
+      "val": 401,
+      "train": 500,
+      "frame_gap": 99,
+      "pixel_mae": 57.308815002441406,
+      "translation_m": 0.7007703459588338,
+      "rotation_deg": 66.79589348617205,
+      "exact": false
+    },
+    {
+      "seq": "04",
+      "val": 402,
+      "train": 349,
+      "frame_gap": 53,
+      "pixel_mae": 53.77012634277344,
+      "translation_m": 0.17708494915309192,
+      "rotation_deg": 24.94256746243423,
+      "exact": false
+    },
+    {
+      "seq": "04",
+      "val": 402,
+      "train": 500,
+      "frame_gap": 98,
+      "pixel_mae": 57.016170501708984,
+      "translation_m": 0.6903540321821178,
+      "rotation_deg": 65.65941135809153,
+      "exact": false
+    },
+    {
+      "seq": "04",
+      "val": 403,
+      "train": 349,
+      "frame_gap": 54,
+      "pixel_mae": 53.81999969482422,
+      "translation_m": 0.1788602114728285,
+      "rotation_deg": 25.682266733821226,
+      "exact": false
+    },
+    {
+      "seq": "04",
+      "val": 403,
+      "train": 500,
+      "frame_gap": 97,
+      "pixel_mae": 56.854774475097656,
+      "translation_m": 0.6814223905207532,
+      "rotation_deg": 64.33715491580023,
+      "exact": false
+    },
+    {
+      "seq": "04",
+      "val": 404,
+      "train": 349,
+      "frame_gap": 55,
+      "pixel_mae": 54.32208251953125,
+      "translation_m": 0.18202842779122902,
+      "rotation_deg": 26.421914968293944,
+      "exact": false
+    },
+    {
+      "seq": "04",
+      "val": 404,
+      "train": 500,
+      "frame_gap": 96,
+      "pixel_mae": 57.267051696777344,
+      "translation_m": 0.672129544170145,
+      "rotation_deg": 62.95218071628219,
+      "exact": false
+    },
+    {
+      "seq": "04",
+      "val": 405,
+      "train": 349,
+      "frame_gap": 56,
+      "pixel_mae": 54.12134552001953,
+      "translation_m": 0.18625808790645684,
+      "rotation_deg": 26.967957061244217,
+      "exact": false
+    },
+    {
+      "seq": "04",
+      "val": 405,
+      "train": 500,
+      "frame_gap": 95,
+      "pixel_mae": 56.426883697509766,
+      "translation_m": 0.6632702942924111,
+      "rotation_deg": 61.94077241003499,
+      "exact": false
+    },
+    {
+      "seq": "04",
+      "val": 406,
+      "train": 349,
+      "frame_gap": 57,
+      "pixel_mae": 53.6341438293457,
+      "translation_m": 0.19202260183413314,
+      "rotation_deg": 27.579385323119116,
+      "exact": false
+    },
+    {
+      "seq": "04",
+      "val": 406,
+      "train": 500,
+      "frame_gap": 94,
+      "pixel_mae": 55.45876693725586,
+      "translation_m": 0.6549507415713084,
+      "rotation_deg": 60.870625497495084,
+      "exact": false
+    },
+    {
+      "seq": "04",
+      "val": 407,
+      "train": 349,
+      "frame_gap": 58,
+      "pixel_mae": 53.27920913696289,
+      "translation_m": 0.1926677855563265,
+      "rotation_deg": 28.147653178073362,
+      "exact": false
+    },
+    {
+      "seq": "04",
+      "val": 407,
+      "train": 500,
+      "frame_gap": 93,
+      "pixel_mae": 54.986568450927734,
+      "translation_m": 0.6475333087572845,
+      "rotation_deg": 59.79159934786356,
+      "exact": false
+    },
+    {
+      "seq": "04",
+      "val": 408,
+      "train": 349,
+      "frame_gap": 59,
+      "pixel_mae": 53.276023864746094,
+      "translation_m": 0.19599777561262582,
+      "rotation_deg": 28.942050359179404,
+      "exact": false
+    },
+    {
+      "seq": "04",
+      "val": 408,
+      "train": 500,
+      "frame_gap": 92,
+      "pixel_mae": 54.97438049316406,
+      "translation_m": 0.641396914508221,
+      "rotation_deg": 58.84956107473372,
+      "exact": false
+    },
+    {
+      "seq": "04",
+      "val": 409,
+      "train": 349,
+      "frame_gap": 60,
+      "pixel_mae": 53.20457458496094,
+      "translation_m": 0.19452449506862277,
+      "rotation_deg": 29.37690856467154,
+      "exact": false
+    },
+    {
+      "seq": "04",
+      "val": 409,
+      "train": 500,
+      "frame_gap": 91,
+      "pixel_mae": 54.24831771850586,
+      "translation_m": 0.6358841603617704,
+      "rotation_deg": 57.820690150071314,
+      "exact": false
+    },
+    {
+      "seq": "04",
+      "val": 410,
+      "train": 349,
+      "frame_gap": 61,
+      "pixel_mae": 53.97547912597656,
+      "translation_m": 0.19389827865393158,
+      "rotation_deg": 29.61402764207727,
+      "exact": false
+    },
+    {
+      "seq": "04",
+      "val": 410,
+      "train": 500,
+      "frame_gap": 90,
+      "pixel_mae": 54.37677764892578,
+      "translation_m": 0.6326644599680119,
+      "rotation_deg": 56.86307492284083,
+      "exact": false
+    },
+    {
+      "seq": "04",
+      "val": 411,
+      "train": 349,
+      "frame_gap": 62,
+      "pixel_mae": 54.81161880493164,
+      "translation_m": 0.19648452992873272,
+      "rotation_deg": 29.977432947796245,
+      "exact": false
+    },
+    {
+      "seq": "04",
+      "val": 411,
+      "train": 500,
+      "frame_gap": 89,
+      "pixel_mae": 55.018253326416016,
+      "translation_m": 0.6314820096087588,
+      "rotation_deg": 56.272037229292316,
+      "exact": false
+    },
+    {
+      "seq": "04",
+      "val": 412,
+      "train": 349,
+      "frame_gap": 63,
+      "pixel_mae": 54.76662063598633,
+      "translation_m": 0.19979147844978817,
+      "rotation_deg": 30.534257474971653,
+      "exact": false
+    },
+    {
+      "seq": "04",
+      "val": 412,
+      "train": 500,
+      "frame_gap": 88,
+      "pixel_mae": 55.26931381225586,
+      "translation_m": 0.6289800790666568,
+      "rotation_deg": 55.588228957644674,
+      "exact": false
+    },
+    {
+      "seq": "04",
+      "val": 413,
+      "train": 349,
+      "frame_gap": 64,
+      "pixel_mae": 54.83784866333008,
+      "translation_m": 0.20480818349409424,
+      "rotation_deg": 31.133620480567537,
+      "exact": false
+    },
+    {
+      "seq": "04",
+      "val": 413,
+      "train": 500,
+      "frame_gap": 87,
+      "pixel_mae": 55.608375549316406,
+      "translation_m": 0.626739615236638,
+      "rotation_deg": 54.83437827857101,
+      "exact": false
+    },
+    {
+      "seq": "04",
+      "val": 414,
+      "train": 349,
+      "frame_gap": 65,
+      "pixel_mae": 55.00249099731445,
+      "translation_m": 0.21086778797805855,
+      "rotation_deg": 31.537467315252222,
+      "exact": false
+    },
+    {
+      "seq": "04",
+      "val": 414,
+      "train": 500,
+      "frame_gap": 86,
+      "pixel_mae": 55.64973068237305,
+      "translation_m": 0.6236746118499683,
+      "rotation_deg": 54.14739661923224,
+      "exact": false
+    },
+    {
+      "seq": "04",
+      "val": 415,
+      "train": 349,
+      "frame_gap": 66,
+      "pixel_mae": 54.76805114746094,
+      "translation_m": 0.21762375594102615,
+      "rotation_deg": 32.09519857898084,
+      "exact": false
+    },
+    {
+      "seq": "04",
+      "val": 415,
+      "train": 500,
+      "frame_gap": 85,
+      "pixel_mae": 55.340572357177734,
+      "translation_m": 0.622222969123685,
+      "rotation_deg": 53.252565446489626,
+      "exact": false
+    },
+    {
+      "seq": "04",
+      "val": 416,
+      "train": 349,
+      "frame_gap": 67,
+      "pixel_mae": 55.559913635253906,
+      "translation_m": 0.22467201938652562,
+      "rotation_deg": 32.75272756289076,
+      "exact": false
+    },
+    {
+      "seq": "04",
+      "val": 416,
+      "train": 500,
+      "frame_gap": 84,
+      "pixel_mae": 55.46321487426758,
+      "translation_m": 0.6202752136792914,
+      "rotation_deg": 52.22972342299662,
+      "exact": false
+    },
+    {
+      "seq": "04",
+      "val": 417,
+      "train": 349,
+      "frame_gap": 68,
+      "pixel_mae": 55.73641586303711,
+      "translation_m": 0.23091100964650849,
+      "rotation_deg": 33.74604369626022,
+      "exact": false
+    },
+    {
+      "seq": "04",
+      "val": 417,
+      "train": 500,
+      "frame_gap": 83,
+      "pixel_mae": 56.05380630493164,
+      "translation_m": 0.6160141265522208,
+      "rotation_deg": 50.84767838467498,
+      "exact": false
+    },
+    {
+      "seq": "04",
+      "val": 418,
+      "train": 349,
+      "frame_gap": 69,
+      "pixel_mae": 56.1865119934082,
+      "translation_m": 0.23796813252139368,
+      "rotation_deg": 35.18807300055882,
+      "exact": false
+    },
+    {
+      "seq": "04",
+      "val": 418,
+      "train": 500,
+      "frame_gap": 82,
+      "pixel_mae": 56.3358039855957,
+      "translation_m": 0.6150355972358745,
+      "rotation_deg": 49.16462522219667,
+      "exact": false
+    },
+    {
+      "seq": "04",
+      "val": 419,
+      "train": 349,
+      "frame_gap": 70,
+      "pixel_mae": 56.28416061401367,
+      "translation_m": 0.24561215858354327,
+      "rotation_deg": 36.50742059447525,
+      "exact": false
+    },
+    {
+      "seq": "04",
+      "val": 419,
+      "train": 500,
+      "frame_gap": 81,
+      "pixel_mae": 56.25282669067383,
+      "translation_m": 0.6147103469648191,
+      "rotation_deg": 47.65080884717458,
+      "exact": false
+    },
+    {
+      "seq": "04",
+      "val": 420,
+      "train": 349,
+      "frame_gap": 71,
+      "pixel_mae": 56.5956916809082,
+      "translation_m": 0.25339632987053445,
+      "rotation_deg": 38.018942150256166,
+      "exact": false
+    },
+    {
+      "seq": "04",
+      "val": 420,
+      "train": 500,
+      "frame_gap": 80,
+      "pixel_mae": 56.08909606933594,
+      "translation_m": 0.6142534644186503,
+      "rotation_deg": 45.934448776723826,
+      "exact": false
+    },
+    {
+      "seq": "04",
+      "val": 421,
+      "train": 349,
+      "frame_gap": 72,
+      "pixel_mae": 56.954036712646484,
+      "translation_m": 0.2617716585652857,
+      "rotation_deg": 39.57449229604441,
+      "exact": false
+    },
+    {
+      "seq": "04",
+      "val": 421,
+      "train": 500,
+      "frame_gap": 79,
+      "pixel_mae": 56.343971252441406,
+      "translation_m": 0.6143334243194135,
+      "rotation_deg": 44.23078185679607,
+      "exact": false
+    },
+    {
+      "seq": "04",
+      "val": 422,
+      "train": 349,
+      "frame_gap": 73,
+      "pixel_mae": 57.52699661254883,
+      "translation_m": 0.2707303236400256,
+      "rotation_deg": 41.12612980260802,
+      "exact": false
+    },
+    {
+      "seq": "04",
+      "val": 422,
+      "train": 500,
+      "frame_gap": 78,
+      "pixel_mae": 56.688011169433594,
+      "translation_m": 0.6138107705965287,
+      "rotation_deg": 42.64074647914933,
+      "exact": false
+    },
+    {
+      "seq": "04",
+      "val": 423,
+      "train": 349,
+      "frame_gap": 74,
+      "pixel_mae": 57.53827667236328,
+      "translation_m": 0.28019915833692877,
+      "rotation_deg": 42.32721524729444,
+      "exact": false
+    },
+    {
+      "seq": "04",
+      "val": 423,
+      "train": 500,
+      "frame_gap": 77,
+      "pixel_mae": 56.38092041015625,
+      "translation_m": 0.6123538965748586,
+      "rotation_deg": 41.40363592239392,
+      "exact": false
+    },
+    {
+      "seq": "04",
+      "val": 424,
+      "train": 349,
+      "frame_gap": 75,
+      "pixel_mae": 57.57620620727539,
+      "translation_m": 0.28891022180392445,
+      "rotation_deg": 42.968837610724506,
+      "exact": false
+    },
+    {
+      "seq": "04",
+      "val": 424,
+      "train": 500,
+      "frame_gap": 76,
+      "pixel_mae": 56.488426208496094,
+      "translation_m": 0.6098522676426189,
+      "rotation_deg": 40.601714427881106,
+      "exact": false
+    },
+    {
+      "seq": "04",
+      "val": 425,
+      "train": 349,
+      "frame_gap": 76,
+      "pixel_mae": 57.8037223815918,
+      "translation_m": 0.2973077750652684,
+      "rotation_deg": 43.36624580205563,
+      "exact": false
+    },
+    {
+      "seq": "04",
+      "val": 425,
+      "train": 500,
+      "frame_gap": 75,
+      "pixel_mae": 56.883392333984375,
+      "translation_m": 0.6080613829299406,
+      "rotation_deg": 40.098220712864304,
+      "exact": false
+    },
+    {
+      "seq": "04",
+      "val": 426,
+      "train": 349,
+      "frame_gap": 77,
+      "pixel_mae": 57.67715835571289,
+      "translation_m": 0.30610539829078887,
+      "rotation_deg": 44.014314885741776,
+      "exact": false
+    },
+    {
+      "seq": "04",
+      "val": 426,
+      "train": 500,
+      "frame_gap": 74,
+      "pixel_mae": 56.502010345458984,
+      "translation_m": 0.6063125742598654,
+      "rotation_deg": 39.48041252021182,
+      "exact": false
+    },
+    {
+      "seq": "04",
+      "val": 427,
+      "train": 349,
+      "frame_gap": 78,
+      "pixel_mae": 57.51736068725586,
+      "translation_m": 0.3147089526910564,
+      "rotation_deg": 44.97808603022337,
+      "exact": false
+    },
+    {
+      "seq": "04",
+      "val": 427,
+      "train": 500,
+      "frame_gap": 73,
+      "pixel_mae": 55.862152099609375,
+      "translation_m": 0.6037963208774191,
+      "rotation_deg": 38.581552328612254,
+      "exact": false
+    },
+    {
+      "seq": "04",
+      "val": 428,
+      "train": 349,
+      "frame_gap": 79,
+      "pixel_mae": 57.89841079711914,
+      "translation_m": 0.33281137698394225,
+      "rotation_deg": 46.807613932971925,
+      "exact": false
+    },
+    {
+      "seq": "04",
+      "val": 428,
+      "train": 500,
+      "frame_gap": 72,
+      "pixel_mae": 54.89518356323242,
+      "translation_m": 0.5998372240047727,
+      "rotation_deg": 36.91281344247271,
+      "exact": false
+    },
+    {
+      "seq": "04",
+      "val": 429,
+      "train": 349,
+      "frame_gap": 80,
+      "pixel_mae": 58.59373092651367,
+      "translation_m": 0.3416910927847398,
+      "rotation_deg": 47.9790528277099,
+      "exact": false
+    },
+    {
+      "seq": "04",
+      "val": 429,
+      "train": 500,
+      "frame_gap": 71,
+      "pixel_mae": 54.92063522338867,
+      "translation_m": 0.5975339320426108,
+      "rotation_deg": 35.893802449092284,
+      "exact": false
+    },
+    {
+      "seq": "04",
+      "val": 430,
+      "train": 349,
+      "frame_gap": 81,
+      "pixel_mae": 58.92720413208008,
+      "translation_m": 0.3497072692930882,
+      "rotation_deg": 49.075223785880695,
+      "exact": false
+    },
+    {
+      "seq": "04",
+      "val": 430,
+      "train": 500,
+      "frame_gap": 70,
+      "pixel_mae": 54.739959716796875,
+      "translation_m": 0.5947556868887975,
+      "rotation_deg": 34.90576194080831,
+      "exact": false
+    },
+    {
+      "seq": "04",
+      "val": 431,
+      "train": 349,
+      "frame_gap": 82,
+      "pixel_mae": 59.6519775390625,
+      "translation_m": 0.364031013601757,
+      "rotation_deg": 51.43101327646105,
+      "exact": false
+    },
+    {
+      "seq": "04",
+      "val": 431,
+      "train": 500,
+      "frame_gap": 69,
+      "pixel_mae": 54.51934051513672,
+      "translation_m": 0.5893144938396078,
+      "rotation_deg": 32.750417448227786,
+      "exact": false
+    },
+    {
+      "seq": "04",
+      "val": 432,
+      "train": 349,
+      "frame_gap": 83,
+      "pixel_mae": 59.667179107666016,
+      "translation_m": 0.3709901076761978,
+      "rotation_deg": 52.630889674111316,
+      "exact": false
+    },
+    {
+      "seq": "04",
+      "val": 432,
+      "train": 500,
+      "frame_gap": 68,
+      "pixel_mae": 54.06304931640625,
+      "translation_m": 0.5865961934796226,
+      "rotation_deg": 31.945248906652395,
+      "exact": false
+    },
+    {
+      "seq": "04",
+      "val": 433,
+      "train": 349,
+      "frame_gap": 84,
+      "pixel_mae": 60.29402160644531,
+      "translation_m": 0.376548642319995,
+      "rotation_deg": 54.26277686410656,
+      "exact": false
+    },
+    {
+      "seq": "04",
+      "val": 433,
+      "train": 500,
+      "frame_gap": 67,
+      "pixel_mae": 54.69398498535156,
+      "translation_m": 0.5848041502271412,
+      "rotation_deg": 30.941912812945578,
+      "exact": false
+    },
+    {
+      "seq": "04",
+      "val": 434,
+      "train": 349,
+      "frame_gap": 85,
+      "pixel_mae": 59.74769973754883,
+      "translation_m": 0.38590913757233725,
+      "rotation_deg": 56.51686057273816,
+      "exact": false
+    },
+    {
+      "seq": "04",
+      "val": 434,
+      "train": 500,
+      "frame_gap": 66,
+      "pixel_mae": 54.82638168334961,
+      "translation_m": 0.5798617088436097,
+      "rotation_deg": 28.742959270946653,
+      "exact": false
+    },
+    {
+      "seq": "04",
+      "val": 435,
+      "train": 349,
+      "frame_gap": 86,
+      "pixel_mae": 60.2999267578125,
+      "translation_m": 0.3905718039794553,
+      "rotation_deg": 57.82649858737636,
+      "exact": false
+    },
+    {
+      "seq": "04",
+      "val": 435,
+      "train": 500,
+      "frame_gap": 65,
+      "pixel_mae": 54.727691650390625,
+      "translation_m": 0.5770205762552113,
+      "rotation_deg": 27.272186170976436,
+      "exact": false
+    },
+    {
+      "seq": "04",
+      "val": 436,
+      "train": 349,
+      "frame_gap": 87,
+      "pixel_mae": 60.95177459716797,
+      "translation_m": 0.39957136134094673,
+      "rotation_deg": 60.572505254052636,
+      "exact": false
+    },
+    {
+      "seq": "04",
+      "val": 436,
+      "train": 500,
+      "frame_gap": 64,
+      "pixel_mae": 54.30363845825195,
+      "translation_m": 0.5693913099565581,
+      "rotation_deg": 24.45873089576563,
+      "exact": false
+    },
+    {
+      "seq": "04",
+      "val": 437,
+      "train": 349,
+      "frame_gap": 88,
+      "pixel_mae": 60.75246810913086,
+      "translation_m": 0.4036325254275557,
+      "rotation_deg": 61.98255422615357,
+      "exact": false
+    },
+    {
+      "seq": "04",
+      "val": 437,
+      "train": 500,
+      "frame_gap": 63,
+      "pixel_mae": 53.66407012939453,
+      "translation_m": 0.5645780851773183,
+      "rotation_deg": 23.247969252328282,
+      "exact": false
+    },
+    {
+      "seq": "04",
+      "val": 438,
+      "train": 349,
+      "frame_gap": 89,
+      "pixel_mae": 60.85340881347656,
+      "translation_m": 0.40819984214473914,
+      "rotation_deg": 63.49727006384166,
+      "exact": false
+    },
+    {
+      "seq": "04",
+      "val": 438,
+      "train": 500,
+      "frame_gap": 62,
+      "pixel_mae": 54.35003662109375,
+      "translation_m": 0.5601846672871614,
+      "rotation_deg": 22.050700411252286,
+      "exact": false
+    },
+    {
+      "seq": "04",
+      "val": 439,
+      "train": 349,
+      "frame_gap": 90,
+      "pixel_mae": 60.09922790527344,
+      "translation_m": 0.41608417993740604,
+      "rotation_deg": 65.62686946593529,
+      "exact": false
+    },
+    {
+      "seq": "04",
+      "val": 439,
+      "train": 500,
+      "frame_gap": 61,
+      "pixel_mae": 54.103416442871094,
+      "translation_m": 0.5481491271881039,
+      "rotation_deg": 20.018136498530506,
+      "exact": false
+    },
+    {
+      "seq": "04",
+      "val": 440,
+      "train": 349,
+      "frame_gap": 91,
+      "pixel_mae": 60.072444915771484,
+      "translation_m": 0.4204772646994124,
+      "rotation_deg": 66.82421777431192,
+      "exact": false
+    },
+    {
+      "seq": "04",
+      "val": 440,
+      "train": 500,
+      "frame_gap": 60,
+      "pixel_mae": 53.47758865356445,
+      "translation_m": 0.5404464297909627,
+      "rotation_deg": 18.656499069388616,
+      "exact": false
+    },
+    {
+      "seq": "04",
+      "val": 441,
+      "train": 349,
+      "frame_gap": 92,
+      "pixel_mae": 60.013343811035156,
+      "translation_m": 0.4263747081797512,
+      "rotation_deg": 68.03037607680098,
+      "exact": false
+    },
+    {
+      "seq": "04",
+      "val": 441,
+      "train": 500,
+      "frame_gap": 59,
+      "pixel_mae": 53.38547134399414,
+      "translation_m": 0.5336941295559054,
+      "rotation_deg": 17.40435507018164,
+      "exact": false
+    },
+    {
+      "seq": "04",
+      "val": 442,
+      "train": 349,
+      "frame_gap": 93,
+      "pixel_mae": 58.32566833496094,
+      "translation_m": 0.4385383944560852,
+      "rotation_deg": 70.87300485350049,
+      "exact": false
+    },
+    {
+      "seq": "04",
+      "val": 442,
+      "train": 500,
+      "frame_gap": 58,
+      "pixel_mae": 52.50361251831055,
+      "translation_m": 0.5171878619875022,
+      "rotation_deg": 15.033278976016303,
+      "exact": false
+    },
+    {
+      "seq": "04",
+      "val": 443,
+      "train": 349,
+      "frame_gap": 94,
+      "pixel_mae": 57.82589340209961,
+      "translation_m": 0.4453166120774098,
+      "rotation_deg": 72.2494822544732,
+      "exact": false
+    },
+    {
+      "seq": "04",
+      "val": 443,
+      "train": 500,
+      "frame_gap": 57,
+      "pixel_mae": 52.0141716003418,
+      "translation_m": 0.5074283647146223,
+      "rotation_deg": 13.778213738553541,
+      "exact": false
+    },
+    {
+      "seq": "04",
+      "val": 444,
+      "train": 349,
+      "frame_gap": 95,
+      "pixel_mae": 56.42380905151367,
+      "translation_m": 0.4596719800337948,
+      "rotation_deg": 75.22336589124686,
+      "exact": false
+    },
+    {
+      "seq": "04",
+      "val": 444,
+      "train": 500,
+      "frame_gap": 56,
+      "pixel_mae": 50.91938781738281,
+      "translation_m": 0.48842572842773796,
+      "rotation_deg": 11.076464643318683,
+      "exact": false
+    },
+    {
+      "seq": "04",
+      "val": 445,
+      "train": 349,
+      "frame_gap": 96,
+      "pixel_mae": 56.120262145996094,
+      "translation_m": 0.467563011344562,
+      "rotation_deg": 76.51699790865399,
+      "exact": false
+    },
+    {
+      "seq": "04",
+      "val": 445,
+      "train": 500,
+      "frame_gap": 55,
+      "pixel_mae": 50.3296012878418,
+      "translation_m": 0.4771436470614787,
+      "rotation_deg": 9.616368077213005,
+      "exact": false
+    },
+    {
+      "seq": "04",
+      "val": 446,
+      "train": 349,
+      "frame_gap": 97,
+      "pixel_mae": 56.166160583496094,
+      "translation_m": 0.483412901207712,
+      "rotation_deg": 79.25918296689217,
+      "exact": false
+    },
+    {
+      "seq": "04",
+      "val": 446,
+      "train": 500,
+      "frame_gap": 54,
+      "pixel_mae": 50.08192825317383,
+      "translation_m": 0.45463324876987543,
+      "rotation_deg": 7.402406786045535,
+      "exact": false
+    },
+    {
+      "seq": "04",
+      "val": 447,
+      "train": 349,
+      "frame_gap": 98,
+      "pixel_mae": 55.88120651245117,
+      "translation_m": 0.4906653800897229,
+      "rotation_deg": 80.54731300163039,
+      "exact": false
+    },
+    {
+      "seq": "04",
+      "val": 447,
+      "train": 500,
+      "frame_gap": 53,
+      "pixel_mae": 49.66756057739258,
+      "translation_m": 0.4436399798841512,
+      "rotation_deg": 6.773002171167894,
+      "exact": false
+    },
+    {
+      "seq": "04",
+      "val": 448,
+      "train": 349,
+      "frame_gap": 99,
+      "pixel_mae": 54.354957580566406,
+      "translation_m": 0.503583364788664,
+      "rotation_deg": 83.19426332474725,
+      "exact": false
+    },
+    {
+      "seq": "04",
+      "val": 448,
+      "train": 500,
+      "frame_gap": 52,
+      "pixel_mae": 48.1457633972168,
+      "translation_m": 0.42176323219632944,
+      "rotation_deg": 5.906132417956042,
+      "exact": false
+    },
+    {
+      "seq": "04",
+      "val": 449,
+      "train": 349,
+      "frame_gap": 100,
+      "pixel_mae": 54.58845520019531,
+      "translation_m": 0.5094175137776318,
+      "rotation_deg": 84.65719805022721,
+      "exact": false
+    },
+    {
+      "seq": "04",
+      "val": 449,
+      "train": 500,
+      "frame_gap": 51,
+      "pixel_mae": 49.115989685058594,
+      "translation_m": 0.41051237108527394,
+      "rotation_deg": 5.918469340249872,
+      "exact": false
+    },
+    {
+      "seq": "06",
+      "val": 400,
+      "train": 349,
+      "frame_gap": 51,
+      "pixel_mae": 42.39885330200195,
+      "translation_m": 0.2944151662819177,
+      "rotation_deg": 4.837367879171088,
+      "exact": false
+    },
+    {
+      "seq": "06",
+      "val": 400,
+      "train": 500,
+      "frame_gap": 100,
+      "pixel_mae": 51.93010330200195,
+      "translation_m": 0.8167143119561748,
+      "rotation_deg": 35.86762785022098,
+      "exact": false
+    },
+    {
+      "seq": "06",
+      "val": 401,
+      "train": 349,
+      "frame_gap": 52,
+      "pixel_mae": 42.72762680053711,
+      "translation_m": 0.2996261681347029,
+      "rotation_deg": 4.820161551797216,
+      "exact": false
+    },
+    {
+      "seq": "06",
+      "val": 401,
+      "train": 500,
+      "frame_gap": 99,
+      "pixel_mae": 52.10885238647461,
+      "translation_m": 0.8184472727624554,
+      "rotation_deg": 35.811617896814276,
+      "exact": false
+    },
+    {
+      "seq": "06",
+      "val": 402,
+      "train": 349,
+      "frame_gap": 53,
+      "pixel_mae": 42.93723678588867,
+      "translation_m": 0.30230530190641247,
+      "rotation_deg": 4.903976109878408,
+      "exact": false
+    },
+    {
+      "seq": "06",
+      "val": 402,
+      "train": 500,
+      "frame_gap": 98,
+      "pixel_mae": 52.23112106323242,
+      "translation_m": 0.8195924766447247,
+      "rotation_deg": 35.84789305567987,
+      "exact": false
+    },
+    {
+      "seq": "06",
+      "val": 403,
+      "train": 349,
+      "frame_gap": 54,
+      "pixel_mae": 43.028221130371094,
+      "translation_m": 0.30797054773575855,
+      "rotation_deg": 4.925344308618769,
+      "exact": false
+    },
+    {
+      "seq": "06",
+      "val": 403,
+      "train": 500,
+      "frame_gap": 97,
+      "pixel_mae": 52.26122283935547,
+      "translation_m": 0.8223797787453964,
+      "rotation_deg": 35.81498957046908,
+      "exact": false
+    },
+    {
+      "seq": "06",
+      "val": 404,
+      "train": 349,
+      "frame_gap": 55,
+      "pixel_mae": 43.757564544677734,
+      "translation_m": 0.3140638296159692,
+      "rotation_deg": 5.082580631210164,
+      "exact": false
+    },
+    {
+      "seq": "06",
+      "val": 404,
+      "train": 500,
+      "frame_gap": 96,
+      "pixel_mae": 52.56270980834961,
+      "translation_m": 0.8248613650400781,
+      "rotation_deg": 35.87668456607744,
+      "exact": false
+    },
+    {
+      "seq": "06",
+      "val": 405,
+      "train": 349,
+      "frame_gap": 56,
+      "pixel_mae": 44.49559020996094,
+      "translation_m": 0.31746392963115927,
+      "rotation_deg": 5.2990028285407575,
+      "exact": false
+    },
+    {
+      "seq": "06",
+      "val": 405,
+      "train": 500,
+      "frame_gap": 95,
+      "pixel_mae": 52.59809112548828,
+      "translation_m": 0.8266293842837655,
+      "rotation_deg": 35.883642994459436,
+      "exact": false
+    },
+    {
+      "seq": "06",
+      "val": 406,
+      "train": 349,
+      "frame_gap": 57,
+      "pixel_mae": 44.87275314331055,
+      "translation_m": 0.3242430069267685,
+      "rotation_deg": 5.5736924450357375,
+      "exact": false
+    },
+    {
+      "seq": "06",
+      "val": 406,
+      "train": 500,
+      "frame_gap": 94,
+      "pixel_mae": 52.70061492919922,
+      "translation_m": 0.8298945367058923,
+      "rotation_deg": 35.863488572167576,
+      "exact": false
+    },
+    {
+      "seq": "06",
+      "val": 407,
+      "train": 349,
+      "frame_gap": 58,
+      "pixel_mae": 45.69285583496094,
+      "translation_m": 0.33070353933278734,
+      "rotation_deg": 5.755813252815679,
+      "exact": false
+    },
+    {
+      "seq": "06",
+      "val": 407,
+      "train": 500,
+      "frame_gap": 93,
+      "pixel_mae": 53.020484924316406,
+      "translation_m": 0.8332033732941245,
+      "rotation_deg": 35.910842078732216,
+      "exact": false
+    },
+    {
+      "seq": "06",
+      "val": 408,
+      "train": 349,
+      "frame_gap": 59,
+      "pixel_mae": 46.18109130859375,
+      "translation_m": 0.3362735943005727,
+      "rotation_deg": 6.0312669499042375,
+      "exact": false
+    },
+    {
+      "seq": "06",
+      "val": 408,
+      "train": 500,
+      "frame_gap": 92,
+      "pixel_mae": 53.297760009765625,
+      "translation_m": 0.8362586924751931,
+      "rotation_deg": 35.885632161021945,
+      "exact": false
+    },
+    {
+      "seq": "06",
+      "val": 409,
+      "train": 349,
+      "frame_gap": 60,
+      "pixel_mae": 46.303565979003906,
+      "translation_m": 0.3391754363439605,
+      "rotation_deg": 6.096391732477859,
+      "exact": false
+    },
+    {
+      "seq": "06",
+      "val": 409,
+      "train": 500,
+      "frame_gap": 91,
+      "pixel_mae": 53.36442565917969,
+      "translation_m": 0.837331115942657,
+      "rotation_deg": 35.829219110998196,
+      "exact": false
+    },
+    {
+      "seq": "06",
+      "val": 410,
+      "train": 349,
+      "frame_gap": 61,
+      "pixel_mae": 46.4866828918457,
+      "translation_m": 0.3451722407300644,
+      "rotation_deg": 6.274724919186584,
+      "exact": false
+    },
+    {
+      "seq": "06",
+      "val": 410,
+      "train": 500,
+      "frame_gap": 90,
+      "pixel_mae": 53.28762435913086,
+      "translation_m": 0.8405988723110598,
+      "rotation_deg": 35.77398069999077,
+      "exact": false
+    },
+    {
+      "seq": "06",
+      "val": 411,
+      "train": 349,
+      "frame_gap": 62,
+      "pixel_mae": 47.00333786010742,
+      "translation_m": 0.35048104959221854,
+      "rotation_deg": 6.205474256244812,
+      "exact": false
+    },
+    {
+      "seq": "06",
+      "val": 411,
+      "train": 500,
+      "frame_gap": 89,
+      "pixel_mae": 53.568931579589844,
+      "translation_m": 0.8427784573093818,
+      "rotation_deg": 35.870824721194644,
+      "exact": false
+    },
+    {
+      "seq": "06",
+      "val": 412,
+      "train": 349,
+      "frame_gap": 63,
+      "pixel_mae": 47.04462814331055,
+      "translation_m": 0.35283823420982535,
+      "rotation_deg": 6.295648179633203,
+      "exact": false
+    },
+    {
+      "seq": "06",
+      "val": 412,
+      "train": 500,
+      "frame_gap": 88,
+      "pixel_mae": 53.62893295288086,
+      "translation_m": 0.8442123776484035,
+      "rotation_deg": 35.892780586781676,
+      "exact": false
+    },
+    {
+      "seq": "06",
+      "val": 413,
+      "train": 349,
+      "frame_gap": 64,
+      "pixel_mae": 47.16575622558594,
+      "translation_m": 0.3568838418093071,
+      "rotation_deg": 6.3940017584476765,
+      "exact": false
+    },
+    {
+      "seq": "06",
+      "val": 413,
+      "train": 500,
+      "frame_gap": 87,
+      "pixel_mae": 53.64189529418945,
+      "translation_m": 0.8468452772307153,
+      "rotation_deg": 35.79945919232069,
+      "exact": false
+    },
+    {
+      "seq": "06",
+      "val": 414,
+      "train": 349,
+      "frame_gap": 65,
+      "pixel_mae": 47.631744384765625,
+      "translation_m": 0.36048123561850476,
+      "rotation_deg": 6.429126432058323,
+      "exact": false
+    },
+    {
+      "seq": "06",
+      "val": 414,
+      "train": 500,
+      "frame_gap": 86,
+      "pixel_mae": 53.61289978027344,
+      "translation_m": 0.8493614604460178,
+      "rotation_deg": 35.76139313249583,
+      "exact": false
+    },
+    {
+      "seq": "06",
+      "val": 415,
+      "train": 349,
+      "frame_gap": 66,
+      "pixel_mae": 47.69607925415039,
+      "translation_m": 0.3624625689377952,
+      "rotation_deg": 6.386723032641296,
+      "exact": false
+    },
+    {
+      "seq": "06",
+      "val": 415,
+      "train": 500,
+      "frame_gap": 85,
+      "pixel_mae": 53.67778778076172,
+      "translation_m": 0.8505140971107209,
+      "rotation_deg": 35.7174027514665,
+      "exact": false
+    },
+    {
+      "seq": "06",
+      "val": 416,
+      "train": 349,
+      "frame_gap": 67,
+      "pixel_mae": 47.64432907104492,
+      "translation_m": 0.36645903394195006,
+      "rotation_deg": 6.547123144646349,
+      "exact": false
+    },
+    {
+      "seq": "06",
+      "val": 416,
+      "train": 500,
+      "frame_gap": 84,
+      "pixel_mae": 53.55104064941406,
+      "translation_m": 0.8521249039109694,
+      "rotation_deg": 35.62991380560313,
+      "exact": false
+    },
+    {
+      "seq": "06",
+      "val": 417,
+      "train": 349,
+      "frame_gap": 68,
+      "pixel_mae": 48.2050895690918,
+      "translation_m": 0.37010974440281574,
+      "rotation_deg": 6.715382639237588,
+      "exact": false
+    },
+    {
+      "seq": "06",
+      "val": 417,
+      "train": 500,
+      "frame_gap": 83,
+      "pixel_mae": 53.497474670410156,
+      "translation_m": 0.8536718064262445,
+      "rotation_deg": 35.66363797616697,
+      "exact": false
+    },
+    {
+      "seq": "06",
+      "val": 418,
+      "train": 349,
+      "frame_gap": 69,
+      "pixel_mae": 48.344730377197266,
+      "translation_m": 0.37250964495347094,
+      "rotation_deg": 6.891527020984593,
+      "exact": false
+    },
+    {
+      "seq": "06",
+      "val": 418,
+      "train": 500,
+      "frame_gap": 82,
+      "pixel_mae": 53.75465393066406,
+      "translation_m": 0.8541187281384999,
+      "rotation_deg": 35.718018124654336,
+      "exact": false
+    },
+    {
+      "seq": "06",
+      "val": 419,
+      "train": 349,
+      "frame_gap": 70,
+      "pixel_mae": 48.24886703491211,
+      "translation_m": 0.3732188158309585,
+      "rotation_deg": 6.991156898899427,
+      "exact": false
+    },
+    {
+      "seq": "06",
+      "val": 419,
+      "train": 500,
+      "frame_gap": 81,
+      "pixel_mae": 53.667335510253906,
+      "translation_m": 0.8536857260952566,
+      "rotation_deg": 35.583690290006366,
+      "exact": false
+    },
+    {
+      "seq": "06",
+      "val": 420,
+      "train": 349,
+      "frame_gap": 71,
+      "pixel_mae": 48.23040008544922,
+      "translation_m": 0.37353988811386496,
+      "rotation_deg": 7.116266463427253,
+      "exact": false
+    },
+    {
+      "seq": "06",
+      "val": 420,
+      "train": 500,
+      "frame_gap": 80,
+      "pixel_mae": 53.42938232421875,
+      "translation_m": 0.8517546540322114,
+      "rotation_deg": 35.453627618052565,
+      "exact": false
+    },
+    {
+      "seq": "06",
+      "val": 421,
+      "train": 349,
+      "frame_gap": 72,
+      "pixel_mae": 49.110111236572266,
+      "translation_m": 0.3722953967822868,
+      "rotation_deg": 7.571029657675212,
+      "exact": false
+    },
+    {
+      "seq": "06",
+      "val": 421,
+      "train": 500,
+      "frame_gap": 79,
+      "pixel_mae": 53.23042678833008,
+      "translation_m": 0.8478715963836955,
+      "rotation_deg": 35.26629920419744,
+      "exact": false
+    },
+    {
+      "seq": "06",
+      "val": 422,
+      "train": 349,
+      "frame_gap": 73,
+      "pixel_mae": 49.409202575683594,
+      "translation_m": 0.37051413252800885,
+      "rotation_deg": 7.703533810081208,
+      "exact": false
+    },
+    {
+      "seq": "06",
+      "val": 422,
+      "train": 500,
+      "frame_gap": 78,
+      "pixel_mae": 53.13508605957031,
+      "translation_m": 0.8455925844076686,
+      "rotation_deg": 35.19172457640258,
+      "exact": false
+    },
+    {
+      "seq": "06",
+      "val": 423,
+      "train": 349,
+      "frame_gap": 74,
+      "pixel_mae": 49.834625244140625,
+      "translation_m": 0.36471695260936776,
+      "rotation_deg": 7.89045620427844,
+      "exact": false
+    },
+    {
+      "seq": "06",
+      "val": 423,
+      "train": 500,
+      "frame_gap": 77,
+      "pixel_mae": 53.09807205200195,
+      "translation_m": 0.8401160300427645,
+      "rotation_deg": 34.845966773131984,
+      "exact": false
+    },
+    {
+      "seq": "06",
+      "val": 424,
+      "train": 349,
+      "frame_gap": 75,
+      "pixel_mae": 49.72905349731445,
+      "translation_m": 0.3614539185604147,
+      "rotation_deg": 7.9500854503042655,
+      "exact": false
+    },
+    {
+      "seq": "06",
+      "val": 424,
+      "train": 500,
+      "frame_gap": 76,
+      "pixel_mae": 52.77180480957031,
+      "translation_m": 0.8366160264641249,
+      "rotation_deg": 34.541157648819706,
+      "exact": false
+    },
+    {
+      "seq": "06",
+      "val": 425,
+      "train": 349,
+      "frame_gap": 76,
+      "pixel_mae": 49.820526123046875,
+      "translation_m": 0.3530523639821514,
+      "rotation_deg": 8.125171754525805,
+      "exact": false
+    },
+    {
+      "seq": "06",
+      "val": 425,
+      "train": 500,
+      "frame_gap": 75,
+      "pixel_mae": 52.53725814819336,
+      "translation_m": 0.8279079539827906,
+      "rotation_deg": 33.85702322019347,
+      "exact": false
+    },
+    {
+      "seq": "06",
+      "val": 426,
+      "train": 349,
+      "frame_gap": 77,
+      "pixel_mae": 49.68263626098633,
+      "translation_m": 0.3410816257130924,
+      "rotation_deg": 8.379972203517502,
+      "exact": false
+    },
+    {
+      "seq": "06",
+      "val": 426,
+      "train": 500,
+      "frame_gap": 74,
+      "pixel_mae": 52.088836669921875,
+      "translation_m": 0.8184581684500124,
+      "rotation_deg": 33.335635356076494,
+      "exact": false
+    },
+    {
+      "seq": "06",
+      "val": 427,
+      "train": 349,
+      "frame_gap": 78,
+      "pixel_mae": 49.751888275146484,
+      "translation_m": 0.3352845747754055,
+      "rotation_deg": 8.528644965212182,
+      "exact": false
+    },
+    {
+      "seq": "06",
+      "val": 427,
+      "train": 500,
+      "frame_gap": 73,
+      "pixel_mae": 51.885520935058594,
+      "translation_m": 0.8127638526175393,
+      "rotation_deg": 32.890655926051146,
+      "exact": false
+    },
+    {
+      "seq": "06",
+      "val": 428,
+      "train": 349,
+      "frame_gap": 79,
+      "pixel_mae": 49.59158706665039,
+      "translation_m": 0.3215209029408302,
+      "rotation_deg": 8.922288211519668,
+      "exact": false
+    },
+    {
+      "seq": "06",
+      "val": 428,
+      "train": 500,
+      "frame_gap": 72,
+      "pixel_mae": 51.43703079223633,
+      "translation_m": 0.7993508888028362,
+      "rotation_deg": 31.88276594696177,
+      "exact": false
+    },
+    {
+      "seq": "06",
+      "val": 429,
+      "train": 349,
+      "frame_gap": 80,
+      "pixel_mae": 49.057552337646484,
+      "translation_m": 0.3137140217831822,
+      "rotation_deg": 9.076843792151926,
+      "exact": false
+    },
+    {
+      "seq": "06",
+      "val": 429,
+      "train": 500,
+      "frame_gap": 71,
+      "pixel_mae": 51.06793975830078,
+      "translation_m": 0.7927239845501147,
+      "rotation_deg": 31.491127264061955,
+      "exact": false
+    },
+    {
+      "seq": "06",
+      "val": 430,
+      "train": 349,
+      "frame_gap": 81,
+      "pixel_mae": 48.237525939941406,
+      "translation_m": 0.2967855761996833,
+      "rotation_deg": 9.222092732657602,
+      "exact": false
+    },
+    {
+      "seq": "06",
+      "val": 430,
+      "train": 500,
+      "frame_gap": 70,
+      "pixel_mae": 50.248802185058594,
+      "translation_m": 0.7773992149691517,
+      "rotation_deg": 30.72248997652281,
+      "exact": false
+    },
+    {
+      "seq": "06",
+      "val": 431,
+      "train": 349,
+      "frame_gap": 82,
+      "pixel_mae": 47.2010498046875,
+      "translation_m": 0.27811378055924163,
+      "rotation_deg": 9.633660589591292,
+      "exact": false
+    },
+    {
+      "seq": "06",
+      "val": 431,
+      "train": 500,
+      "frame_gap": 69,
+      "pixel_mae": 49.88507843017578,
+      "translation_m": 0.7631890602660609,
+      "rotation_deg": 29.889729279801095,
+      "exact": false
+    },
+    {
+      "seq": "06",
+      "val": 432,
+      "train": 349,
+      "frame_gap": 83,
+      "pixel_mae": 47.03257751464844,
+      "translation_m": 0.26864097164876477,
+      "rotation_deg": 9.756322084019999,
+      "exact": false
+    },
+    {
+      "seq": "06",
+      "val": 432,
+      "train": 500,
+      "frame_gap": 68,
+      "pixel_mae": 49.89459228515625,
+      "translation_m": 0.7572565966704667,
+      "rotation_deg": 29.766307665769173,
+      "exact": false
+    },
+    {
+      "seq": "06",
+      "val": 433,
+      "train": 349,
+      "frame_gap": 84,
+      "pixel_mae": 46.7257194519043,
+      "translation_m": 0.24933340098083812,
+      "rotation_deg": 9.784728426518033,
+      "exact": false
+    },
+    {
+      "seq": "06",
+      "val": 433,
+      "train": 500,
+      "frame_gap": 67,
+      "pixel_mae": 50.30877685546875,
+      "translation_m": 0.742737430957864,
+      "rotation_deg": 29.60971164713049,
+      "exact": false
+    },
+    {
+      "seq": "06",
+      "val": 434,
+      "train": 349,
+      "frame_gap": 85,
+      "pixel_mae": 46.610740661621094,
+      "translation_m": 0.2394440328954876,
+      "rotation_deg": 9.957079168394767,
+      "exact": false
+    },
+    {
+      "seq": "06",
+      "val": 434,
+      "train": 500,
+      "frame_gap": 66,
+      "pixel_mae": 50.43173599243164,
+      "translation_m": 0.7346377640499525,
+      "rotation_deg": 29.278270534936688,
+      "exact": false
+    },
+    {
+      "seq": "06",
+      "val": 435,
+      "train": 349,
+      "frame_gap": 86,
+      "pixel_mae": 45.501949310302734,
+      "translation_m": 0.2213229175373345,
+      "rotation_deg": 10.015370585382716,
+      "exact": false
+    },
+    {
+      "seq": "06",
+      "val": 435,
+      "train": 500,
+      "frame_gap": 65,
+      "pixel_mae": 50.726112365722656,
+      "translation_m": 0.7203416026366867,
+      "rotation_deg": 28.897410581754446,
+      "exact": false
+    },
+    {
+      "seq": "06",
+      "val": 436,
+      "train": 349,
+      "frame_gap": 87,
+      "pixel_mae": 44.7800178527832,
+      "translation_m": 0.205181717095191,
+      "rotation_deg": 10.071444455575538,
+      "exact": false
+    },
+    {
+      "seq": "06",
+      "val": 436,
+      "train": 500,
+      "frame_gap": 64,
+      "pixel_mae": 50.880767822265625,
+      "translation_m": 0.7054529673748332,
+      "rotation_deg": 28.648223185494857,
+      "exact": false
+    },
+    {
+      "seq": "06",
+      "val": 437,
+      "train": 349,
+      "frame_gap": 88,
+      "pixel_mae": 44.47630310058594,
+      "translation_m": 0.1981654638639613,
+      "rotation_deg": 10.132714553780051,
+      "exact": false
+    },
+    {
+      "seq": "06",
+      "val": 437,
+      "train": 500,
+      "frame_gap": 63,
+      "pixel_mae": 50.95909118652344,
+      "translation_m": 0.6987382962721514,
+      "rotation_deg": 28.429266594201756,
+      "exact": false
+    },
+    {
+      "seq": "06",
+      "val": 438,
+      "train": 349,
+      "frame_gap": 89,
+      "pixel_mae": 43.86245346069336,
+      "translation_m": 0.18108343964392795,
+      "rotation_deg": 10.636814581637768,
+      "exact": false
+    },
+    {
+      "seq": "06",
+      "val": 438,
+      "train": 500,
+      "frame_gap": 62,
+      "pixel_mae": 50.97099685668945,
+      "translation_m": 0.6861548425499234,
+      "rotation_deg": 27.80404479742159,
+      "exact": false
+    },
+    {
+      "seq": "06",
+      "val": 439,
+      "train": 349,
+      "frame_gap": 90,
+      "pixel_mae": 44.08475875854492,
+      "translation_m": 0.17386064274221724,
+      "rotation_deg": 10.895017577818505,
+      "exact": false
+    },
+    {
+      "seq": "06",
+      "val": 439,
+      "train": 500,
+      "frame_gap": 61,
+      "pixel_mae": 51.430267333984375,
+      "translation_m": 0.6789300898336535,
+      "rotation_deg": 27.447416384068696,
+      "exact": false
+    },
+    {
+      "seq": "06",
+      "val": 440,
+      "train": 349,
+      "frame_gap": 91,
+      "pixel_mae": 43.7813720703125,
+      "translation_m": 0.15911962637942342,
+      "rotation_deg": 11.230729790627851,
+      "exact": false
+    },
+    {
+      "seq": "06",
+      "val": 440,
+      "train": 500,
+      "frame_gap": 60,
+      "pixel_mae": 51.548885345458984,
+      "translation_m": 0.6637833000181529,
+      "rotation_deg": 27.010005258456584,
+      "exact": false
+    },
+    {
+      "seq": "06",
+      "val": 441,
+      "train": 349,
+      "frame_gap": 92,
+      "pixel_mae": 43.338924407958984,
+      "translation_m": 0.15179633574995832,
+      "rotation_deg": 11.346858442364317,
+      "exact": false
+    },
+    {
+      "seq": "06",
+      "val": 441,
+      "train": 500,
+      "frame_gap": 59,
+      "pixel_mae": 51.01364517211914,
+      "translation_m": 0.6558874490520153,
+      "rotation_deg": 26.9207366549307,
+      "exact": false
+    },
+    {
+      "seq": "06",
+      "val": 442,
+      "train": 349,
+      "frame_gap": 93,
+      "pixel_mae": 43.26844024658203,
+      "translation_m": 0.13835664435049724,
+      "rotation_deg": 11.652103080760662,
+      "exact": false
+    },
+    {
+      "seq": "06",
+      "val": 442,
+      "train": 500,
+      "frame_gap": 58,
+      "pixel_mae": 50.8401985168457,
+      "translation_m": 0.6416821704432363,
+      "rotation_deg": 26.764364177965906,
+      "exact": false
+    },
+    {
+      "seq": "06",
+      "val": 443,
+      "train": 349,
+      "frame_gap": 94,
+      "pixel_mae": 43.3502082824707,
+      "translation_m": 0.13362454045388705,
+      "rotation_deg": 11.973405592185975,
+      "exact": false
+    },
+    {
+      "seq": "06",
+      "val": 443,
+      "train": 500,
+      "frame_gap": 57,
+      "pixel_mae": 50.72568893432617,
+      "translation_m": 0.63446102026901,
+      "rotation_deg": 26.5181603016201,
+      "exact": false
+    },
+    {
+      "seq": "06",
+      "val": 444,
+      "train": 349,
+      "frame_gap": 95,
+      "pixel_mae": 44.25627136230469,
+      "translation_m": 0.13017265865866148,
+      "rotation_deg": 12.227418882300654,
+      "exact": false
+    },
+    {
+      "seq": "06",
+      "val": 444,
+      "train": 500,
+      "frame_gap": 56,
+      "pixel_mae": 50.64094543457031,
+      "translation_m": 0.627449061027711,
+      "rotation_deg": 26.415395064580093,
+      "exact": false
+    },
+    {
+      "seq": "06",
+      "val": 445,
+      "train": 349,
+      "frame_gap": 96,
+      "pixel_mae": 44.50380325317383,
+      "translation_m": 0.12489616851547891,
+      "rotation_deg": 12.61947600413113,
+      "exact": false
+    },
+    {
+      "seq": "06",
+      "val": 445,
+      "train": 500,
+      "frame_gap": 55,
+      "pixel_mae": 50.44471740722656,
+      "translation_m": 0.6109349298831556,
+      "rotation_deg": 26.216175183532794,
+      "exact": false
+    },
+    {
+      "seq": "06",
+      "val": 446,
+      "train": 349,
+      "frame_gap": 97,
+      "pixel_mae": 44.431251525878906,
+      "translation_m": 0.12323176842638785,
+      "rotation_deg": 12.394636977888243,
+      "exact": false
+    },
+    {
+      "seq": "06",
+      "val": 446,
+      "train": 500,
+      "frame_gap": 54,
+      "pixel_mae": 50.40058135986328,
+      "translation_m": 0.6030363197487432,
+      "rotation_deg": 26.49492288588283,
+      "exact": false
+    },
+    {
+      "seq": "06",
+      "val": 447,
+      "train": 349,
+      "frame_gap": 98,
+      "pixel_mae": 44.43760299682617,
+      "translation_m": 0.12279316733897848,
+      "rotation_deg": 12.394537571776906,
+      "exact": false
+    },
+    {
+      "seq": "06",
+      "val": 447,
+      "train": 500,
+      "frame_gap": 53,
+      "pixel_mae": 50.7760124206543,
+      "translation_m": 0.5864762350741247,
+      "rotation_deg": 26.427893872624058,
+      "exact": false
+    },
+    {
+      "seq": "06",
+      "val": 448,
+      "train": 349,
+      "frame_gap": 99,
+      "pixel_mae": 44.35331344604492,
+      "translation_m": 0.12466578073689673,
+      "rotation_deg": 12.198882220693482,
+      "exact": false
+    },
+    {
+      "seq": "06",
+      "val": 448,
+      "train": 500,
+      "frame_gap": 52,
+      "pixel_mae": 50.46696090698242,
+      "translation_m": 0.5781548502386197,
+      "rotation_deg": 26.533282358027044,
+      "exact": false
+    },
+    {
+      "seq": "06",
+      "val": 449,
+      "train": 349,
+      "frame_gap": 100,
+      "pixel_mae": 44.99076843261719,
+      "translation_m": 0.12608724309406757,
+      "rotation_deg": 12.45319262389013,
+      "exact": false
+    },
+    {
+      "seq": "06",
+      "val": 449,
+      "train": 500,
+      "frame_gap": 51,
+      "pixel_mae": 50.59783172607422,
+      "translation_m": 0.5655129513974628,
+      "rotation_deg": 26.48156518692657,
+      "exact": false
+    }
+  ]
+}

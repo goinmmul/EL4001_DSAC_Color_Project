@@ -1,0 +1,29 @@
+{
+  "checkpoint_sha256": "685269c4926f76af55e1e257c7617747d6a49b80236c275c4ca42c6a709358cf",
+  "sidecar": "685269c4926f76af55e1e257c7617747d6a49b80236c275c4ca42c6a709358cf",
+  "step": 10000,
+  "optimizer_steps": [
+    10000.0
+  ],
+  "optimizer_parameter_states": 34,
+  "position": 3200,
+  "epoch_count": 3200,
+  "epoch_zero": 0,
+  "permutation_length": 3400,
+  "permutation_unique": 3400,
+  "rng_keys": [
+    "python",
+    "numpy",
+    "torch",
+    "cuda"
+  ],
+  "sampler_rng_bytes": 5056,
+  "manifest": "3b8addb5cbf97b45b3a38b74aa14bf69c799a88248dac54f3886b34474a6e8d2",
+  "data_stat_match": true,
+  "runner_hash_match": true,
+  "objective_hash_match": true,
+  "upstream_hash_match": true,
+  "source_log_contiguous": true,
+  "train_count": 3400,
+  "val_count": 200
+}

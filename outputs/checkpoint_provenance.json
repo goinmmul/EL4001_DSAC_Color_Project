@@ -1,0 +1,151 @@
+{
+  "description": "Checkpoint metadata only; model/optimizer weights are excluded from GitHub",
+  "checkpoints": {
+    "initial_15k": {
+      "local_path": "outputs/chess_initialization_20000/step15000/checkpoint_00015000.pt",
+      "sha256": "4c5ea7362ccf554a50a5e81cf8a8bd349a5b2ee67de342c980f9d3063ddaa23c",
+      "step": 15000,
+      "config_or_provenance": {
+        "seed": 17,
+        "lr": 0.0001,
+        "full_network": true,
+        "batch_size": 1,
+        "augment": "upstream mode0 defaults",
+        "num_workers": 0,
+        "save_every": 3400,
+        "validate_every": 3400,
+        "warmup_steps": 5000,
+        "manifest_sha256": "3b8addb5cbf97b45b3a38b74aa14bf69c799a88248dac54f3886b34474a6e8d2",
+        "dataset_stat_sha256": "85eb9dc5444c89c7f720991dd1e77215e9c7bd4e30d18f6e9f2e63274b93374d",
+        "torch_version": "2.7.1+cu126",
+        "cuda_version": "12.6",
+        "gpu": "NVIDIA GeForce RTX 4060",
+        "runner_sha256": "cd10a260b2a28fff1c3d3a6c98425aaaad7d47bed1cae72acf1dd5701545db4b",
+        "objective_sha256": "b5b770680c1acf1b276522fb1979c6262f95524b64ce61657812f92c4304a142",
+        "upstream_files_sha256": {
+          "network.py": "859bc989902ec02b8d42bf6902e956cb62b82366ee933e8eaf005ede1a5a4e4a",
+          "dataset.py": "696fc7df743afd9947f343e6c0ba28877c2bc6ab92efb2687164d88326473bbf",
+          "train_init.py": "237dde36befdf3a3b1d5cb891ba8950d96ea88298a42d4cc042e1143eb0a5c61"
+        },
+        "upstream_commit": "308775fa2210c29a3f3e6beab418ed48c8fdc30a"
+      },
+      "network_state_entries": 35
+    },
+    "C_lr1e3": {
+      "local_path": "outputs/cd_pilot_15k_lr1e3_100/C/checkpoint_00000100.pt",
+      "sha256": "ada4bc520c51ccf215e2d855f5b9cac4e02bc0263d72685ec25f54ed6fa3bb1d",
+      "step": 100,
+      "config_or_provenance": {
+        "config": {
+          "experiment": "C",
+          "initialization": "outputs/chess_initialization_20000/step15000/checkpoint_00015000.pt",
+          "manifest": "outputs/chess_phase5_1/split_manifest.json",
+          "output_dir": "outputs/cd_pilot_15k_lr1e3_100/C",
+          "updates": 100,
+          "seed": 17,
+          "lr": 0.001,
+          "save_every": 100,
+          "validate_every": 100,
+          "train_network": false,
+          "scheduler": "constant",
+          "objective": ""
+        },
+        "manifest_sha256": "3b8addb5cbf97b45b3a38b74aa14bf69c799a88248dac54f3886b34474a6e8d2",
+        "dataset_stat_sha256": "85eb9dc5444c89c7f720991dd1e77215e9c7bd4e30d18f6e9f2e63274b93374d",
+        "initialization_sha256": "4c5ea7362ccf554a50a5e81cf8a8bd349a5b2ee67de342c980f9d3063ddaa23c",
+        "initialization_step": 15000,
+        "runner_sha256": "429d536cd032c9f5e42388412a7f0290ddb7174f888241478a6655c0ee19ae82",
+        "torch": "2.7.1+cu126",
+        "upstream_commit": "308775fa2210c29a3f3e6beab418ed48c8fdc30a"
+      },
+      "network_state_entries": 35
+    },
+    "D_lr1e3": {
+      "local_path": "outputs/cd_pilot_15k_lr1e3_100/D/checkpoint_00000100.pt",
+      "sha256": "512fa7bcb70d15d8b29ae96a1ee9417d8dd82de504ab433c0448d54816bdde9a",
+      "step": 100,
+      "config_or_provenance": {
+        "config": {
+          "experiment": "D",
+          "initialization": "outputs/chess_initialization_20000/step15000/checkpoint_00015000.pt",
+          "manifest": "outputs/chess_phase5_1/split_manifest.json",
+          "output_dir": "outputs/cd_pilot_15k_lr1e3_100/D",
+          "updates": 100,
+          "seed": 17,
+          "lr": 0.001,
+          "save_every": 100,
+          "validate_every": 100,
+          "train_network": false,
+          "scheduler": "constant",
+          "objective": ""
+        },
+        "manifest_sha256": "3b8addb5cbf97b45b3a38b74aa14bf69c799a88248dac54f3886b34474a6e8d2",
+        "dataset_stat_sha256": "85eb9dc5444c89c7f720991dd1e77215e9c7bd4e30d18f6e9f2e63274b93374d",
+        "initialization_sha256": "4c5ea7362ccf554a50a5e81cf8a8bd349a5b2ee67de342c980f9d3063ddaa23c",
+        "initialization_step": 15000,
+        "runner_sha256": "429d536cd032c9f5e42388412a7f0290ddb7174f888241478a6655c0ee19ae82",
+        "torch": "2.7.1+cu126",
+        "upstream_commit": "308775fa2210c29a3f3e6beab418ed48c8fdc30a"
+      },
+      "network_state_entries": 35
+    },
+    "C_lr1e2": {
+      "local_path": "outputs/cd_pilot_15k_lr1e2_100/C/checkpoint_00000100.pt",
+      "sha256": "dcdc6071aa6305033449f78f647cea17d50d93ad30c3bb58c9116a620aeb6fde",
+      "step": 100,
+      "config_or_provenance": {
+        "config": {
+          "experiment": "C",
+          "initialization": "outputs/chess_initialization_20000/step15000/checkpoint_00015000.pt",
+          "manifest": "outputs/chess_phase5_1/split_manifest.json",
+          "output_dir": "outputs/cd_pilot_15k_lr1e2_100/C",
+          "updates": 100,
+          "seed": 17,
+          "lr": 0.01,
+          "save_every": 100,
+          "validate_every": 100,
+          "train_network": false,
+          "scheduler": "constant",
+          "objective": ""
+        },
+        "manifest_sha256": "3b8addb5cbf97b45b3a38b74aa14bf69c799a88248dac54f3886b34474a6e8d2",
+        "dataset_stat_sha256": "85eb9dc5444c89c7f720991dd1e77215e9c7bd4e30d18f6e9f2e63274b93374d",
+        "initialization_sha256": "4c5ea7362ccf554a50a5e81cf8a8bd349a5b2ee67de342c980f9d3063ddaa23c",
+        "initialization_step": 15000,
+        "runner_sha256": "1d8bf7a46f3d852957dad25b9995266940622ea2c3ee1d9baea885f64fd7c9b5",
+        "torch": "2.7.1+cu126",
+        "upstream_commit": "308775fa2210c29a3f3e6beab418ed48c8fdc30a"
+      },
+      "network_state_entries": 35
+    },
+    "D_lr1e2": {
+      "local_path": "outputs/cd_pilot_15k_lr1e2_100/D/checkpoint_00000100.pt",
+      "sha256": "b5bb60861a8cfb99be31693535e3d05121ef47690aeefe588a7475697d191173",
+      "step": 100,
+      "config_or_provenance": {
+        "config": {
+          "experiment": "D",
+          "initialization": "outputs/chess_initialization_20000/step15000/checkpoint_00015000.pt",
+          "manifest": "outputs/chess_phase5_1/split_manifest.json",
+          "output_dir": "outputs/cd_pilot_15k_lr1e2_100/D",
+          "updates": 100,
+          "seed": 17,
+          "lr": 0.01,
+          "save_every": 100,
+          "validate_every": 100,
+          "train_network": false,
+          "scheduler": "constant",
+          "objective": ""
+        },
+        "manifest_sha256": "3b8addb5cbf97b45b3a38b74aa14bf69c799a88248dac54f3886b34474a6e8d2",
+        "dataset_stat_sha256": "85eb9dc5444c89c7f720991dd1e77215e9c7bd4e30d18f6e9f2e63274b93374d",
+        "initialization_sha256": "4c5ea7362ccf554a50a5e81cf8a8bd349a5b2ee67de342c980f9d3063ddaa23c",
+        "initialization_step": 15000,
+        "runner_sha256": "1d8bf7a46f3d852957dad25b9995266940622ea2c3ee1d9baea885f64fd7c9b5",
+        "torch": "2.7.1+cu126",
+        "upstream_commit": "308775fa2210c29a3f3e6beab418ed48c8fdc30a"
+      },
+      "network_state_entries": 35
+    }
+  }
+}
